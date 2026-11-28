@@ -110,6 +110,60 @@ main{max-width:1320px}
 @media(max-width:760px){#reader{padding:12px;border-radius:12px}.textbook-section{padding:13px;margin:14px 0}.studio-panel{padding:14px}.worked-question-panel,.worked-answer-panel{padding:13px}.key-terms ul{display:block}.diagram-gallery{padding:10px}}
 @media print{body{background:#fff}#reader{border:0;box-shadow:none}.textbook-section,.studio-panel,.worked-exam-card{break-inside:avoid;box-shadow:none}}
 </style>
+<style id="country-notes-reading-layout">
+/* Keep topic navigation at the far left and give the lesson reader the main page area. */
+main{max-width:1440px}
+.layout{
+  display:grid;
+  grid-template-columns:minmax(190px,220px) minmax(0,1fr);
+  gap:20px;
+  align-items:stretch;
+  width:100%;
+}
+.layout>.chapter-list{
+  grid-column:1;
+  grid-row:1;
+  position:sticky;
+  top:14px;
+  width:100%;
+  max-height:calc(100vh - 28px);
+  overflow-y:auto;
+  align-self:start;
+}
+.layout>#reader{
+  grid-column:2;
+  grid-row:1;
+  display:block;
+  width:100%;
+  min-width:0;
+  min-height:72vh;
+  max-width:1120px;
+  margin:0 auto 16px;
+  padding:clamp(20px,2.5vw,34px);
+  background:#fff;
+  border:1px solid #d6e2ee;
+  border-radius:14px;
+  box-shadow:0 5px 22px #153b5c12;
+  overflow-wrap:anywhere;
+}
+.layout>#reader:empty::before{
+  content:"Choose a topic on the left to display its lesson notes here.";
+  display:block;
+  color:#647386;
+  padding:18px 0;
+}
+.chapter-list h3{margin-top:0}
+.chapter-list button{font-size:13px;line-height:1.35}
+@media(max-width:760px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:12px}
+  .layout>.chapter-list,.layout>#reader{grid-column:1;grid-row:auto;max-height:none;position:static}
+  .layout>.chapter-list{max-height:280px}
+  .layout>#reader{min-height:55vh;padding:16px}
+}
+@media(min-width:761px) and (max-width:1000px){
+  .layout{grid-template-columns:minmax(175px,205px) minmax(0,1fr);gap:14px}
+}
+</style>
 </head><body>
 <header><a class="brand" href="/global-schools.html">CBE Nexus<small>Connecting learners to excellence</small></a><a href="/global-schools.html">← Global Schools</a></header>
 <main><section class="hero"><div class="eyebrow">Country curriculum • Online learning</div><h1 id="pageTitle">Country Online Notes</h1><p id="intro" class="muted">Choose a country, level and subject to read chapter-by-chapter notes.</p>
