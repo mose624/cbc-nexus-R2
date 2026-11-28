@@ -7481,40 +7481,40 @@
     "country": "Senegal",
     "subjects": {
       "Biology": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale du Sénégal; DEMSG for middle and general secondary education; INEADE for curriculum and assessment support",
+        "officialSyllabusUrl": "https://www.education.sn/organisation/direction-de-lenseignement-moyen-secondaire-general-demsg",
+        "examBoard": "CFEE, BFEM and Baccalauréat examination pathways; subject and level requirements to be confirmed from official exam documents",
+        "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
       },
       "Chemistry": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale du Sénégal; DEMSG for middle and general secondary education; INEADE for curriculum and assessment support",
+        "officialSyllabusUrl": "https://www.education.sn/organisation/direction-de-lenseignement-moyen-secondaire-general-demsg",
+        "examBoard": "CFEE, BFEM and Baccalauréat examination pathways; subject and level requirements to be confirmed from official exam documents",
+        "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
       },
       "Physics": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale du Sénégal; DEMSG for middle and general secondary education; INEADE for curriculum and assessment support",
+        "officialSyllabusUrl": "https://www.education.sn/organisation/direction-de-lenseignement-moyen-secondaire-general-demsg",
+        "examBoard": "CFEE, BFEM and Baccalauréat examination pathways; subject and level requirements to be confirmed from official exam documents",
+        "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
       },
       "Mathematics": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale du Sénégal; DEMSG for middle and general secondary education; INEADE for curriculum and assessment support",
+        "officialSyllabusUrl": "https://www.education.sn/organisation/direction-de-lenseignement-moyen-secondaire-general-demsg",
+        "examBoard": "CFEE, BFEM and Baccalauréat examination pathways; subject and level requirements to be confirmed from official exam documents",
+        "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
       }
     }
   },
