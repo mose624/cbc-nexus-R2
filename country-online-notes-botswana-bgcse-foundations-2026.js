@@ -2,7 +2,7 @@
    Check the current BEC syllabus and school scheme before treating topic order or assessment detail as definitive. */
 (()=>{"use strict";
 const all=window.CBE_COUNTRY_NOTES||(window.CBE_COUNTRY_NOTES={});
-const c=all["Botswana"];if(!c)return;
+const c=all["Botswana"]||(all["Botswana"]={levels:{}});
 c.levels=c.levels||{};
 const level="Senior Secondary (BGCSE)";
 const g=c.levels[level]||(c.levels[level]={});
