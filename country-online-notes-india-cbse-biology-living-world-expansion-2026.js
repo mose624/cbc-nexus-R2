@@ -39,13 +39,52 @@
  );
  item.curriculumContext += " This expanded lesson adds supplementary depth on biodiversity levels, taxonomic practice, species concepts, three-domain classification, taxonomic aids, dichotomous keys, scientific naming, field records and evidence used in systematics. Check the current CBSE curriculum and school instructions for exact assessment emphasis.";
  const root=window.CBE_COUNTRY_NOTES.India;
- root.learningStudioSEO={
-  title:"CBSE Class 11 Biology Chapter 1 The Living World Notes, Taxonomy, Biodiversity and Classification | CBE Nexus",
-  description:"Study CBSE Class 11 Biology The Living World with detailed explanations of biodiversity, taxonomy, species, taxonomic hierarchy, binomial nomenclature, three-domain classification, taxonomic aids, worked examples and exam practice.",
-  keywords:["CBSE Class 11 Biology The Living World notes","The Living World Class 11 Biology","taxonomy and systematics","taxonomic hierarchy","binomial nomenclature","three domain classification","biodiversity notes India","CBSE Biology 2026-27"],
-  source:"https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf",
-  curriculum:"CBSE Senior Secondary Class XI Biology 2026–27",
-  lastReviewed:"2026-11-28",
-  contentType:"supplementary learning resource"
- };
+ item.seoTitle="CBSE Class 11 Biology Chapter 1: The Living World Notes | Taxonomy & Biodiversity | CBE Nexus";
+ item.seoDescription="CBSE Class 11 Biology Chapter 1 The Living World notes for 2026–27. Learn biodiversity, taxonomy, species, classification, taxonomic hierarchy and binomial nomenclature with explanations, diagrams and exam practice.";
+ item.seoKeywords=[
+  "CBSE Class 11 Biology The Living World notes",
+  "The Living World Class 11 notes 2026-27",
+  "CBSE Biology Chapter 1 notes",
+  "biodiversity and classification",
+  "taxonomy and systematics",
+  "taxonomic hierarchy",
+  "binomial nomenclature",
+  "three domain classification",
+  "taxonomic aids and identification keys",
+  "NCERT Class 11 Biology The Living World"
+ ];
+ item.aiSearchFAQs=[
+  {q:"What is the main focus of The Living World in CBSE Class 11 Biology?",a:"The chapter introduces biodiversity, the need for classification, taxonomy and systematics, species, taxonomic hierarchy and binomial nomenclature. These notes also provide supplementary explanations of taxonomic aids and modern evidence used in classification."},
+  {q:"What is the correct order of taxonomic categories?",a:"From broadest to most specific in the commonly taught hierarchy: domain, kingdom, phylum or division, class, order, family, genus and species."},
+  {q:"What is binomial nomenclature?",a:"Binomial nomenclature gives each species a two-part scientific name: the genus name followed by the specific epithet. The genus starts with a capital letter, the specific epithet with a lowercase letter, and both are italicised in print."},
+  {q:"What are the three domains of life?",a:"The three domains are Bacteria, Archaea and Eukarya. Bacteria and Archaea are prokaryotic; Eukarya includes organisms with cells containing a membrane-bound nucleus."},
+  {q:"Why is biological classification important?",a:"Classification organises biodiversity, supports accurate identification and scientific communication, allows comparison of organisms, and helps scientists investigate evolutionary relationships."}
+ ];
+ item.sourceUrl="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf";
+ item.curriculumAuthority="Central Board of Secondary Education (CBSE), Academic Unit";
+ item.curriculumYear="2026–27";
+ item.contentScope="CBSE Class XI Biology, Chapter 1: The Living World; supplementary learning material, not an official CBSE publication";
+ item.lastReviewed="2026-11-28";
+ const schemaId="cbe-india-cbse-living-world-learning-resource";
+ if(!document.getElementById(schemaId)){
+  const schema=document.createElement("script");
+  schema.id=schemaId;
+  schema.type="application/ld+json";
+  schema.textContent=JSON.stringify({
+   "@context":"https://schema.org",
+   "@type":"LearningResource",
+   "name":"CBSE Class 11 Biology Chapter 1: The Living World",
+   "description":item.seoDescription,
+   "inLanguage":"en",
+   "learningResourceType":"Study notes and revision resource",
+   "educationalLevel":"Class XI",
+   "about":["Biodiversity","Taxonomy","Systematics","Biological classification","Binomial nomenclature"],
+   "isAccessibleForFree":true,
+   "provider":{"@type":"Organization","name":"CBE Nexus","url":"https://cbenexus.com/"},
+   "url":"https://cbenexus.com/country-online-notes.html?country=India&level=Class%20XI&subject=Biology&chapter=india-cbse-xi-bio-living-world",
+   "dateModified":"2026-11-28",
+   "citation":item.sourceUrl
+  });
+  document.head.appendChild(schema);
+ }
 })();
