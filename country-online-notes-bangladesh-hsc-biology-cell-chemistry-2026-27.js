@@ -13,4 +13,11 @@ const deeperSections=[["Chemical equilibrium in living cells","Many cellular rea
 const deeperQuestions=[];
 chapter.sections.push(...deeperSections.map(([heading,body])=>({heading,body})));
 chapter.questions.push(...deeperQuestions);
+const schemaId="cbe-bangladesh-hsc-biology-cell-chemistry-schema";
+if(!document.getElementById(schemaId)){
+ const schema=document.createElement("script");schema.id=schemaId;schema.type="application/ld+json";
+ schema.textContent=JSON.stringify({"@context":"https://schema.org","@type":"LearningResource","name":"Bangladesh HSC Biology First Paper Chapter 3: Cell Chemistry","description":"Supplementary HSC Biology notes on water, carbohydrates, proteins, lipids, nucleic acids, ATP, enzymes, vitamins, minerals, food tests and practical investigations.","inLanguage":"en","learningResourceType":"Supplementary biology study notes with worked examples and examination practice","educationalLevel":"Higher Secondary / HSC Class XI–XII","about":["Cell chemistry","Biological molecules","Water","Carbohydrates","Proteins","Lipids","Nucleic acids","ATP","Enzymes","Vitamins","Mineral ions","Food tests"],"isAccessibleForFree":true,"provider":{"@type":"Organization","name":"CBE Nexus","url":"https://cbenexus.com/"},"url":"https://cbenexus.com/country-online-notes.html?country=Bangladesh&level=HSC%20Class%20XI%E2%80%93XII%20%E2%80%A2%20NCTB%20Bangladesh&subject=Biology&chapter=bangladesh-hsc-biology1-cell-chemistry-2026","dateModified":"2026-11-29","citation":"https://nctb.gov.bd/"});
+ document.head.appendChild(schema);
+}
+
 })();
