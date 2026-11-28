@@ -2017,45 +2017,45 @@
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
-        "verifiedClassCoverage": ["6e","5e","4e","3e"],
+        "verifiedClassCoverage": ["6e","5e","4e","3e","Terminale C profile only"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-3e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
+        "status": "DPFC-SVT-class-programmes-reviewed-6e-to-3e; Terminale-C-profile-outcomes-and-hours-reviewed-only; lycée-class-series-sequences-pending; full-chapter-content-not-built"
       },
       "Chemistry": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
-        "verifiedClassCoverage": ["6e","5e","4e","3e"],
+        "verifiedClassCoverage": ["6e","5e","4e","3e","Terminale C profile only"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-3e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
+        "status": "DPFC-Physics-Chemistry-class-programmes-reviewed-6e-to-3e; Terminale-C-profile-outcomes-reviewed-only; lycée-class-series-sequences-pending; full-chapter-content-not-built"
       },
       "Physics": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
-        "verifiedClassCoverage": ["6e","5e","4e","3e"],
+        "verifiedClassCoverage": ["6e","5e","4e","3e","Terminale C profile only"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-3e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
+        "status": "DPFC-Physics-Chemistry-class-programmes-reviewed-6e-to-3e; Terminale-C-profile-outcomes-reviewed-only; lycée-class-series-sequences-pending; full-chapter-content-not-built"
       },
       "Mathematics": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
-        "verifiedClassCoverage": ["6e","5e","4e","3e"],
+        "verifiedClassCoverage": ["6e","5e","4e","3e","2nde C","1ère C","Terminale C"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-3e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
+        "status": "DPFC-Mathematics-class-programmes-reviewed-6e-to-3e; second-cycle-series-C-synoptic-programme-reviewed-2nde-C-1ere-C-Terminale-C; other-series-sequences-pending; full-chapter-content-not-built"
       }
     }
   },
