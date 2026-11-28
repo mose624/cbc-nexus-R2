@@ -715,6 +715,117 @@ item.questions.forEach((q,i)=>{html+='<details class="question"><summary><strong
 html+='</section>';return html;
 }
 
+function igcseNextScienceMathsBatch(ch){
+const bank={
+"Rates of reaction: collision theory and practical investigations":{
+sections:[
+["Collision theory and reaction rate","A reaction occurs when particles collide with sufficient energy and with a suitable orientation. The minimum energy required is the activation energy. Rate depends on the frequency of successful collisions per unit time. A catalyst provides an alternative pathway with lower activation energy; it is not used up overall and does not change the position of equilibrium."],
+["Effect of concentration and pressure","Increasing concentration places more reacting particles in a given volume, increasing collision frequency and usually the rate. For gaseous reactants, increasing pressure at constant temperature brings particles closer together and increases collision frequency. Explain the effect using particles and successful collisions rather than saying particles simply move faster."],
+["Temperature and activation energy","Increasing temperature raises the average kinetic energy. Particles move faster and collide more often, but the key effect is that a larger fraction of particles have energy equal to or greater than activation energy. Consequently, the number of successful collisions per second increases."],
+["Surface area and catalysts","Breaking a solid into smaller pieces increases exposed surface area, allowing more collisions with the other reactant per second. A catalyst offers a different reaction pathway with lower activation energy. Different catalysts may be selective and should be chosen for the particular reaction."],
+["Measuring rate and processing results","Rate can be monitored by measuring gas volume, mass loss, colour change or concentration change against time. Initial rate is the gradient of a tangent at time zero on a concentration-time or volume-time graph. Keep temperature, reactant amounts, particle size and apparatus constant as appropriate; repeat trials and calculate a mean."]
+],
+questions:[
+["Define activation energy.","The minimum energy that colliding particles must possess for a reaction to occur."],
+["Use collision theory to explain why increasing concentration increases rate.","There are more reacting particles per unit volume, so collision frequency and the number of successful collisions per second increase."],
+["Explain why raising temperature increases reaction rate.","Particles have greater average kinetic energy, collide more frequently, and a larger proportion have energy at least equal to activation energy."],
+["What is the role of a catalyst?","It provides an alternative reaction pathway with lower activation energy and is regenerated overall."],
+["Why does powdered calcium carbonate react faster than equal mass of large chips?","Powder has a greater exposed surface area, so more acid particles can collide with its surface each second."],
+["A gas volume rises from 12 cm³ to 48 cm³ in 30 s. Calculate the mean rate.","Mean rate = change in volume ÷ time = (48−12) ÷ 30 = 1.2 cm³ s⁻¹."],
+["What does the gradient of a volume-time graph represent?","The rate of gas production at that time; a tangent gives the instantaneous rate."],
+["Why should temperature be controlled when comparing catalysts?","Temperature affects particle kinetic energy and rate, so controlling it ensures differences are attributable to the catalyst."],
+["A reaction takes 80 s at 20°C and 40 s at 30°C. Compare the average rates if the same fixed amount reacts.","For the same amount, average rate is inversely proportional to time. The rate at 30°C is twice that at 20°C."],
+["State two ways to improve reliability in a rate experiment.","Repeat measurements and calculate a mean; use calibrated apparatus and keep control variables constant."]
+]},
+"Motion: speed, velocity, acceleration and distance-time graphs":{
+sections:[
+["Distance, displacement, speed and velocity","Distance is the total path length and is a scalar. Displacement is the straight-line change in position in a stated direction and is a vector. Speed is distance travelled per unit time; velocity is displacement per unit time. Average speed = total distance ÷ total time."],
+["Acceleration and units","Acceleration is the rate of change of velocity: a = (v−u)/t. Its SI unit is m s⁻². Negative acceleration means acceleration opposite to the chosen positive direction; it does not automatically mean an object is slowing down unless velocity is in the positive direction."],
+["Distance-time graphs","The gradient of a distance-time graph gives speed. A horizontal section means the object is stationary. A straight sloping line indicates constant speed; a curve indicates changing speed. For a displacement-time graph, gradient represents velocity and may be negative."],
+["Speed-time graphs","The gradient of a speed-time graph gives acceleration when speed is increasing or decreasing in a straight-line section. The area under a speed-time graph gives distance travelled. For a velocity-time graph, signed area gives displacement; area below the time axis is negative."],
+["Motion experiments and uncertainty","Use light gates, ticker timers or measured distance and time to investigate motion. Repeat runs, use a longer measured interval where suitable, avoid parallax and record units. For a trolley on a ramp, control ramp angle and release method; friction and timing resolution can affect results."]
+],
+questions:[
+["A runner travels 150 m in 25 s. Calculate average speed.","Speed = 150 ÷ 25 = 6.0 m s⁻¹."],
+["Distinguish distance from displacement.","Distance is total path length and scalar; displacement is the straight-line change in position with direction and is a vector."],
+["A car changes velocity from 4 m s⁻¹ to 20 m s⁻¹ in 8 s. Calculate acceleration.","a=(20−4)/8=2.0 m s⁻²."],
+["What does the gradient of a distance-time graph represent?","Speed."],
+["What does a horizontal section on a distance-time graph show?","The object is stationary because its distance from the reference point is unchanged."],
+["A speed-time graph is a rectangle 12 m s⁻¹ high and 5 s wide. Find distance travelled.","Area = 12 × 5 = 60 m."],
+["A velocity-time graph has a gradient of −3 m s⁻². Interpret the sign.","Acceleration is in the negative direction of the chosen coordinate system; whether the object slows depends on its velocity direction."],
+["A cyclist travels 2 km in 5 minutes. Calculate average speed in m s⁻¹.","2 km=2000 m; 5 min=300 s. Speed=2000/300=6.67 m s⁻¹."],
+["Why is velocity a vector but speed a scalar?","Velocity includes direction as well as magnitude; speed has magnitude only."],
+["Give two precautions when timing a moving trolley.","Use electronic timing or light gates where possible; repeat trials, keep release conditions constant and measure a sufficiently long interval."]
+]},
+"Atomic structure, isotopes and electronic configuration":{
+sections:[
+["The structure of an atom","An atom contains a small, dense nucleus of protons and neutrons, with electrons occupying shells or energy levels around it. A proton has relative charge +1 and relative mass 1; a neutron has charge 0 and relative mass 1; an electron has charge −1 and a much smaller relative mass."],
+["Atomic number and mass number","Atomic number Z is the number of protons. Mass number A is the total number of protons and neutrons. Neutrons = A−Z. In a neutral atom, electrons equal protons. In an ion, electron number changes while proton number remains the same."],
+["Isotopes and relative atomic mass","Isotopes are atoms of the same element with the same proton number but different neutron numbers. Relative atomic mass is the weighted mean mass of an element's atoms compared with one-twelfth of the mass of a carbon-12 atom. It reflects isotope abundances and is often not a whole number."],
+["Electron arrangement and ions","Electrons occupy shells in an arrangement related to energy. For the first 20 elements at IGCSE level, shell arrangements are commonly represented as 2,8,8,2. Atoms form ions by losing or gaining electrons to achieve a more stable outer-shell arrangement; metals usually form positive ions and non-metals negative ions."],
+["Mass spectrometry and evidence","A mass spectrum can show isotopic masses and relative abundances. The relative atomic mass can be calculated as the sum of (isotopic mass × abundance) divided by total abundance. Abundances may be percentages or relative values, but use a consistent denominator."]
+],
+questions:[
+["An atom has atomic number 17 and mass number 35. Find protons, neutrons and electrons.","Protons=17; neutrons=35−17=18; neutral atom electrons=17."],
+["Define isotopes.","Atoms of the same element with the same number of protons but different numbers of neutrons."],
+["How many electrons are in Mg²⁺ if magnesium has atomic number 12?","Neutral Mg has 12 electrons; Mg²⁺ has lost two, so it has 10 electrons."],
+["Explain why an atom is electrically neutral.","It contains equal numbers of positively charged protons and negatively charged electrons."],
+["State the relative charge and relative mass of a neutron.","Charge 0; relative mass 1."],
+["Calculate the number of neutrons in ²³₁₁Na.","Neutrons=23−11=12."],
+["An element has isotopes of mass 10 (20%) and mass 11 (80%). Calculate its relative atomic mass.","(10×20 + 11×80) ÷ 100 = 10.8."],
+["Write the shell arrangement for a neutral atom with 13 electrons.","2,8,3."],
+["Explain how a chlorine atom forms a chloride ion.","It gains one electron to form Cl⁻, giving it a full outer shell."],
+["Why is the relative atomic mass of chlorine not a whole number?","It is a weighted mean of the masses of naturally occurring chlorine isotopes with different abundances."]
+]},
+"Nutrients, balanced diets and energy needs":{
+sections:[
+["Nutrient groups and functions","Carbohydrates provide an important energy source; fats provide energy storage, insulation and components of membranes; proteins are needed for growth and repair and for enzymes. Vitamins and minerals are required in small amounts for healthy body functions. Water is needed as a solvent and for transport; dietary fibre supports movement of food through the gut."],
+["A balanced diet and energy requirements","A balanced diet supplies suitable proportions of nutrients, fibre and water for an individual's needs. Energy requirements vary with age, body size, activity, growth, pregnancy and health. Regularly consuming more energy than is used can lead to weight gain; insufficient energy can cause weight loss and impaired growth."],
+["Digestion and absorption","Digestion breaks large, insoluble molecules into smaller, soluble molecules. Amylase breaks starch into smaller sugars; proteases break proteins into amino acids; lipases break lipids into fatty acids and glycerol. The small intestine has villi and microvilli, giving a large surface area for absorption."],
+["Food tests and practical evidence","Iodine solution tests for starch, Benedict's solution with heating tests for reducing sugars, Biuret reagent tests for protein, and an ethanol emulsion test can indicate lipids. Use positive and negative controls, consistent sample volumes and appropriate safety precautions. A colour result is qualitative unless a calibrated method is used."],
+["Energy in food and evaluating diets","Food energy may be measured by calorimetry. Energy transferred to water can be estimated using E = mcΔT, where m is water mass, c its specific heat capacity and ΔT temperature rise. In a simple food calorimetry experiment, heat loss to surroundings and incomplete combustion cause measured values to underestimate food energy."]
+],
+questions:[
+["Name the nutrient used to build and repair body tissues.","Protein."],
+["State two functions of fats.","Long-term energy storage and thermal insulation; fats also form part of cell membranes."],
+["Which reagent tests for starch and what is a positive result?","Iodine solution; yellow-brown changes to blue-black."],
+["What is the function of amylase?","It catalyses the breakdown of starch into smaller sugars."],
+["Explain why the small intestine is adapted for absorption.","Villi and microvilli provide a large surface area; a thin epithelium and good blood supply support rapid absorption and transport."],
+["A water sample of mass 100 g warms by 15°C. Calculate energy gained using c=4.2 J g⁻¹ °C⁻¹.","E=mcΔT=100×4.2×15=6300 J."],
+["Give two factors affecting a person's energy requirement.","Physical activity and age; body size, growth and health also affect requirements."],
+["Why should a food-test investigation include a control?","A control provides a comparison to show whether the observed colour change is due to the nutrient being tested."],
+["State one limitation of simple food calorimetry.","Heat is lost to the surroundings and food may not burn completely, so the measured energy is often lower than the true value."],
+["Explain why fibre is important in the diet.","It adds bulk to food and helps movement through the digestive tract, reducing constipation risk."]
+]},
+"Electric circuits: current, potential difference and resistance":{
+sections:[
+["Current, charge and time","Electric current is the rate of flow of charge: I=Q/t. Current is measured in amperes, charge in coulombs and time in seconds. In a metal, electrons drift through the lattice; conventional current is defined in the opposite direction to electron flow."],
+["Potential difference and energy","Potential difference is the energy transferred per unit charge: V=E/Q. One volt is one joule per coulomb. A cell or power supply transfers energy to charges; components such as lamps and resistors transfer electrical energy to other forms."],
+["Resistance and Ohm's law","Resistance is the ratio V/I for a component under stated conditions. For an ohmic conductor at constant temperature, V is proportional to I and R is constant. A filament lamp is non-ohmic because its temperature rises and its resistance changes."],
+["Series and parallel circuits","In series, current is the same through each component and supply potential difference is shared. Total resistance is the sum of resistances. In parallel, potential difference is the same across each branch; current divides between branches. Adding a parallel branch reduces total resistance."],
+["Electrical power, energy and safety","Power P=VI=I²R=V²/R. Electrical energy E=Pt=VIt. Use SI units and check the rating of components. A fuse melts when current is too large; earthing provides a low-resistance path for fault current, helping protective devices disconnect the supply."]
+],
+questions:[
+["A charge of 60 C passes a point in 20 s. Calculate current.","I=Q/t=60/20=3.0 A."],
+["A component transfers 24 J to 6 C of charge. Find its potential difference.","V=E/Q=24/6=4.0 V."],
+["A 12 V supply drives 3 A through a resistor. Calculate resistance.","R=V/I=12/3=4.0 Ω."],
+["State the current relationship for components connected in series.","The current is the same through every component in a series circuit."],
+["State the potential difference relationship for parallel branches.","The potential difference across each parallel branch is the same as the supply potential difference."],
+["Two resistors of 3 Ω and 5 Ω are in series. Find total resistance.","Rtotal=3+5=8 Ω."],
+["A 6 Ω resistor and a 3 Ω resistor are in parallel. Calculate equivalent resistance.","1/R=1/6+1/3=3/6=1/2, so R=2 Ω."],
+["A lamp operates at 230 V and draws 0.20 A. Calculate power.","P=VI=230×0.20=46 W."],
+["A 100 W appliance runs for 2 hours. Calculate energy in kWh.","Energy=0.100 kW×2 h=0.20 kWh."],
+["Explain why adding another resistor in parallel reduces total resistance.","It provides an additional path for charge, increasing total conductance and allowing more current for the same supply voltage."]
+]}
+};
+const item=bank[ch.title];if(!item)return "";
+let html='<section class="deep-guide igcse-next-science-maths"><h3>Cambridge IGCSE subject extension — detailed notes</h3><p>Original CBE Nexus learning resource. Confirm the syllabus code, examination route and year; this material is not Cambridge-endorsed.</p>';
+item.sections.forEach((x,i)=>html+='<div class="deep-task"><h4>'+(i+1)+'. '+esc(x[0])+'</h4><p>'+esc(x[1])+'</p></div>');
+html+='<h3>10 subject-specific questions with guided answers</h3>';
+item.questions.forEach((x,i)=>html+='<details class="question"><summary><strong>Question '+(i+1)+'. '+esc(x[0])+'</strong></summary><div class="answer show"><strong>Guided answer:</strong> '+esc(x[1])+'</div></details>');
+return html+'</section>';
+}
+
 function selectDiagram(chapter){
  const t=(chapter.subject+" "+chapter.title+" "+chapter.unit).toLowerCase();
  const has=(...w)=>w.some(x=>t.includes(x));
@@ -797,7 +908,7 @@ reader.innerHTML='<div class="meta"><span class="tag">'+esc(st||"Cambridge pathw
 const c=found.find(x=>x.title===activeChapterTitle)||found[0];
 activeChapterTitle=c.title;
 const chapterPicker='<section class="chapter-picker"><h3>Choose a chapter to read</h3><p class="status">Click any chapter below to open its full notes, diagrams, worked examples and practice questions.</p><div class="chapter-picker-list">'+found.map(x=>'<button type="button" class="chapter-choice '+(x.title===c.title?'active':'')+'" data-chapter-title="'+esc(x.title)+'"><span>'+esc(x.title)+'</span><small>'+esc(x.unit)+' · '+esc(x.stage)+'</small></button>').join('')+'</div></section>';
-reader.innerHTML='<div class="meta"><span class="tag">'+esc(c.stage)+'</span><span class="tag">'+esc(c.subject)+'</span><span class="tag">'+esc(c.unit)+'</span></div><h2>'+esc(c.title)+'</h2><p class="status">Original CBE Nexus study chapter • '+found.length+' matching chapter(s)</p><div class="outcomes"><strong>Learning objectives</strong><ul>'+c.outcomes.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>'+deepLearning(c)+topicEnrichment(c)+c.sections.map((s,i)=>'<h3>'+((i+1)+". ")+esc(s[0])+'</h3><p>'+esc(s[1])+'</p>').join("")+'<figure class="diagram"><figcaption>Concept diagram — labelled teaching illustration</figcaption>'+diagram(selectDiagram(c))+'<p class="status">Schematic teaching illustration. Refer to the relevant syllabus for the required depth and terminology.</p></figure><div class="worked"><strong>Worked example / application</strong><p>'+esc(c.worked)+'</p></div>' + (c.stage==="Cambridge IGCSE"?igcseExpansion(c)+igcseSpecificExpansion(c)+igcseNextBatch(c)+igcseFurtherBatch(c)+igcseFinalBatch(c)+igcseAdditionalBatch(c):"") + (c.stage==="Cambridge AS & A Level"?alevelCoreExpansion(c):"") + '<div class="exam-tip"><strong>Examination technique</strong><p>Show each step, state units where applicable, use precise subject vocabulary and check that your answer addresses the command word. For explain questions, link cause and effect; for compare questions, make paired comparisons; for evaluate questions, weigh evidence and reach a justified judgement. These are original learning notes, not Cambridge-endorsed publications.</p></div><section class="test"><h3>Chapter test — original practice questions</h3><p class="status">Select an answer, then reveal the explanation. These questions are newly written for CBE Nexus and are not copied from Cambridge examination papers.</p>'+c.test.map((t,i)=>'<div class="question"><label>'+(i+1)+'. '+esc(t[0])+'</label>'+t[1].map((o,j)=>'<label style="font-weight:500"><input style="width:auto;margin-right:7px" type="radio" name="cnq'+i+'" value="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</label>').join("")+'<button class="secondary" type="button" data-check="'+i+'">Check answer</button><div class="answer" id="cnAnswer'+i+'"></div></div>').join("")+'</section>';
+reader.innerHTML='<div class="meta"><span class="tag">'+esc(c.stage)+'</span><span class="tag">'+esc(c.subject)+'</span><span class="tag">'+esc(c.unit)+'</span></div><h2>'+esc(c.title)+'</h2><p class="status">Original CBE Nexus study chapter • '+found.length+' matching chapter(s)</p><div class="outcomes"><strong>Learning objectives</strong><ul>'+c.outcomes.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>'+deepLearning(c)+topicEnrichment(c)+c.sections.map((s,i)=>'<h3>'+((i+1)+". ")+esc(s[0])+'</h3><p>'+esc(s[1])+'</p>').join("")+'<figure class="diagram"><figcaption>Concept diagram — labelled teaching illustration</figcaption>'+diagram(selectDiagram(c))+'<p class="status">Schematic teaching illustration. Refer to the relevant syllabus for the required depth and terminology.</p></figure><div class="worked"><strong>Worked example / application</strong><p>'+esc(c.worked)+'</p></div>' + (c.stage==="Cambridge IGCSE"?igcseExpansion(c)+igcseSpecificExpansion(c)+igcseNextBatch(c)+igcseFurtherBatch(c)+igcseFinalBatch(c)+igcseAdditionalBatch(c)+igcseNextScienceMathsBatch(c):"") + (c.stage==="Cambridge AS & A Level"?alevelCoreExpansion(c):"") + '<div class="exam-tip"><strong>Examination technique</strong><p>Show each step, state units where applicable, use precise subject vocabulary and check that your answer addresses the command word. For explain questions, link cause and effect; for compare questions, make paired comparisons; for evaluate questions, weigh evidence and reach a justified judgement. These are original learning notes, not Cambridge-endorsed publications.</p></div><section class="test"><h3>Chapter test — original practice questions</h3><p class="status">Select an answer, then reveal the explanation. These questions are newly written for CBE Nexus and are not copied from Cambridge examination papers.</p>'+c.test.map((t,i)=>'<div class="question"><label>'+(i+1)+'. '+esc(t[0])+'</label>'+t[1].map((o,j)=>'<label style="font-weight:500"><input style="width:auto;margin-right:7px" type="radio" name="cnq'+i+'" value="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</label>').join("")+'<button class="secondary" type="button" data-check="'+i+'">Check answer</button><div class="answer" id="cnAnswer'+i+'"></div></div>').join("")+'</section>';
 reader.insertAdjacentHTML("afterbegin",chapterPicker);
 reader.querySelectorAll("[data-chapter-title]").forEach(b=>b.addEventListener("click",()=>{activeChapterTitle=b.dataset.chapterTitle;render();reader.scrollIntoView({behavior:"smooth",block:"start"});}));
 reader.querySelectorAll("[data-check]").forEach(b=>b.addEventListener("click",()=>{const i=Number(b.dataset.check),q=c.test[i],selected=reader.querySelector('input[name="cnq'+i+'"]:checked'),box=$("cnAnswer"+i);box.classList.add("show");box.textContent=selected&&Number(selected.value)===q[2]?"Correct. "+q[3]:"Not quite. Correct answer: "+String.fromCharCode(65+q[2])+". "+q[3];}));
