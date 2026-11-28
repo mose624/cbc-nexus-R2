@@ -2016,6 +2016,7 @@
       "Biology": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
@@ -2025,6 +2026,7 @@
       "Chemistry": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
@@ -2034,6 +2036,7 @@
       "Physics": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
@@ -2043,6 +2046,7 @@
       "Mathematics": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
@@ -7487,7 +7491,7 @@
         "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
+        "status": "official-authority-and-cycle-framework-verified; ADEM-Dakar-6e-Mathematics-and-SVT-references-verified; current-full-class-series-sequence-review-pending"
       },
       "Chemistry": {
         "officialAuthority": "Ministère de l’Éducation nationale du Sénégal; DEMSG for middle and general secondary education; INEADE for curriculum and assessment support",
@@ -7496,7 +7500,7 @@
         "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
+        "status": "official-authority-and-cycle-framework-verified; ADEM-Dakar-6e-Mathematics-and-SVT-references-verified; current-full-class-series-sequence-review-pending"
       },
       "Physics": {
         "officialAuthority": "Ministère de l’Éducation nationale du Sénégal; DEMSG for middle and general secondary education; INEADE for curriculum and assessment support",
@@ -7505,7 +7509,7 @@
         "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
+        "status": "official-authority-and-cycle-framework-verified; ADEM-Dakar-6e-Mathematics-and-SVT-references-verified; current-full-class-series-sequence-review-pending"
       },
       "Mathematics": {
         "officialAuthority": "Ministère de l’Éducation nationale du Sénégal; DEMSG for middle and general secondary education; INEADE for curriculum and assessment support",
@@ -7514,7 +7518,7 @@
         "languageOfInstruction": "French; verify any national-language or bilingual provision for the specific level and school",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-authority-and-cycle-framework-verified; class-series-subject-sequence-review-pending"
+        "status": "official-authority-and-cycle-framework-verified; ADEM-Dakar-6e-Mathematics-and-SVT-references-verified; current-full-class-series-sequence-review-pending"
       }
     }
   },
