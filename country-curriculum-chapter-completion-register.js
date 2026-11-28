@@ -2050,12 +2050,12 @@
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
-        "verifiedClassCoverage": ["6e","5e","4e","3e","2nde C","1ère C","Terminale C"],
+        "verifiedClassCoverage": ["6e","5e","4e","3e","2nde A","1ère A1","1ère A2","Terminale A1","Terminale A2","2nde C","1ère C","Terminale C"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "DPFC-Mathematics-class-programmes-reviewed-6e-to-3e; second-cycle-series-C-synoptic-programme-reviewed-2nde-C-1ere-C-Terminale-C; other-series-sequences-pending; full-chapter-content-not-built"
+        "status": "DPFC-Mathematics-6e-to-3e-reviewed; second-cycle-Seconde-A-Premiere-A1-A2-Terminale-A1-A2-synoptic-programmes-reviewed; series-C-reviewed-earlier; series-D-detailed-mapping-pending; 2026-2027-progression-cross-check-pending; full-chapter-content-not-built"
       }
     }
   },
