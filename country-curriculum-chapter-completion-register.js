@@ -2885,42 +2885,49 @@
   },
   {
     "country": "Gambia",
+    "educationStructure": "3-6-3-3: ECD (3 years), Lower Basic Grades 1-6, Upper Basic Grades 7-9, Senior Secondary Grades 10-12",
+    "curriculumAuthority": "Ministry of Basic and Secondary Education (MoBSE), including the Curriculum, Research, Evaluation and Development Directorate",
+    "curriculumPolicyUrl": "https://www.mobse-website.org/publications/education-policy-2016-2030",
+    "educationStructureSourceUrl": "https://www.edugambia.gm/data-area/publications/year-book-2024/download.html",
+    "assessmentStructure": "National Assessment Tests at Grades 3, 5 and 8; GABECE at the end of Grade 9; WASSCE at the end of Senior Secondary",
+    "assessmentSourceUrl": "https://waecgambia.org/examinations/wassce",
+    "languageOfInstruction": "English (confirm language policy for the specific grade and school)",
     "subjects": {
       "Biology": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "MoBSE; subject-specific senior-secondary teaching syllabus still to be checked",
+        "officialSyllabusUrl": "https://www.mobse-website.org/publications/education-policy-2016-2030",
+        "examBoard": "West African Examinations Council (WAEC), The Gambia",
+        "languageOfInstruction": "English (subject and school level to be confirmed)",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "education-structure-and-assessment-verified; subject-syllabus-and-chapter-sequence-review-pending"
       },
       "Chemistry": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "MoBSE; subject-specific senior-secondary teaching syllabus still to be checked",
+        "officialSyllabusUrl": "https://www.mobse-website.org/publications/education-policy-2016-2030",
+        "examBoard": "West African Examinations Council (WAEC), The Gambia",
+        "languageOfInstruction": "English (subject and school level to be confirmed)",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "education-structure-and-assessment-verified; subject-syllabus-and-chapter-sequence-review-pending"
       },
       "Physics": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "MoBSE; subject-specific senior-secondary teaching syllabus still to be checked",
+        "officialSyllabusUrl": "https://www.mobse-website.org/publications/education-policy-2016-2030",
+        "examBoard": "West African Examinations Council (WAEC), The Gambia",
+        "languageOfInstruction": "English (subject and school level to be confirmed)",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "education-structure-and-assessment-verified; subject-syllabus-and-chapter-sequence-review-pending"
       },
       "Mathematics": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "MoBSE; subject-specific teaching syllabus still to be checked",
+        "officialSyllabusUrl": "https://www.mobse-website.org/publications/education-policy-2016-2030",
+        "examBoard": "West African Examinations Council (WAEC), The Gambia",
+        "languageOfInstruction": "English (subject and school level to be confirmed)",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "education-structure-and-assessment-verified; subject-syllabus-and-chapter-sequence-review-pending"
       }
     }
   },
