@@ -790,7 +790,10 @@ return;
 }
 const st=stage.value, sub=subject.value, q=search.value.trim().toLowerCase();
 const found=chapters.filter(c=>(!st||c.stage===st)&&(!sub||c.subject===sub)&&(!q||(c.title+" "+c.unit+" "+c.subject+" "+c.sections.map(x=>x.join(" ")).join(" ")).toLowerCase().includes(q)));
-if(!found.length){reader.innerHTML='<h2>No published chapter matches these filters</h2><p class="status">This topic has not yet been added to the online chapter collection. Choose another subject or pathway. The directory is broader than the chapters currently published.</p>';return;}
+if(!found.length){
+const listed=Object.values(directory).flat().find(item=>item[0]===sub);
+reader.innerHTML='<div class="meta"><span class="tag">'+esc(st||"Cambridge pathways")+'</span><span class="tag">'+esc(sub||"Selected subject")+'</span></div><h2>'+esc(sub||"No matching chapter")+' — '+(listed?'chapter collection in development':'no published chapter found')+'</h2><p class="status">'+(listed?'Cambridge syllabus listing: '+esc(listed[1])+'. This subject is now selectable in the hub, but its detailed chapter notes have not yet been published. The syllabus listing is not a claim that the teaching content is complete.':'No published chapter currently matches these filters. Choose another subject or pathway.')+'</p><p><strong>Available published chapters are shown when you select a subject with completed notes.</strong></p>';return;
+}
 const c=found.find(x=>x.title===activeChapterTitle)||found[0];
 activeChapterTitle=c.title;
 const chapterPicker='<section class="chapter-picker"><h3>Choose a chapter to read</h3><p class="status">Click any chapter below to open its full notes, diagrams, worked examples and practice questions.</p><div class="chapter-picker-list">'+found.map(x=>'<button type="button" class="chapter-choice '+(x.title===c.title?'active':'')+'" data-chapter-title="'+esc(x.title)+'"><span>'+esc(x.title)+'</span><small>'+esc(x.unit)+' · '+esc(x.stage)+'</small></button>').join('')+'</div></section>';
@@ -800,8 +803,19 @@ reader.querySelectorAll("[data-chapter-title]").forEach(b=>b.addEventListener("c
 reader.querySelectorAll("[data-check]").forEach(b=>b.addEventListener("click",()=>{const i=Number(b.dataset.check),q=c.test[i],selected=reader.querySelector('input[name="cnq'+i+'"]:checked'),box=$("cnAnswer"+i);box.classList.add("show");box.textContent=selected&&Number(selected.value)===q[2]?"Correct. "+q[3]:"Not quite. Correct answer: "+String.fromCharCode(65+q[2])+". "+q[3];}));
 }
 function populate(){
-const current=subject.value,values=[...new Set(chapters.filter(c=>!stage.value||c.stage===stage.value).map(c=>c.subject))].sort();
-subject.innerHTML='<option value="">All subjects with published chapters</option>'+values.map(v=>'<option>'+esc(v)+'</option>').join("");
+const current=subject.value;
+const published=[...new Set(chapters.filter(c=>!stage.value||c.stage===stage.value).map(c=>c.subject))];
+let values=published.slice();
+if(!stage.value||stage.value==="Cambridge IGCSE"){
+const listed=Object.values(directory).flat().map(item=>item[0]);
+values=[...new Set([...values,...listed])];
+}
+values.sort((a,b)=>a.localeCompare(b));
+subject.innerHTML='<option value="">'+(stage.value==="Cambridge IGCSE"?"All IGCSE subjects":"All subjects")+'</option>'+values.map(v=>{
+const code=Object.values(directory).flat().find(item=>item[0]===v)?.[1];
+const has=published.includes(v);
+return '<option value="'+esc(v)+'">'+esc(v)+(code?' · '+esc(code):'')+(has?' · notes available':' · in development')+'</option>';
+}).join("");
 if(values.includes(current))subject.value=current;
 }
 function directoryRender(){
