@@ -5,7 +5,7 @@
  "use strict";
  const list=window.CBE_COUNTRY_NOTES?.Ghana?.levels?.["SHS Year 1"]?.Physics;
  if(!Array.isArray(list)) return;
- const ch=list.find(x=>x.id==="gh-shs1-physics-measurement-motion-studio");
+ const ch=list.find(x=>x.id==="gh-shs1-phy-measurement-motion-studio");
  if(!ch || ch.ghanaPhysicsDepthExtension2026) return;
  ch.sections.push(
   {heading:"12. Measurement uncertainty, significant figures and error",paragraphs:[
