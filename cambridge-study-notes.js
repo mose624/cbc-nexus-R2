@@ -420,7 +420,7 @@ function topicEnrichment(c){
  if(key && !blocks.length) add(general[key][0],general[key][1]);
  if(!blocks.length && (c.stage==="Cambridge IGCSE"||c.stage==="Cambridge AS & A Level")) add("Advanced study and examination application","Extend each learning objective by defining the key terms, explaining the underlying principle, applying it to a new context and evaluating the evidence or method. Make links between the chapter sections, use precise subject language and show each stage of calculations or reasoning. Check the current syllabus for the exact depth, options and assessment requirements for your examination year.");
  if(!blocks.length) return "";
- return '<section class="deep-guide"><h3>Further explanation and deeper understanding</h3>'+blocks.map(b=>'<div class="deep-task"><h4>'+esc(b[0])+'</h4><p>'+esc(b[1])+'</p></div>').join("")+'</section>';
+ return '<section class="deep-guide"><h3>Further explanation and deeper understanding</h3>'+blocks.map(b=>'<div class="deep-task"><h4>'+esc(b[0])+'</h4><p>'+esc(b[1])+'</p></div>').join("")+'</section>'+extendedPractice(c);
 }
 
 function deepLearning(c){
@@ -529,6 +529,7 @@ function selectDiagram(chapter){
 }
 
 let activeChapterTitle = "";
+function extendedPractice(ch){const bank=[];(ch.sections||[]).forEach((section)=>{const heading=section[0],explanation=section[1];bank.push(["Explain the key idea in "+heading+".",explanation]);bank.push(["Identify two important facts or terms from "+heading+".","Use precise subject vocabulary to identify the main process, structure, definition or relationship and explain how the facts connect. "+explanation]);bank.push(["Apply "+heading+" to an unfamiliar example.","Identify the relevant principle, connect the details in the example to it, show the steps in order and explain the outcome. "+explanation]);bank.push(["Evaluate one limitation, assumption or source of error when studying "+heading+".","Consider whether the evidence is sufficient, whether variables were controlled, whether measurements or examples are reliable, and whether another explanation is possible. Link your judgement to the topic. "+explanation]);});return '<section class="test extended-practice"><h3>Further guided practice — '+bank.length+' short-answer questions</h3><p class="status">Attempt each response before opening the guidance. These are original CBE Nexus prompts based on this chapter's published sections.</p>'+bank.map((q,i)=>'<details class="question"><summary>'+(i+4)+'. '+esc(q[0])+'</summary><div class="answer"><strong>Guidance:</strong> '+esc(q[1])+'</div></details>').join("")+'</section>';}
 function render(){
 const profile=applyLanguage();
 if((language?.value||"en")!=="en"){
