@@ -138,4 +138,56 @@
  "Use a map of a school or community route to draw bearings and scale distances. Use a data set of measured travel times to calculate mean, median and range, then discuss outliers and sampling limitations.",
  ["Use SOH-CAH-TOA for right triangles.","Use sine and cosine rules for non-right triangles.","Bearings are clockwise from north.","Mean, median and mode describe centre in different ways.","Use complement, multiplication and addition rules only when their conditions hold."],
  "Lesotho LGCSE Grade 11 Mathematics trigonometry bearings statistics probability"));
+ // 2026-11-29 quality expansion: five additional application questions per chapter.
+ const extra={
+  Biology:[
+   ["A cell has a cell wall, chloroplasts and a large vacuole. Identify it and justify your answer.","It is a plant cell; these are characteristic structures of plant cells."],
+   ["Explain how temperature affects an enzyme-controlled reaction.","Rate rises towards an optimum as kinetic energy and successful collisions increase; excessive heat changes the active-site shape and may denature the enzyme."],
+   ["Give two ways a highland community can reduce water-borne disease.","Protect water sources and use safe treatment such as boiling or approved disinfection; maintain sanitation and hand hygiene."],
+   ["Explain how natural selection changes a population over generations.","Individuals with advantageous inherited variations may reproduce more successfully, increasing the frequency of associated alleles over generations."],
+   ["Why are repeats and controls useful in biological investigations?","Repeats help assess reliability and identify anomalies; a control provides a comparison for the tested variable."]
+  ],
+  Chemistry:[
+   ["Why do ionic compounds conduct electricity when molten but not when solid?","Ions are fixed in a solid lattice but mobile in a molten compound, where they carry charge."],
+   ["Name the gas produced when dilute acid reacts with a carbonate and give its test.","Carbon dioxide; bubble it through limewater, which turns milky."],
+   ["Explain why increasing temperature often increases reaction rate.","Particles have greater kinetic energy, collide more frequently and a greater fraction have energy at least equal to activation energy."],
+   ["State the safe method for diluting concentrated acid.","Slowly add acid to water while stirring, never water to acid; wear eye protection and follow the laboratory risk assessment."],
+   ["How can pure water be obtained from salt solution?","By distillation: water evaporates and is condensed, while most dissolved non-volatile salts remain behind."]
+  ],
+  Physics:[
+   ["A vehicle travels 150 m in 10 s. Calculate its average speed.","Average speed = distance/time = 150/10 = 15 m/s."],
+   ["Why can a heavily loaded vehicle require a longer stopping distance?","At the same speed it has greater momentum and kinetic energy, so more work is required to bring it to rest."],
+   ["A 12 V supply drives a current of 2 A. Calculate resistance.","R=V/I=12/2=6 Ω."],
+   ["Describe the energy changes in a hydroelectric generating system.","Gravitational potential energy becomes kinetic energy, then turbine mechanical energy and finally electrical energy in the generator."],
+   ["Why can sound not travel through a vacuum?","Sound is a mechanical wave and needs particles to vibrate and transfer energy; a vacuum has no particles."]
+  ],
+  Mathematics:[
+   ["A cylinder has radius 0.7 m and height 2 m. Find its volume in terms of π.","V=πr²h=π(0.7)²(2)=0.98π m³, approximately 3.08 m³."],
+   ["Solve 3(2x−1)=15.","2x−1=5; 2x=6; x=3."],
+   ["A map scale is 1:50 000. What ground distance is represented by 4 cm?","4×50 000=200 000 cm=2 000 m=2 km."],
+   ["Find the median and range of 12, 15, 15, 18, 20.","Median=15; range=20−12=8."],
+   ["Explain why a probability of 1.2 is invalid.","Probability must be between 0 and 1 inclusive; a value of 1.2 indicates an error."]
+  ]
+ };
+ const localApplications={
+  Biology:["Use a local stream, household water source or highland grazing area as a case study. Form a testable question, define the sample, record observations ethically and distinguish correlation from causation. Link disease prevention to safe water, sanitation and other evidence-based interventions.","For microscopy, focus first at low power, adjust illumination and draw only what is observed with clear labels. In investigations identify independent, dependent and controlled variables; repeat measurements and record units."],
+  Chemistry:["Use water quality, soil acidity, mineral resources and household fuels as contexts for chemical reasoning. Separate observation from inference: a colour change is observed, while the identity of an ion is inferred from a valid test. Never taste or directly inhale laboratory substances.","Use clean labelled apparatus, measure reagents carefully and repeat measurements where appropriate. In calculations write the balanced equation, substitute values with units, show mole ratios and round only at the end."],
+  Physics:["Connect models to water systems, mountain roads, household electricity, solar devices and hydroelectric generation. State assumptions such as constant speed, negligible air resistance or ideal components before using equations.","Choose instruments with suitable range and resolution, avoid parallax, repeat readings and calculate means when appropriate. Include units and explain sources of uncertainty."],
+  Mathematics:["Use maps, transport distances, water storage, household budgeting and agricultural measurements as modelling contexts. Define variables, state assumptions, select a representation and interpret the result with units and realistic constraints.","Show the formula or theorem, substitute values clearly, retain calculator precision and state the final answer with units. For graphs label axes, choose a sensible scale, plot accurately and interpret the shape."]
+ };
+ for(const subject of Object.keys(extra)){
+  (level[subject]||[]).filter(ch=>ch.id&&ch.id.startsWith("lesotho-g11-")).forEach(ch=>{
+   ch.questions=ch.questions||[];
+   extra[subject].forEach(([question,answer])=>ch.questions.push({q:question+" (Apply the principle to the chapter: "+ch.title+").",a:answer,marks:3,category:"application"}));
+   ch.sections=ch.sections||[];
+   ["Lesotho context and transfer of learning","Practical investigation, evidence and examination skills"].forEach((heading,i)=>{
+    if(!ch.sections.some(x=>x.heading===heading)){const body=localApplications[subject][i];ch.sections.push({heading,body,paragraphs:[body]});}
+   });
+   ch.objectives=Array.from(new Set([...(ch.objectives||[]),"Interpret evidence and explain limitations in an investigation.","Apply concepts to a Lesotho or wider Southern African context."]));
+   ch.aiSearchFAQs=ch.aiSearchFAQs||[];
+   ch.aiSearchFAQs.push({question:"How should I revise "+ch.title+" for Lesotho LGCSE?",answer:"Learn definitions, practise structured questions, show calculations and units, interpret evidence and check coverage against the current ECoL syllabus for your cohort."});
+   ch.revisionGuidance="Attempt questions without notes, mark each response against the key idea, correct misconceptions in a separate notebook and revisit weak concepts. Confirm current cohort coverage with the school and ECoL.";
+  });
+ }
+
 })();
