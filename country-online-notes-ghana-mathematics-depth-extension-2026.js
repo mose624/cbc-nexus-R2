@@ -5,7 +5,7 @@
  "use strict";
  const list=window.CBE_COUNTRY_NOTES?.Ghana?.levels?.["SHS Year 1"]?.Mathematics;
  if(!Array.isArray(list)) return;
- const ch=list.find(x=>x.id==="gh-shs1-math-number-sets-studio");
+ const ch=list.find(x=>x.id==="gh-shs1-maths-number-sets-indices-studio");
  if(!ch || ch.ghanaMathsDepthExtension2026) return;
  ch.sections.push(
   {heading:"12. Real number properties, intervals and mathematical reasoning",paragraphs:[
