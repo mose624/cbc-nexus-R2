@@ -2017,41 +2017,45 @@
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
+        "verifiedClassCoverage": ["6e","5e","4e"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
+        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
       },
       "Chemistry": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
+        "verifiedClassCoverage": ["6e","5e","4e"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
+        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
       },
       "Physics": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
+        "verifiedClassCoverage": ["6e","5e","4e"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
+        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
       },
       "Mathematics": {
         "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
         "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
         "officialProgressionUrl": "https://dpfc-ci.net/documents/progressions/progressions-du-secondaire-2-3-2/",
+        "verifiedClassCoverage": ["6e","5e","4e"],
         "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
         "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
+        "status": "official-DPFC-class-programmes-reviewed-for-6e-5e-4e-Mathematics-Physics-Chemistry-and-SVT; lycée-series-sequence-review-pending; chapter-content-not-yet-built"
       }
     }
   },
