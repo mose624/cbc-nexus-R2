@@ -251,7 +251,8 @@ chapter.sections.push(
 );
 chapter.objectives.push("Describe mitosis and relate cell division to growth, repair and cancer.","Explain how cells form tissues, organs and organ systems using structure-function examples.","Describe digestion, enzyme action, absorption and food tests.","Explain gas exchange, breathing, respiration and the roles of blood vessels and the heart.");
 chapter.summary.push("Mitosis maintains chromosome number and supports growth, repair and replacement of cells.","Specialised tissues have structures adapted to their roles; xylem, phloem, blood, muscle and nervous tissue illustrate this relationship.","Digestion uses mechanical processes and enzymes to produce small soluble molecules for absorption in the small intestine.","Alveoli, ventilation and blood circulation maintain gradients for gas exchange; aerobic and anaerobic respiration release energy.");
-\n  const prior=list.find(x=>x.id===chapter.id);
+
+  const prior=list.find(x=>x.id===chapter.id);
   if(prior){prior.sections.push(...chapter.sections);prior.questions.push(...chapter.questions);prior.practicalActivities.push(...chapter.practicalActivities);prior.objectives.push(...chapter.objectives);prior.summary.push(...chapter.summary);prior.seoDescription=chapter.seoDescription;}
   else list.unshift(chapter);
 
