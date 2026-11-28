@@ -2014,40 +2014,40 @@
     "country": "Côte d’Ivoire",
     "subjects": {
       "Biology": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
+        "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
+        "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
       },
       "Chemistry": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
+        "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
+        "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
       },
       "Physics": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
+        "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
+        "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
       },
       "Mathematics": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "Ministère de l’Éducation nationale, de l’Alphabétisation et de l’Enseignement technique (MENAET); Direction de la Pédagogie et de la Formation Continue (DPFC)",
+        "officialSyllabusUrl": "https://dpfc-ci.net/documents/programmes-educatifs-et-guides-dexecution/programmes-educatifs-et-guides-dexecution-du-secondaire/",
+        "examBoard": "CEPE, BEPC and Baccalauréat pathways; exact subject and series requirements to be confirmed from official examination documents",
+        "languageOfInstruction": "French",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-subject-programme-portal-and-2026-2027-progressions-verified; class-series-chapter-sequence-review-pending"
       }
     }
   },
