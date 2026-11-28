@@ -247,7 +247,8 @@ chapter.sections.push(
 );
 chapter.objectives.push("Explain ionic, covalent and metallic bonding and relate structure to physical properties.","Describe acids, alkalis, indicators, neutralisation and simple titration procedures.","Use the reactivity series to predict displacement, extraction and corrosion prevention.","Explain reaction rates using collision theory and distinguish exothermic from endothermic changes.");
 chapter.summary.push("Bonding and structure explain conductivity, melting point, hardness and the properties of metals, ionic solids and molecular substances.","Acids and alkalis can be identified by indicators; neutralisation forms salt and water, while acids also react with metals and carbonates.","The reactivity series predicts displacement and extraction methods; redox involves electron transfer and corrosion can be controlled.","Reaction rates depend on successful collisions; temperature, concentration, surface area and catalysts affect rate, while energy profiles distinguish exothermic and endothermic reactions.");
-\nconst prior=list.find(x=>x.id===chapter.id);
+
+const prior=list.find(x=>x.id===chapter.id);
 if(prior){prior.sections.push(...chapter.sections);prior.sections[0].workedExamples=chapter.workedExamples;prior.workedExamples.push(...chapter.workedExamples);prior.practicalActivities.push(...chapter.practicalActivities);prior.questions.push(...chapter.questions);prior.summary.push(...chapter.summary);prior.objectives.push(...chapter.objectives);prior.seoDescription=chapter.seoDescription;}
 else list.unshift(chapter);
 
