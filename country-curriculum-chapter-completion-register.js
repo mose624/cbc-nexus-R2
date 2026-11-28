@@ -1575,31 +1575,60 @@
     "country": "Cameroon",
     "subjects": {
       "Biology": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "MINESEC (Ministry of Secondary Education); use the separate Francophone and Anglophone general-education programmes",
+        "officialSyllabusUrl": "https://www.minesec.gov.cm/web/index.php/fr/systeme-educatif/progammes-officiels",
+        "examBoard": "Cameroon GCE Board for Anglophone O-Level/A-Level; Francophone Baccalauréat pathway requires separate mapping",
+        "languageOfInstruction": "English in the Anglophone subsystem; French in the Francophone subsystem",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-dual-subsystem-programme-portals-verified; class-level-subject-syllabus-sequence-review-pending"
       },
       "Chemistry": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "MINESEC (Ministry of Secondary Education); use the separate Francophone and Anglophone general-education programmes",
+        "officialSyllabusUrl": "https://www.minesec.gov.cm/web/index.php/fr/systeme-educatif/progammes-officiels",
+        "examBoard": "Cameroon GCE Board for Anglophone O-Level/A-Level; Francophone Baccalauréat pathway requires separate mapping",
+        "languageOfInstruction": "English in the Anglophone subsystem; French in the Francophone subsystem",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-dual-subsystem-programme-portals-verified; class-level-subject-syllabus-sequence-review-pending"
       },
       "Physics": {
-        "officialAuthority": null,
-        "officialSyllabusUrl": null,
-        "examBoard": null,
-        "languageOfInstruction": null,
+        "officialAuthority": "MINESEC (Ministry of Secondary Education); use the separate Francophone and Anglophone general-education programmes",
+        "officialSyllabusUrl": "https://www.minesec.gov.cm/web/index.php/fr/systeme-educatif/progammes-officiels",
+        "examBoard": "Cameroon GCE Board for Anglophone O-Level/A-Level; Francophone Baccalauréat pathway requires separate mapping",
+        "languageOfInstruction": "English in the Anglophone subsystem; French in the Francophone subsystem",
         "chapterCount": null,
         "chapters": [],
-        "status": "curriculum-mapping-required"
+        "status": "official-dual-subsystem-programme-portals-verified; class-level-subject-syllabus-sequence-review-pending"
+      },
+      ": "Cameroon",
+    "subjects": {
+      "Biology": {
+        "officialAuthority": "MINESEC (Ministry of Secondary Education); use the separate Francophone and Anglophone general-education programmes",
+        "officialSyllabusUrl": "https://www.minesec.gov.cm/web/index.php/fr/systeme-educatif/progammes-officiels",
+        "examBoard": "Cameroon GCE Board for Anglophone O-Level/A-Level; Francophone Baccalauréat pathway requires separate mapping",
+        "languageOfInstruction": "English in the Anglophone subsystem; French in the Francophone subsystem",
+        "chapterCount": null,
+        "chapters": [],
+        "status": "official-dual-subsystem-programme-portals-verified; class-level-subject-syllabus-sequence-review-pending"
+      },
+      "Chemistry": {
+        "officialAuthority": "MINESEC (Ministry of Secondary Education); use the separate Francophone and Anglophone general-education programmes",
+        "officialSyllabusUrl": "https://www.minesec.gov.cm/web/index.php/fr/systeme-educatif/progammes-officiels",
+        "examBoard": "Cameroon GCE Board for Anglophone O-Level/A-Level; Francophone Baccalauréat pathway requires separate mapping",
+        "languageOfInstruction": "English in the Anglophone subsystem; French in the Francophone subsystem",
+        "chapterCount": null,
+        "chapters": [],
+        "status": "official-dual-subsystem-programme-portals-verified; class-level-subject-syllabus-sequence-review-pending"
+      },
+      "Physics": {
+        "officialAuthority": "MINESEC (Ministry of Secondary Education); use the separate Francophone and Anglophone general-education programmes",
+        "officialSyllabusUrl": "https://www.minesec.gov.cm/web/index.php/fr/systeme-educatif/progammes-officiels",
+        "examBoard": "Cameroon GCE Board for Anglophone O-Level/A-Level; Francophone Baccalauréat pathway requires separate mapping",
+        "languageOfInstruction": "English in the Anglophone subsystem; French in the Francophone subsystem",
+        "chapterCount": null,
+        "chapters": [],
+        "status": "official-dual-subsystem-programme-portals-verified; class-level-subject-syllabus-sequence-review-pending"
       },
       "Mathematics": {
         "officialAuthority": null,
