@@ -84,3 +84,9 @@
 .cn-notes .chapter-choice small{display:block;margin-top:5px;color:var(--cn-muted);font-weight:600}
 .cn-notes .chapter-choice.active{background:#e8f1ff!important;border:2px solid var(--cn-blue)!important}
 .cn-notes .chapter-choice:hover{border-color:var(--cn-blue)!important;box-shadow:0 4px 12px #071a3d12}
+
+.cn-notes .extended-practice{margin-top:20px;padding:16px;border:1px solid #c9ddeb;border-radius:12px;background:linear-gradient(135deg,#edf7ff,#f0fbf7)}
+.cn-notes .extended-practice .question{background:#fff;border:1px solid #d7e5ef;border-radius:9px;margin:9px 0;padding:10px}
+.cn-notes .extended-practice summary{cursor:pointer;font-weight:800;color:#123b75}
+.cn-notes .extended-practice .answer{display:none;padding:12px 8px 4px;line-height:1.7}
+.cn-notes .extended-practice details[open] .answer{display:block}
