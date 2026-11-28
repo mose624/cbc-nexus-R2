@@ -603,6 +603,118 @@ item.questions.forEach((q,i)=>{html+='<details class="question"><summary><strong
 html+='</section>';return html;
 }
 
+function igcseAdditionalBatch(ch){
+const bank={
+"Ecosystems, resource use and sustainable management":{
+sections:[
+["Ecosystems and levels of organisation","An ecosystem consists of a community of organisms interacting with one another and with the non-living environment. A population is all members of one species in an area; a community is all populations there. A habitat is the place where an organism lives, while a niche describes its role and interactions. Abiotic factors include light, temperature, water availability, pH and mineral content. Biotic factors include food supply, competition, predation and disease."],
+["Food chains, food webs and energy transfer","A producer converts light energy into chemical energy, usually by photosynthesis. Consumers obtain energy by feeding on organisms. Decomposers break down dead material and release mineral ions for reuse. Arrows in food chains point from the organism eaten to the consumer. Energy is lost between trophic levels through respiration, movement, heat, waste and uneaten material, so less energy is available at higher levels."],
+["Population size and limiting factors","Population size changes through births, deaths, immigration and emigration. Carrying capacity is the population an environment can support over time. Limiting factors such as food, water, space, disease and predation can restrict growth. Quadrat sampling estimates abundance of stationary organisms; random sampling reduces bias. Transects reveal changes along an environmental gradient."],
+["Resource use, pollution and conservation","Natural resources may be renewable or non-renewable. Unsustainable harvesting can reduce populations faster than they recover. Pollution may affect air, water and soil; eutrophication occurs when excess nutrients cause algal growth, reduced light penetration and oxygen depletion as decomposers respire. Conservation measures include protected areas, habitat restoration, quotas, sustainable forestry and pollution controls."],
+["Fieldwork, data and evaluating management","A field investigation should define the question, select a suitable sampling method, record abiotic and biotic measurements, repeat observations and consider limitations. Mean = total of measurements ÷ number of measurements. Percentage change = (new value − original value) ÷ original value × 100. Evaluate management by considering ecological effectiveness, cost, community impacts, enforcement and long-term sustainability."]
+],
+questions:[
+["Define an ecosystem.","An ecosystem is a community of organisms interacting with one another and with the non-living components of their environment."],
+["Distinguish a population from a community.","A population is members of one species in an area; a community consists of all the populations of different species in that area."],
+["Explain why energy decreases between trophic levels.","Energy is transferred to the environment through respiration and heat, movement, waste and uneaten material. Not all biomass is consumed or digested."],
+["In grass → rabbit → fox, identify the producer and secondary consumer.","Grass is the producer; the fox is the secondary consumer."],
+["State two abiotic and two biotic factors affecting a plant population.","Abiotic: light intensity and water availability. Biotic: herbivory and competition."],
+["A quadrat survey records 18 plants in 0.5 m². Estimate density per m².","Density = 18 ÷ 0.5 = 36 plants m⁻²."],
+["Explain how excess fertiliser can cause fish deaths in a lake.","Nutrients stimulate algal growth. Algae block light and die; decomposers break down the dead material and use dissolved oxygen, potentially causing oxygen levels to fall below that needed by fish."],
+["Give one advantage and one limitation of using quadrats.","They provide a repeatable estimate for stationary organisms; they are unsuitable for mobile animals and results depend on sample size and placement."],
+["A forest area falls from 250 ha to 200 ha. Calculate percentage decrease.","Decrease = 50 ha. Percentage decrease = 50 ÷ 250 × 100 = 20%."],
+["Evaluate one reason why conservation projects should involve local communities.","Local participation can improve knowledge, acceptance and compliance, and create livelihoods linked to conservation. However, projects also need resources, clear rules and monitoring to remain effective."]
+]},
+"Homeostasis, control systems and the kidney":{
+sections:[
+["Homeostasis and negative feedback","Homeostasis is the maintenance of a relatively stable internal environment despite external or internal change. A control system includes receptors that detect change, coordination centres that process information and effectors that produce a response. Negative feedback reverses a deviation from a set point; it reduces the original stimulus and helps restore normal conditions."],
+["Thermoregulation in humans","The hypothalamus monitors blood temperature. When body temperature rises, skin arterioles dilate and sweat production increases; evaporation transfers thermal energy away from the skin. When temperature falls, skin arterioles constrict, sweating decreases and skeletal muscles may shiver. Behavioural responses, such as seeking shade or adding clothing, also contribute."],
+["Blood glucose regulation","When blood glucose rises, pancreatic beta cells release insulin. Insulin promotes glucose uptake by cells and conversion of glucose to glycogen in liver and muscle, lowering blood glucose. When blood glucose falls, alpha cells release glucagon, stimulating glycogen breakdown and glucose release by the liver. These hormones act through negative feedback."],
+["Kidney function and ultrafiltration","The kidneys remove urea and regulate water and ion balance. Blood is filtered under pressure at the glomerulus into Bowman's capsule. Small molecules such as water, glucose, ions and urea enter the filtrate; blood cells and most plasma proteins remain in the blood. Selective reabsorption returns all glucose in a healthy person and appropriate amounts of water and ions to the blood."],
+["ADH, urine concentration and dialysis","When blood water potential falls, the pituitary releases more ADH. ADH increases the permeability of collecting ducts to water, so more water is reabsorbed and a smaller volume of concentrated urine is produced. When water potential rises, less ADH is released. Dialysis removes wastes and helps control ion and water balance when kidneys fail, but it does not fully replace all kidney functions."]
+],
+questions:[
+["Define homeostasis.","Homeostasis is the maintenance of a relatively stable internal environment within narrow limits."],
+["Name the three main components of a homeostatic control system.","Receptors, a coordination centre and effectors."],
+["Explain negative feedback.","A change is detected and a response acts to oppose the original change, moving the condition back towards its normal range."],
+["State two responses when body temperature rises.","Sweating increases and skin arterioles dilate, increasing heat loss."],
+["Which pancreatic cells secrete insulin?","Beta cells in the islets of Langerhans."],
+["Explain how glucagon raises blood glucose.","Glucagon stimulates the liver to break down glycogen and release glucose into the blood."],
+["What is ultrafiltration?","It is pressure-driven filtration of small molecules from blood in the glomerulus into Bowman's capsule; cells and most large plasma proteins remain in the blood."],
+["Why is glucose normally absent from urine?","Filtered glucose is selectively reabsorbed from the nephron into the blood, mainly in the proximal convoluted tubule."],
+["Explain the effect of increased ADH secretion.","Collecting ducts become more permeable to water, more water is reabsorbed, and urine volume decreases while urine becomes more concentrated."],
+["A person produces 1.2 dm³ urine in 24 hours. Calculate the mean volume per hour in cm³.","1.2 dm³ = 1200 cm³. Mean per hour = 1200 ÷ 24 = 50 cm³ h⁻¹."]
+]},
+"Acids, bases, buffers and pH calculations":{
+sections:[
+["Acid and base definitions","In aqueous solution, a Brønsted–Lowry acid donates a proton and a Brønsted–Lowry base accepts a proton. A conjugate acid–base pair differs by one proton. Strong acids ionise almost completely in water; weak acids ionise only partially. Strength describes extent of ionisation, not concentration."],
+["pH and hydrogen ion concentration","pH = −log₁₀[H⁺], where [H⁺] is in mol dm⁻³. Therefore [H⁺] = 10⁻ᵖᴴ. A one-unit decrease in pH corresponds to a tenfold increase in hydrogen ion concentration. For dilute strong monoprotic acids, concentration may approximate [H⁺], but weak acids require an equilibrium treatment."],
+["Ka and weak acid equilibrium","For HA ⇌ H⁺ + A⁻, Ka = [H⁺][A⁻]/[HA]. A larger Ka indicates greater acid dissociation at a given temperature. pKa = −log₁₀Ka. The approximation [H⁺] ≈ √(Ka × c) may be used for a sufficiently weak monoprotic acid when dissociation is small relative to its initial concentration."],
+["Buffers and their action","A buffer resists changes in pH when small amounts of acid or alkali are added. An acidic buffer contains a weak acid and its conjugate base, often supplied as a salt. Added H⁺ is removed by the conjugate base; added OH⁻ is neutralised by the weak acid. Buffer capacity is limited by the amounts of the two components."],
+["Titration curves and indicators","A titration curve plots pH against volume of titrant added. The equivalence point is where stoichiometrically equivalent amounts have reacted; the end point is the indicator colour change. A suitable indicator changes colour over the steep section of the curve. pH calculations must account for mole ratios and total volume after mixing."]
+],
+questions:[
+["Define a Brønsted–Lowry acid and base.","An acid donates a proton; a base accepts a proton."],
+["Calculate pH when [H⁺] = 1.0 × 10⁻³ mol dm⁻³.","pH = −log₁₀(1.0 × 10⁻³) = 3.00."],
+["Calculate [H⁺] for a solution of pH 4.5.","[H⁺] = 10⁻⁴·⁵ = 3.16 × 10⁻⁵ mol dm⁻³ (3 s.f.)."],
+["Explain the difference between a strong acid and a concentrated acid.","Strength describes the extent of ionisation; concentration describes the amount of acid per unit volume. A strong acid can be dilute and a weak acid can be concentrated."],
+["Write the expression for Ka of HA ⇌ H⁺ + A⁻.","Ka = [H⁺][A⁻]/[HA], using equilibrium concentrations."],
+["What is a conjugate base?","It is the species formed when an acid donates a proton."],
+["Explain how an acidic buffer removes added hydroxide ions.","The weak acid donates H⁺ to react with OH⁻, forming water and the conjugate base, so the pH changes only slightly."],
+["A 25.0 cm³ sample of 0.100 mol dm⁻³ acid reacts 1:1 with alkali. Calculate acid moles.","Volume = 0.0250 dm³. n = cV = 0.100 × 0.0250 = 0.00250 mol."],
+["Why is an indicator chosen to match the titration curve?","Its colour-change range should lie within the steep pH change near the equivalence point, reducing end-point error."],
+["A pH changes from 3 to 5. By what factor does [H⁺] change?","It decreases by a factor of 100 because a two-unit pH increase corresponds to a 100-fold decrease in hydrogen ion concentration."]
+]},
+"Thermal physics: ideal gases and kinetic theory":{
+sections:[
+["Temperature and the kinetic model","Temperature in kelvin is proportional to the average random kinetic energy of particles in an ideal gas. Gas particles move randomly and collide with one another and the container walls. The ideal-gas model assumes particles have negligible volume, no intermolecular forces except during collisions, and perfectly elastic collisions."],
+["Pressure and molecular collisions","Gas pressure results from particles colliding with container walls and changing momentum. Increasing temperature at constant volume increases average particle speed and collision rate and force, so pressure rises. Increasing volume at constant temperature reduces collision frequency per unit area and pressure falls."],
+["Boyle's and Charles's laws","For a fixed mass of gas at constant temperature, pV = constant (Boyle's law). At constant pressure, V/T = constant (Charles's law), with temperature in kelvin. For a fixed amount of ideal gas, pV/T is constant."],
+["The ideal gas equation","The ideal gas equation is pV = nRT, where p is pressure in pascals, V volume in m³, n amount in mol, R = 8.31 J mol⁻¹ K⁻¹ and T absolute temperature in kelvin. Convert cm³ to m³ and °C to K before substitution."],
+["Experimental reasoning and limitations","A real gas behaves most ideally at low pressure and high temperature, where particles are relatively far apart and intermolecular forces are less significant. Measurements should be repeated, temperature allowed to stabilise, and pressure and volume readings taken without parallax. Discuss leaks and heat exchange as possible errors."]
+],
+questions:[
+["Convert 27°C to kelvin.","T = 27 + 273 = 300 K (to the precision commonly used in school calculations)."],
+["State the ideal gas equation.","pV = nRT."],
+["A gas occupies 0.020 m³ at 100 000 Pa. Calculate pV.","pV = 100 000 × 0.020 = 2 000 Pa m³ = 2 000 J."],
+["Explain why gas pressure increases when temperature rises at constant volume.","Particles have greater average kinetic energy and move faster, causing more frequent and larger momentum changes at the container walls."],
+["State Boyle's law.","For a fixed mass of gas at constant temperature, pressure is inversely proportional to volume; pV is constant."],
+["A gas at 100 kPa occupies 2.0 dm³. It is compressed to 1.0 dm³ at constant temperature. Find the new pressure.","p₁V₁=p₂V₂, so p₂=(100×2.0)/1.0=200 kPa."],
+["Why must temperature be in kelvin in gas-law calculations?","Gas laws relate to absolute temperature, measured from absolute zero; Celsius values do not have a proportional relationship with molecular kinetic energy."],
+["Calculate the volume in m³ of 0.50 mol ideal gas at 300 K and 100 000 Pa. Use R=8.31.","V=nRT/p=(0.50×8.31×300)/100000=0.012465 m³ ≈ 0.0125 m³."],
+["State two assumptions of the ideal gas model.","Particles have negligible volume and no intermolecular forces except during collisions; collisions are perfectly elastic and motion is random."],
+["When does a real gas behave most like an ideal gas?","At low pressure and high temperature, where particles are far apart and intermolecular forces are less significant."]
+]},
+"Sequences, series and binomial expansion":{
+sections:[
+["Arithmetic sequences and series","An arithmetic sequence has a constant difference d between consecutive terms. The nth term is uₙ = a + (n−1)d. The sum of the first n terms is Sₙ = n/2[2a+(n−1)d] or n/2(a+l), where l is the final term."],
+["Geometric sequences and series","A geometric sequence has a constant ratio r between consecutive terms. The nth term is uₙ = arⁿ⁻¹. For r ≠ 1, Sₙ = a(1−rⁿ)/(1−r). An infinite geometric series converges when |r|<1, with sum S∞ = a/(1−r)."],
+["Sigma notation and proof","Sigma notation represents a sum over a defined range of integer values. Expand the first few terms to check the index and formula. Proof by mathematical induction requires a base case, an assumption that the statement holds for n=k, and a demonstration that it then holds for n=k+1."],
+["Binomial expansion for positive integer powers","For a positive integer n, (a+b)ⁿ can be expanded using binomial coefficients: Σ from r=0 to n of nCr aⁿ⁻ʳbʳ. Coefficients can be found from Pascal's triangle or factorials. Keep powers and signs organised term by term."],
+["General binomial expansion and approximation","For fractional or negative powers, (1+x)ⁿ = 1 + nx + n(n−1)x²/2! + …, valid for |x|<1. For an approximation, retain the required number of terms and estimate the size of the first omitted term. Rewrite expressions into the form (1+x)ⁿ before expanding."]
+],
+questions:[
+["Find the nth term of 4, 7, 10, 13, …","The first term is 4 and common difference is 3. uₙ=4+(n−1)3=3n+1."],
+["Find the 20th term of an arithmetic sequence with a=5 and d=2.","u₂₀=5+(20−1)2=43."],
+["Find the sum of the first 10 terms of 3, 6, 9, …","S₁₀=10/2(3+30)=5×33=165."],
+["Find the 6th term of a geometric sequence with a=2 and r=3.","u₆=2×3⁵=486."],
+["Find the sum to infinity for a=12 and r=1/3.","S∞=a/(1−r)=12/(1−1/3)=18. Since |r|<1, the series converges."],
+["State the condition for an infinite geometric series to have a finite sum.","The common ratio must satisfy |r|<1."],
+["Expand (x+2)³.","x³+6x²+12x+8."],
+["Find the coefficient of x² in (1+2x)⁴.","The x² term is ⁴C₂(2x)² = 6×4x² = 24x², so the coefficient is 24."],
+["Write the first three terms of (1+x)⁻¹.","1 − x + x² − …, valid for |x|<1."],
+["Explain the key steps in proof by mathematical induction.","Verify the base case, assume the statement is true for n=k, then use that assumption to prove it for n=k+1. Conclude it holds for all integers in the stated range."]
+]}
+};
+const item=bank[ch.title];
+if(!item)return "";
+let html='<section class="deep-guide igcse-additional-batch"><h3>Cambridge syllabus extension — detailed subject notes</h3><p>Original CBE Nexus learning material. Confirm the exact syllabus code, option and examination year; this is not Cambridge-endorsed content.</p>';
+item.sections.forEach((s,i)=>{html+='<div class="deep-task"><h4>'+(i+1)+'. '+esc(s[0])+'</h4><p>'+esc(s[1])+'</p></div>';});
+html+='<h3>10 topic-specific examination questions with guided answers</h3><p class="status">Attempt each question before opening the worked guidance.</p>';
+item.questions.forEach((q,i)=>{html+='<details class="question"><summary><strong>Question '+(i+1)+'. '+esc(q[0])+'</strong></summary><div class="answer show"><strong>Guided answer:</strong> '+esc(q[1])+'</div></details>';});
+html+='</section>';return html;
+}
+
 function selectDiagram(chapter){
  const t=(chapter.subject+" "+chapter.title+" "+chapter.unit).toLowerCase();
  const has=(...w)=>w.some(x=>t.includes(x));
@@ -682,7 +794,7 @@ if(!found.length){reader.innerHTML='<h2>No published chapter matches these filte
 const c=found.find(x=>x.title===activeChapterTitle)||found[0];
 activeChapterTitle=c.title;
 const chapterPicker='<section class="chapter-picker"><h3>Choose a chapter to read</h3><p class="status">Click any chapter below to open its full notes, diagrams, worked examples and practice questions.</p><div class="chapter-picker-list">'+found.map(x=>'<button type="button" class="chapter-choice '+(x.title===c.title?'active':'')+'" data-chapter-title="'+esc(x.title)+'"><span>'+esc(x.title)+'</span><small>'+esc(x.unit)+' · '+esc(x.stage)+'</small></button>').join('')+'</div></section>';
-reader.innerHTML='<div class="meta"><span class="tag">'+esc(c.stage)+'</span><span class="tag">'+esc(c.subject)+'</span><span class="tag">'+esc(c.unit)+'</span></div><h2>'+esc(c.title)+'</h2><p class="status">Original CBE Nexus study chapter • '+found.length+' matching chapter(s)</p><div class="outcomes"><strong>Learning objectives</strong><ul>'+c.outcomes.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>'+deepLearning(c)+topicEnrichment(c)+c.sections.map((s,i)=>'<h3>'+((i+1)+". ")+esc(s[0])+'</h3><p>'+esc(s[1])+'</p>').join("")+'<figure class="diagram"><figcaption>Concept diagram — labelled teaching illustration</figcaption>'+diagram(selectDiagram(c))+'<p class="status">Schematic teaching illustration. Refer to the relevant syllabus for the required depth and terminology.</p></figure><div class="worked"><strong>Worked example / application</strong><p>'+esc(c.worked)+'</p></div>' + (c.stage==="Cambridge IGCSE"?igcseExpansion(c)+igcseSpecificExpansion(c)+igcseNextBatch(c)+igcseFurtherBatch(c)+igcseFinalBatch(c):"") + (c.stage==="Cambridge AS & A Level"?alevelCoreExpansion(c):"") + '<div class="exam-tip"><strong>Examination technique</strong><p>Show each step, state units where applicable, use precise subject vocabulary and check that your answer addresses the command word. For explain questions, link cause and effect; for compare questions, make paired comparisons; for evaluate questions, weigh evidence and reach a justified judgement. These are original learning notes, not Cambridge-endorsed publications.</p></div><section class="test"><h3>Chapter test — original practice questions</h3><p class="status">Select an answer, then reveal the explanation. These questions are newly written for CBE Nexus and are not copied from Cambridge examination papers.</p>'+c.test.map((t,i)=>'<div class="question"><label>'+(i+1)+'. '+esc(t[0])+'</label>'+t[1].map((o,j)=>'<label style="font-weight:500"><input style="width:auto;margin-right:7px" type="radio" name="cnq'+i+'" value="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</label>').join("")+'<button class="secondary" type="button" data-check="'+i+'">Check answer</button><div class="answer" id="cnAnswer'+i+'"></div></div>').join("")+'</section>';
+reader.innerHTML='<div class="meta"><span class="tag">'+esc(c.stage)+'</span><span class="tag">'+esc(c.subject)+'</span><span class="tag">'+esc(c.unit)+'</span></div><h2>'+esc(c.title)+'</h2><p class="status">Original CBE Nexus study chapter • '+found.length+' matching chapter(s)</p><div class="outcomes"><strong>Learning objectives</strong><ul>'+c.outcomes.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>'+deepLearning(c)+topicEnrichment(c)+c.sections.map((s,i)=>'<h3>'+((i+1)+". ")+esc(s[0])+'</h3><p>'+esc(s[1])+'</p>').join("")+'<figure class="diagram"><figcaption>Concept diagram — labelled teaching illustration</figcaption>'+diagram(selectDiagram(c))+'<p class="status">Schematic teaching illustration. Refer to the relevant syllabus for the required depth and terminology.</p></figure><div class="worked"><strong>Worked example / application</strong><p>'+esc(c.worked)+'</p></div>' + (c.stage==="Cambridge IGCSE"?igcseExpansion(c)+igcseSpecificExpansion(c)+igcseNextBatch(c)+igcseFurtherBatch(c)+igcseFinalBatch(c)+igcseAdditionalBatch(c):"") + (c.stage==="Cambridge AS & A Level"?alevelCoreExpansion(c):"") + '<div class="exam-tip"><strong>Examination technique</strong><p>Show each step, state units where applicable, use precise subject vocabulary and check that your answer addresses the command word. For explain questions, link cause and effect; for compare questions, make paired comparisons; for evaluate questions, weigh evidence and reach a justified judgement. These are original learning notes, not Cambridge-endorsed publications.</p></div><section class="test"><h3>Chapter test — original practice questions</h3><p class="status">Select an answer, then reveal the explanation. These questions are newly written for CBE Nexus and are not copied from Cambridge examination papers.</p>'+c.test.map((t,i)=>'<div class="question"><label>'+(i+1)+'. '+esc(t[0])+'</label>'+t[1].map((o,j)=>'<label style="font-weight:500"><input style="width:auto;margin-right:7px" type="radio" name="cnq'+i+'" value="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</label>').join("")+'<button class="secondary" type="button" data-check="'+i+'">Check answer</button><div class="answer" id="cnAnswer'+i+'"></div></div>').join("")+'</section>';
 reader.insertAdjacentHTML("afterbegin",chapterPicker);
 reader.querySelectorAll("[data-chapter-title]").forEach(b=>b.addEventListener("click",()=>{activeChapterTitle=b.dataset.chapterTitle;render();reader.scrollIntoView({behavior:"smooth",block:"start"});}));
 reader.querySelectorAll("[data-check]").forEach(b=>b.addEventListener("click",()=>{const i=Number(b.dataset.check),q=c.test[i],selected=reader.querySelector('input[name="cnq'+i+'"]:checked'),box=$("cnAnswer"+i);box.classList.add("show");box.textContent=selected&&Number(selected.value)===q[2]?"Correct. "+q[3]:"Not quite. Correct answer: "+String.fromCharCode(65+q[2])+". "+q[3];}));
