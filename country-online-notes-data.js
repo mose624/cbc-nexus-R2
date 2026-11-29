@@ -55,3 +55,6 @@ window.CBE_COUNTRY_NOTES["Cabo Verde"] = {curriculum:"Cabo Verde • Ensino Secu
 
 /* Guiné-Bissau is available in the country selector; chapters load from the INDE-aligned 9.º ano module. */
 window.CBE_COUNTRY_NOTES["Guiné-Bissau"] = {curriculum:"Guiné-Bissau • Ensino Básico • 3.º ciclo (7.º–9.º anos)",authority:"Ministério da Educação Nacional; INDE",source:"https://pt.scribd.com/document/1069278815/Ciencias-da-vida-Rev",levels:{}};
+
+/* The Gambia is available in the country selector; Grade 9 notes load from the Upper Basic module. */
+window.CBE_COUNTRY_NOTES["The Gambia"] = {curriculum:"The Gambia • Upper Basic Education • Grade 7–9",authority:"MoBSE; CREDD",source:"https://mobse-website.org/education/curriculum-and-learning",levels:{}};
