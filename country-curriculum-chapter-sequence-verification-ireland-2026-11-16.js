@@ -18,8 +18,8 @@ export const countryCurriculumVerification = {
       "officialMapping": "Junior Cycle Science integrates chemistry within its Chemical World strand. Senior Cycle Chemistry remains a distinct current subject pathway; NCCA has approved development of a new Physical Science specification (formerly Physics and Chemistry) for planned introduction from September 2027, subject to ministerial approval.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
-      "cbeNexusChaptersWritten": 0,
-      "notes": "Do not infer textbook chapter counts from curriculum themes, standards or examination units."
+      "cbeNexusChaptersWritten": 1,
+      "notes": "One original CBE Nexus supplementary chapter is published for the revised September 2025 Leaving Certificate Chemistry specification. It contains 53 teaching sections, 10,824 learner-facing body words, 54 revision questions and eight FAQs. The official textbook chapter count remains unverified; this is not an official textbook contents sequence."
     },
     {
       "subject": "Physics",
