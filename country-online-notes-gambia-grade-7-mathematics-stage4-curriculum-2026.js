@@ -141,6 +141,11 @@ u.summary=[u.title+" — review the key definitions, rules and worked examples, 
 u.questions=u.questions.map((q,i)=>({q:q[0],a:q[1],marks:2,category:i<5?"Knowledge":i<10?"Understanding":"Application and problem solving"}));
 u.curriculumContext="MoBSE Stage 4 Mathematics syllabus covers Grades 7–9. This CBE Nexus chapter is written for Grade 7 foundation learning; the public copy of the official syllabus did not provide a verified Grade 7-only chapter sequence. Follow the current school scheme of work and CREDD teacher guidance.";
 u.sourceReferences=sourceReferences;
+u.aiSearchFAQs=[
+{q:"What does this Grade 7 Mathematics chapter cover?",a:u.title+" for learners in The Gambia’s Upper Basic Education."},
+{q:"Are these notes based on the Gambian mathematics curriculum?",a:"They are written within the Gambian MoBSE Stage 4 Mathematics learning area for Grades 7–9. They are a Grade 7 foundation sequence, not a claim to reproduce an official Grade 7-only chapter order."},
+{q:"Do the notes include revision questions and worked examples?",a:"Yes. Each chapter includes explanations, worked examples, practical activities and 15 revision questions with answers."}
+];
 u.paperDuration="45–60 minutes";
 u.geo="The Gambia";u.locale="en_GM";u.language="en";
 u.practicalActivities=[u.activity];
