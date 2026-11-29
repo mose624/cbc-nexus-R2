@@ -79,3 +79,6 @@ window.CBE_COUNTRY_NOTES["Burundi"] = {curriculum:"Burundi • Enseignement fond
 
 /* Democratic Republic of the Congo — 8ème année EB, Domaine d'Apprentissage des Sciences. */
 window.CBE_COUNTRY_NOTES["Democratic Republic of the Congo"] = {curriculum:"RDC • 8ème année de l’Éducation de Base",authority:"Ministère de l’Éducation Nationale et Nouvelle Citoyenneté • DIPROMAD",source:"https://edu-nc.gouv.cd/programmes-nationaux",levels:{}};
+
+/* Republic of the Congo — Classe de Troisième, préparation BEPC. */
+window.CBE_COUNTRY_NOTES["Republic of the Congo"] = {curriculum:"République du Congo • Collège • Classe de Troisième • BEPC",authority:"MEPPSA • INRAP",source:"https://www.sgg.cg/JO/2022/congo-jo-2022-36.pdf",levels:{}};
