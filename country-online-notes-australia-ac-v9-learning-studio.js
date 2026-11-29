@@ -13,7 +13,7 @@ r.languages="English is the principal language of instruction; multilingual and 
 r.notice="Original CBE Nexus supplementary material aligned to selected Australian Curriculum v9.0 content. It is not an official ACARA publication, adopted textbook or substitute for state/territory course documents.";
 r.levels=r.levels||{};const L=r.levels[level]||(r.levels[level]={});
 const make=(subject,id,title,sections,objectives,example,activity,summary,questions,seo)=>({
-id,title,level,objectives,sections,example,activity,summary,questions,paperDuration:"60 minutes",
+id,title,level,objectives,sections,example,activity,summary,questions:questions.map(q=>Array.isArray(q)?({q:q[0],a:q[1],marks:2}):q),paperDuration:"60 minutes",
 seoTitle:seo[0],seoDescription:seo[1],seoKeywords:seo[2],
 curriculumAlignment:"Australian Curriculum v9.0 content and achievement standards; this is a CBE Nexus subject-focused learning sequence, not an official textbook chapter order.",
 assessmentNotice:"Original practice questions and suggested answers; not official NAPLAN, state examination or senior certificate questions."
