@@ -70,3 +70,6 @@ window.CBE_COUNTRY_NOTES["Niger"] = {curriculum:"Niger • Enseignement secondai
 
 /* Chad is registered in the country selector; Grade 3 notes load from the national Enseignement moyen curriculum module. */
 window.CBE_COUNTRY_NOTES["Chad"] = {curriculum:"Tchad • Enseignement moyen • Classe de Troisième",authority:"Ministère de l’Éducation nationale; Centre National des Curricula",source:"https://tchadeducation.com/wp-content/uploads/2023/12/Tchad-Programmes-de-lEnseignement-Moyen.pdf",levels:{}};
+
+/* Central African Republic — Troisième curriculum module registration. */
+window.CBE_COUNTRY_NOTES["Central African Republic"] = {curriculum:"République centrafricaine • Premier cycle secondaire • Troisième",authority:"Ministère de l'Éducation nationale",source:"https://www.mineduc-rca.net/",levels:{}};
