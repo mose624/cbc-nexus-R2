@@ -44,3 +44,18 @@
 2. Map the units more granularly to official Phase 4 knowledge and practices statements and include local Aotearoa contexts with attributed sources.
 3. Add further Year 10 mathematics and statistics learning sequences based on the official 2026 content.
 4. Test the live country selector, chapter selector, metadata and reader on the deployed website before claiming public availability.
+
+
+## New Zealand Year 10 Biology — life-process expansion (29 November 2026)
+
+Added six detailed learner-facing sections to the existing Phase 4 Biology study pathway:
+- Photosynthesis: light capture, limiting factors and links between energy and matter.
+- Investigating photosynthesis: destarching, iodine starch test, safe ethanol handling and limitations.
+- Cellular respiration: aerobic respiration, ATP, mitochondria and distinction from breathing.
+- Diffusion, osmosis and exchange surfaces, including a potato-cylinder mass investigation.
+- Plant transport: xylem, phloem, transpiration and potometer limitations.
+- Homeostasis and negative feedback, including mammalian thermoregulation.
+
+The question bank increased from 20 to 35 questions. Verified learner-visible content now has 18 sections, 35 revision questions and 3,205 words counted from section headings and teaching bodies only. This remains below the project's 10,000-word chapter target; it is a further expansion, not a completed textbook-length chapter. Official Phase 4 sequence includes photosynthesis, cellular respiration, diffusion, thermoregulation and practical investigation of these processes; see the official Ministry/Tāhūrangi Phase 4 Science sequence: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p. The Science Years 0–10 2026 curriculum begins 1 January 2027; Years 9–10 full implementation is required by 31 December 2027. The existing 2007 Science curriculum remains in force during the transition until 1 January 2027.
+
+Repository data file update commit: cb7f4dd4592035fa4935e656f12d73706111f681. JavaScript syntax and mock reader-data loading passed after re-fetching the committed file. Live deployment, production rendering and search indexing were not verified.
