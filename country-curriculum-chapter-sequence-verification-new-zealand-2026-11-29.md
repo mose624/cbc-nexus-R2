@@ -126,3 +126,25 @@ Official references:
 - Ministry of Education implementation statement: https://www.education.govt.nz/our-work/legislation/secondary-legislation/national-curriculum-statement-2026
 
 Verification: JavaScript syntax check passed; mock country registry load passed; Chemistry unit contains 19 sections including the new curriculum map. Live deployment, page rendering in production, crawling, indexing and ranking remain unverified.
+
+
+## Physics and Mathematics curriculum audit — 29 November 2026
+
+### Physics / Physical Science pathway
+- Reframed as a CBE Nexus Physics study pathway within integrated NZC Science, not a standalone national Year 10 Physics course.
+- Added a year-level map distinguishing Year 9 motion/position-time graphs, electric charge and circuits, waves/sound/light, and Year 10 acceleration, F = ma, Newton's laws, action-reaction and air-resistance/buoyancy investigations.
+- Re-labelled velocity-time graphs and selected advanced energy treatments as extension where they are not explicit year-specific requirements.
+- Existing Physics section count: 7 including curriculum map. Further expansion is required before this unit can be considered comprehensive.
+- Official Phase 4 evidence: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p (see Physical Science, Matter Interactions and Energy, Motion and Forces).
+
+### Mathematics and Statistics
+- Reframed the unit around the six official strands: Number, Algebra, Measurement, Geometry, Statistics and Probability.
+- Added explicit Year 9–10 mapping and two substantive Number sections covering indices, roots, scientific notation, significant figures, ratios, percentages, GST, simple interest and compound interest.
+- Re-labelled simultaneous-equation methods and trigonometric ratios as extension where not explicitly required by the Phase 4 sequence; aligned right-triangle geometry to Pythagoras and similarity.
+- Existing Mathematics section count: 9 including curriculum map. Further expansion is required before this unit can be considered comprehensive.
+- Official Phase 4 evidence: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---mathematics-and-statistics-phase-4-years-9-10/5637291579.p (six strands, Year 9/Year 10 teaching sequence, number/algebra/measurement/geometry/statistics/probability).
+
+### Implementation and transition note
+The Science Phase 4 page states that the current Science curriculum remains in effect until 1 January 2027; the National Curriculum Statement 2026 requires Years 9–10 Science implementation to start on 1 January 2027 and be completed no later than 31 December 2027. The Mathematics and Statistics Years 0–10 2026 statement came into force on 1 January 2026 for state schools adopting The New Zealand Curriculum; the 2026 Phase 4 page states that it is replaced from 1 January 2027. Schools should follow the applicable curriculum statement and transition arrangements rather than assuming all subjects share the same transition date.
+
+Verification: JavaScript syntax check passed; mock registry load passed; Physics and Mathematics units found in the New Zealand Year 10 registry with 7 and 9 sections respectively. This is a scope and sequence audit, not evidence of complete textbook coverage. Production deployment, page rendering, crawling, indexing and ranking remain unverified.
