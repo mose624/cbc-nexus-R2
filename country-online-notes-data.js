@@ -58,3 +58,6 @@ window.CBE_COUNTRY_NOTES["Guiné-Bissau"] = {curriculum:"Guiné-Bissau • Ensin
 
 /* The Gambia is available in the country selector; Grade 9 notes load from the Upper Basic module. */
 window.CBE_COUNTRY_NOTES["The Gambia"] = {curriculum:"The Gambia • Upper Basic Education • Grade 7–9",authority:"MoBSE; CREDD",source:"https://mobse-website.org/education/curriculum-and-learning",levels:{}};
+
+/* Guinea is registered in the country selector; Grade 9 chapters are loaded by the supplementary collège module. */
+window.CBE_COUNTRY_NOTES["Guinea"] = {curriculum:"Guinée • Collège • 7ème–10ème année",authority:"Ministère de l’Enseignement Pré-universitaire et de l’Alphabétisation; INRAP",source:"https://mepua.gov.gn/",levels:{}};
