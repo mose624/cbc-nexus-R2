@@ -24,7 +24,7 @@ The table below is a work queue, not a completion claim. “Starter resource exi
 
 | No. | Country / education jurisdiction | Current status | Priority subjects | Full chapter standard |
 |---:|---|---|---|---|
-| 1 | Afghanistan | Grade 10 Biology chapter sequence mapped from MOE textbook (1398 SH); detailed chapters still need full expansion; other subjects awaiting official sequence checks | Biology, Chemistry, Physics, Mathematics | Sequence verified for archived Grade 10 Biology textbook only; current adoption not confirmed |
+| 1 | Afghanistan | Grade 10 Biology textbook sequence mapped; Chapter 1 expanded to 16 sections / about 2,040 visible teaching words; still below full-chapter target; other chapters and subjects pending | Biology, Chemistry, Physics, Mathematics | Sequence verified for archived Grade 10 Biology textbook only; current adoption not confirmed |
 | 2 | Armenia | Starter resource exists; national chapter sequence not yet verified | Biology, Chemistry, Physics, Mathematics | Not certified |
 | 3 | Azerbaijan | Starter resource exists; national chapter sequence not yet verified | Biology, Chemistry, Physics, Mathematics | Not certified |
 | 4 | Bangladesh | Starter resource exists; national chapter sequence not yet verified | Biology, Chemistry, Physics, Mathematics | Not certified |
