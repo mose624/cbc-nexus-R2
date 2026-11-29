@@ -153,6 +153,7 @@ summary:c.sections.map(x=>x[0]),
 curriculumContext:"Chapter title and sequence mapped from the Ministry of Education Grade 10 Biology textbook contents page (Pashto edition, print year 1398 SH). The detailed teaching explanations are original CBE Nexus supplementary material. Confirm the textbook edition and school scheme currently in use.",
 seoTitle:"Afghanistan Grade 10 Biology "+c.title+" Notes | CBE Nexus",
 metaDescription:"Study Afghanistan Grade 10 Biology "+c.title+" with textbook-sequenced explanations, applications, practical reasoning and original exam-style questions.",
+seoDescription:"Study Afghanistan Grade 10 Biology "+c.title+" with textbook-sequenced explanations, applications, practical reasoning and original exam-style questions.",
 seoKeywords:["Afghanistan Grade 10 Biology",c.title,"Afghan Biology textbook chapter "+(i+1),"Afghanistan biology revision","Dari Pashto Biology learning notes","CBE Nexus"],
 aiSearchFAQs:[{q:"Are these Afghanistan Grade 10 Biology chapters in textbook order?",a:"The chapter sequence follows the Ministry of Education Grade 10 Biology textbook contents page, Pashto edition, print year 1398 SH. Confirm the edition currently used by your school."},{q:"Are these official Ministry of Education notes or examination papers?",a:"No. The chapter sequence is mapped from a Ministry of Education textbook. The explanations and practice prompts are original CBE Nexus supplementary learning material."}],
 assessmentNotice:"Supplementary learning material; not an official examination paper or approved marking scheme."
