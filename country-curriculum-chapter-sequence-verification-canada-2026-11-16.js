@@ -41,11 +41,11 @@ export default {
     courses: ["MPM2D — Grade 10 Mathematics, Academic", "MFM2P — Grade 10 Mathematics, Applied"],
     courseCaveat: "Academic and Applied are distinct pathways with different expectations and emphases. The CBE Nexus study view is supplementary and must be checked against the student's current course outline.",
     financialLiteracy: "Ontario policy identifies a financial literacy graduation requirement within compulsory Grade 10 mathematics beginning September 2026.",
-    sources: ["https://www.ontario.ca/laws/regulation/250190", "https://www.ontario.ca/document/ontario-schools-kindergarten-grade-12-policy-and-program-requirements/school-and-board-information"],
-    notesStatus: "Long-form supplementary mathematics chapter added and runtime-verified; exact board unit sequence and textbook contents remain to be checked.",
+    sources: ["https://www.edu.gov.on.ca/eng/curriculum/secondary/math910curr.pdf", "https://www.ontario.ca/laws/regulation/250190", "https://www.ontario.ca/document/ontario-schools-kindergarten-grade-12-policy-and-program-requirements/school-and-board-information"],
+    notesStatus: "Long-form supplementary mathematics chapter added and runtime-verified; MPM2D acute-triangle sine/cosine laws and MFM2P imperial/metric and 3D measurement expectations explicitly distinguished. Exact board unit sequence and textbook contents remain to be checked.",
     chapterCount: null,
     textbookChapterCountVerified: false,
-    strandNotes: { Mathematics: { sections: 97, learnerFacingTeachingWords: 10002, questions: 20 } }
+    strandNotes: { Mathematics: { sections: 104, learnerFacingTeachingWords: 10783, questions: 20 } }
   },
   subjectOverview: {
     Biology: "Often integrated into elementary/lower-secondary Science; distinct senior-secondary Biology or Life Sciences courses vary by jurisdiction.",
