@@ -19,6 +19,17 @@ c.searchIntentKeywords=[
 "théorème de Thalès exercices corrigés 3ème","trigonométrie triangle rectangle exercices",
 "loi d'Ohm exercices corrigés 3ème","hérédité immunité système nerveux SVT 3ème"
 ];
+c.verifiedChapterSequence={
+"Mathématiques":[
+"Le théorème de Thalès","La trigonométrie dans le triangle rectangle","Les racines carrées","Fonctions linéaires et affines","Les statistiques","Calcul littéral : développement et factorisation","Équations, inéquations et systèmes","Théorème de Pythagore et réciproque","Vecteurs et translations","Repérage dans le plan : coordonnées","Géométrie dans l'espace : solides et volumes","Angles inscrits et polygones réguliers"
+],
+"Physique-Chimie":[
+"La loi d'Ohm","La puissance et l'énergie électrique","Les ions et les solutions","Les réactions chimiques","La vitesse","Oxydation et combustions","Acides, bases, sels et pH","Courant électrique : intensité et tension","Lentilles minces et l'œil","Le poids et la masse","Circuits en série et en dérivation","Les changements d'état de la matière"
+],
+"SVT":[
+"La grossesse et le développement de l'enfant","Le système nerveux","L'hérédité","La tectonique des plaques","L'immunité","La contraception et la planification familiale","Les groupes sanguins et la transfusion sanguine","Les fossiles et l'histoire de la Terre","La biodiversité et sa protection"
+]};
+c.chapterMappingNote="Le sommaire de Troisième répertorie 12 chapitres de Mathématiques, 12 de Physique-Chimie et 9 de SVT. Les 7 fiches CBE Nexus actuelles sont des unités approfondies qui regroupent plusieurs chapitres du sommaire; elles ne doivent pas être présentées comme 7 chapitres officiels.";
 c.seoMetadata={
 title:"Cours de Troisième en Centrafrique : Mathématiques, Physique-Chimie et SVT | CBE Nexus",
 description:"Révisez le programme de Troisième en République centrafricaine avec des cours structurés, exemples corrigés et questions de Mathématiques, Physique-Chimie et SVT pour préparer le Brevet des Collèges.",
