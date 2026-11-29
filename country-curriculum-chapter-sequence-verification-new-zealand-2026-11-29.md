@@ -148,3 +148,19 @@ Verification: JavaScript syntax check passed; mock country registry load passed;
 The Science Phase 4 page states that the current Science curriculum remains in effect until 1 January 2027; the National Curriculum Statement 2026 requires Years 9–10 Science implementation to start on 1 January 2027 and be completed no later than 31 December 2027. The Mathematics and Statistics Years 0–10 2026 statement came into force on 1 January 2026 for state schools adopting The New Zealand Curriculum; the 2026 Phase 4 page states that it is replaced from 1 January 2027. Schools should follow the applicable curriculum statement and transition arrangements rather than assuming all subjects share the same transition date.
 
 Verification after Physics additions: JavaScript syntax check passed; mock registry load passed; Physics and Mathematics units found in the New Zealand Year 10 registry with 10 and 9 sections respectively. This is a scope and sequence audit, not evidence of complete textbook coverage. Production deployment, page rendering, crawling, indexing and ranking remain unverified.
+
+
+## Physics substantive expansion — 29 November 2026
+
+The Physics pathway has been expanded and corrected against the official 2026 Science Phase 4 sequence for Years 9–10. The curriculum map identifies the 2026 statement's 1 January 2027 commencement and the Year 9–10 full-implementation deadline of 31 December 2027. It distinguishes Year 9 motion/position-time graphs, net force, solid pressure, electric charge/circuits and electricity generation from Year 10 acceleration/F=ma/Newton's laws, fluid pressure/hydraulics, buoyancy and wave interactions with matter. CBE Nexus explicitly marks additional energy equations and Ohm's-law depth as supporting learning where not specified as year-level outcomes.
+
+Added teaching sections address resultant forces and free-body diagrams; pressure calculations and contact area; electric charge, current, voltage, resistance, series/parallel circuits and safety; acceleration and Newton's laws; fair tests for air resistance and buoyancy; mechanical waves, sound, light, reflection and refraction; electromagnetic waves and public-claim evaluation; position-time investigations; fluid pressure and hydraulic force transfer; and evidence-based conclusions.
+
+The unit now contains 23 sections and 4,519 learner-facing teaching words (section headings and section bodies only). It remains below the 10,000-word quality target and is not yet complete. SEO title and description were updated to cover motion, forces, pressure, circuits and waves; the unit retains 33 targeted keyword phrases, eight AI-search FAQ entries and Aotearoa New Zealand GEO context.
+
+Official sources:
+- Tāhūrangi, NZC Science Phase 4 (Years 9–10): https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p
+- Ministry of Education, Science Years 0–10 2026 statement (PDF): https://web-assets.education.govt.nz/s3fs-public/2026-11/Education%20%28NZC%20and%20TMoA%29%20National%20Curriculum%20Statement%202026%20%281%29.pdf
+- National Curriculum Statement 2026 implementation requirements: https://www.education.govt.nz/our-work/legislation/secondary-legislation/national-curriculum-statement-2026
+
+Verification: JavaScript syntax check passed; mock registry load passed; Physics unit located under New Zealand Year 10. Production deployment, live rendering, crawling, indexing and ranking are not verified.
