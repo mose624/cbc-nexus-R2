@@ -2,12 +2,12 @@
 export const countryCurriculumVerification = {
   "country": "Ireland",
   "registrySlug": "ireland",
-  "auditDate": "2026-11-16",
-  "educationFramework": "NCCA specifications distinguish Junior Cycle and Senior Cycle; senior-cycle subject selection varies by school.",
+  "auditDate": "2026-11-29",
+  "educationFramework": "Ireland has an eight-year primary cycle, a three-year Junior Cycle and a Senior Cycle with Leaving Certificate pathways. The redeveloped Primary Curriculum Framework (2023) and five curriculum-area specifications were launched in 2025 for phased enactment. Junior Cycle uses subject specifications and key skills; Senior Cycle subject availability and levels vary by school and cohort.",
   "subjects": [
     {
       "subject": "Biology",
-      "officialMapping": "Junior Cycle Science is integrated; Leaving Certificate Biology is separate.",
+      "officialMapping": "Junior Cycle Science is integrated across Nature of Science, Physical World, Chemical World, Biological World and Earth and Space. A revised Leaving Certificate Biology specification was introduced for fifth-year students in September 2025; the legacy syllabus applies to candidates sitting examinations through June 2026.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
       "cbeNexusChaptersWritten": 0,
@@ -15,7 +15,7 @@ export const countryCurriculumVerification = {
     },
     {
       "subject": "Chemistry",
-      "officialMapping": "Junior Cycle Science integrates chemistry; Leaving Certificate Chemistry is separate.",
+      "officialMapping": "Junior Cycle Science integrates chemistry within its Chemical World strand. Senior Cycle Chemistry remains a distinct current subject pathway; NCCA has approved development of a new Physical Science specification (formerly Physics and Chemistry) for planned introduction from September 2027, subject to ministerial approval.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
       "cbeNexusChaptersWritten": 0,
@@ -23,7 +23,7 @@ export const countryCurriculumVerification = {
     },
     {
       "subject": "Physics",
-      "officialMapping": "Junior Cycle Science integrates physics; Leaving Certificate Physics is separate.",
+      "officialMapping": "Junior Cycle Science integrates physics within its Physical World strand. Senior Cycle Physics remains a distinct current subject pathway; a new Physical Science specification is planned from September 2027, subject to ministerial approval. Keep old and new examination cohorts separate.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
       "cbeNexusChaptersWritten": 0,
@@ -31,7 +31,7 @@ export const countryCurriculumVerification = {
     },
     {
       "subject": "Mathematics",
-      "officialMapping": "Mathematics is core in Junior and Senior Cycle; levels/pathways differ.",
+      "officialMapping": "Mathematics is a distinct subject in Junior Cycle and Senior Cycle. Senior Cycle offers Ordinary and Higher levels (and Foundation level where applicable); check the current specification and cohort before making transition claims.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
       "cbeNexusChaptersWritten": 0,
@@ -39,10 +39,10 @@ export const countryCurriculumVerification = {
     }
   ],
   "sources": [
-    "Official Ministry of Education / curriculum authority and approved syllabus documents; exact current programme URL not yet retrieved"
+    "NCCA Primary Curriculum Framework; Department of Education Junior Cycle publications; Curriculum Online Leaving Certificate Biology specification; NCCA Junior Cycle Science; NCCA Senior Cycle redevelopment information. Sources retrieved 2026-11-29."
   ],
   "nextActions": [
-    "Retrieve official subject programmes and approved textbook tables of contents.",
+    "Extract the current Leaving Certificate Biology learning outcomes from the 2025 specification and map them into original CBE Nexus teaching chapters.",
     "Extract grade-by-grade outcomes, topics, hours and practical work.",
     "Map school tracks and examination pathways.",
     "Author and verify CBE Nexus chapters only after sequence validation."
