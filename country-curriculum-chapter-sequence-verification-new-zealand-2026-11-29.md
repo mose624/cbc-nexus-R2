@@ -77,3 +77,14 @@ Biology now contains 25 teaching sections, 35 original revision questions and 5,
 Curriculum mapping is based on the official Phase 4 Science knowledge and practices sequence. It explicitly includes disease and immunity (pathogens, barriers, white blood cells, antibodies, vaccines), analysis of infectious-disease spread and prevention evidence, and ecological sampling and human impacts. Source: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p. The official Phase 4 framework expects evidence critique, data-quality evaluation and scientific argument: https://newzealandcurriculum.tahurangi.education.govt.nz/5637290855.p.
 
 Repository data file commit: 3e16e69f4252b8f6c9dce7a3d9c5885af3025694. The committed file was fetched again; JavaScript syntax passed, the script loaded into a mock browser registry, all four subject records loaded, and all Biology question records exposed q, a and marks fields. Live deployment, production rendering, indexing and ranking remain unverified.
+
+
+## New Zealand Year 10 Biology — DNA, gene expression and inheritance expansion (29 November 2026)
+
+Added six learner-facing sections: DNA nucleotide structure, complementary base pairing, double-helix models and scientific evidence; gene expression, transcription, translation, protein function and mutation; alleles, genotype, phenotype and dominant/recessive inheritance models; meiosis, fertilisation, independent assortment and crossing over; gene–environment interactions, complex traits and tuatara temperature-dependent sex determination; and genetic variation, selection pressures and population change.
+
+Biology now has 31 sections, 35 revision questions and 6,647 counted learner-visible teaching words (section headings plus body text only). Chemistry has 6 sections / 822 words, Physics 6 / 801, and Mathematics 6 / 749. Across all four subjects: 49 sections, 65 questions and 9,019 counted teaching words. Biology remains below the 10,000-word chapter target; this is a substantive expansion, not a completed chapter.
+
+The additions map to official Phase 4 Science knowledge and practices: DNA, genes and chromosomes; proteins and traits; gene–environment influences; discrete/continuous variation; DNA models and evidence; and analysis of variation. Official Phase 4 sequence: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p. Framework and implementation status: https://newzealandcurriculum.tahurangi.education.govt.nz/5637290855.p.
+
+Repository data commit: 934185fec1f36a27a2639d045f277ace12d75741. The committed file was re-fetched; JavaScript syntax passed and mock browser registry loading passed for all four subject units. Live deployment, production rendering, indexing and ranking were not verified.
