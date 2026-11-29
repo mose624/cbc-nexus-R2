@@ -28,11 +28,24 @@ export default {
     integratedStrands: ["Scientific Investigation Skills and Career Exploration", "Biology: Tissues, Organs, and Systems of Living Things", "Chemistry: Chemical Reactions", "Earth and Space Science: Climate Change", "Physics: Light and Geometric Optics"],
     sequenceEvidence: "The Ministry's Grade 10 course overview and current Ontario curriculum portal identify the integrated strands and their big ideas. CBE Nexus Biology/Chemistry/Climate/Physics are strand-based study views, not separate Grade 10 Ontario courses.",
     sources: ["https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf","https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc2d/big-ideas-and-fundamental-concepts","https://ontariocoursepreview.tvo.org/products/snc2d-science"],
-    notesStatus: "Ontario Grade 10 Biology, Chemistry, Earth and Space Science and Physics long-form supplementary strand chapters added and runtime-verified; integrated investigation skills resources remain pending. Official textbook chapter counts remain unverified.",
-    strandNotes: { Biology: { sections: 52, learnerFacingTeachingWords: 10091, questions: 43 }, Chemistry: { sections: 68, learnerFacingTeachingWords: 10262, questions: 37 }, "Earth and Space Science": { sections: 71, learnerFacingTeachingWords: 10043, questions: 20 }, Physics: { sections: 77, learnerFacingTeachingWords: 10093, questions: 26 } },
+    notesStatus: "Ontario Grade 10 Biology, Chemistry, Earth and Space Science, Physics and integrated Scientific Investigation Skills chapters added and runtime-verified. A separate Grade 10 Mathematics study chapter covers MPM2D and MFM2P. Official textbook chapter counts remain unverified.",
+    strandNotes: { Biology: { sections: 52, learnerFacingTeachingWords: 10091, questions: 43 }, Chemistry: { sections: 68, learnerFacingTeachingWords: 10262, questions: 37 }, "Earth and Space Science": { sections: 71, learnerFacingTeachingWords: 10043, questions: 20 }, Physics: { sections: 77, learnerFacingTeachingWords: 10093, questions: 26 }, "Scientific Investigation Skills": { sections: 85, learnerFacingTeachingWords: 10000, questions: 26 } },
     chapterCount: null,
     textbookChapterCountVerified: false,
     pathwayCaveat: "SNC2D and SNC2P share the integrated course structure but have distinct expectations and emphases. Use pathway-specific objectives and assessments when extending the notes."
+  },
+  ontarioGrade10Mathematics: {
+    reviewedOn: "2026-11-29",
+    authority: "Ontario Ministry of Education",
+    curriculumDocument: "The Ontario Curriculum, Grades 9 and 10: Mathematics (2005, revised), with MPM2D Academic and MFM2P Applied course addenda",
+    courses: ["MPM2D — Grade 10 Mathematics, Academic", "MFM2P — Grade 10 Mathematics, Applied"],
+    courseCaveat: "Academic and Applied are distinct pathways with different expectations and emphases. The CBE Nexus study view is supplementary and must be checked against the student's current course outline.",
+    financialLiteracy: "Ontario policy identifies a financial literacy graduation requirement within compulsory Grade 10 mathematics beginning September 2026.",
+    sources: ["https://www.ontario.ca/laws/regulation/250190", "https://www.ontario.ca/document/ontario-schools-kindergarten-grade-12-policy-and-program-requirements/school-and-board-information"],
+    notesStatus: "Long-form supplementary mathematics chapter added and runtime-verified; exact board unit sequence and textbook contents remain to be checked.",
+    chapterCount: null,
+    textbookChapterCountVerified: false,
+    strandNotes: { Mathematics: { sections: 97, learnerFacingTeachingWords: 10002, questions: 20 } }
   },
   subjectOverview: {
     Biology: "Often integrated into elementary/lower-secondary Science; distinct senior-secondary Biology or Life Sciences courses vary by jurisdiction.",
