@@ -28,7 +28,7 @@ export default {
     integratedStrands: ["Scientific Investigation Skills and Career Exploration", "Biology: Tissues, Organs, and Systems of Living Things", "Chemistry: Chemical Reactions", "Earth and Space Science: Climate Change", "Physics: Light and Geometric Optics"],
     sequenceEvidence: "The Ministry's Grade 10 course overview and current Ontario curriculum portal identify the integrated strands and their big ideas. CBE Nexus Biology/Chemistry/Climate/Physics are strand-based study views, not separate Grade 10 Ontario courses.",
     sources: ["https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf","https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc2d/big-ideas-and-fundamental-concepts","https://ontariocoursepreview.tvo.org/products/snc2d-science"],
-    notesStatus: "Ontario Grade 10 Biology and Chemistry long-form supplementary strand chapters added and runtime-verified; Earth and Space Science, Physics and integrated investigation resources remain pending. Official textbook chapter counts remain unverified.",
+    notesStatus: "Ontario Grade 10 Biology, Chemistry, Earth and Space Science and Physics long-form supplementary strand chapters added and runtime-verified; integrated investigation skills resources remain pending. Official textbook chapter counts remain unverified.",
     strandNotes: { Biology: { sections: 52, learnerFacingTeachingWords: 10091, questions: 43 }, Chemistry: { sections: 68, learnerFacingTeachingWords: 10262, questions: 37 }, "Earth and Space Science": { sections: 71, learnerFacingTeachingWords: 10043, questions: 20 }, Physics: { sections: 77, learnerFacingTeachingWords: 10093, questions: 26 } },
     chapterCount: null,
     textbookChapterCountVerified: false,
