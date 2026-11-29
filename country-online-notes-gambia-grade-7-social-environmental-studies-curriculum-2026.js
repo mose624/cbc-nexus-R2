@@ -145,9 +145,24 @@ seoDescription:"Grade 7 notes on citizenship, rights and responsibilities, Gambi
 seoKeywords:["Gambia Grade 7 citizenship notes","citizenship education The Gambia","Gambia culture and heritage students","Gambia government institutions Grade 7","local government The Gambia notes","sustainable development Gambia Grade 7","Upper Basic Social Studies Gambia"],locale:"en_GM",geo:"The Gambia",language:"en"
 }
 ];
+c.curriculum="The Gambia • Upper Basic Education • Grade 7 — competency-based core learning area";
+c.authority=c.grade7SESAuthority;
+c.source="https://mobse.gov.gm/";
+c.resourcePortal="https://mobse-website.org/education/curriculum-and-learning";
 for(const u of units){
-u.questions=u.questions.map((q,i)=>({question:q[0],answer:q[1],marks:2,category:i<5?"Knowledge":i<10?"Understanding":"Application and analysis"}));
-u.practicalActivities=u.practicalActivities||[];
+u.sections=u.sections.map(s=>({heading:s.heading,body:s.content}));
+u.objectives=[
+"Explain key concepts using examples from The Gambia and the learner’s locality.",
+"Interpret information, maps, observations and simple data accurately.",
+"Apply learning to community situations and propose practical, responsible actions."
+];
+u.questions=u.questions.map((q,i)=>({q:q[0],a:q[1],marks:2,category:i<5?"Knowledge":i<10?"Understanding":"Application and analysis"}));
+u.summary=[u.summary];
+u.lessons="Detailed explanations • Gambian examples • worked applications • practical activities • 15 revision questions";
+u.example=(u.workedExamples||[]).map((x,i)=>"Worked example "+(i+1)+": "+x.problem+" "+x.solution).join("\\n\\n");
+u.activity=(u.practicalActivities||[]).join(" ");
+u.curriculumContext=u.curriculumReference+" Source limitation: the public MoBSE sources checked confirm the Upper Basic level and core subject area, but did not expose a current Grade 7 lesson-by-lesson syllabus. This is a transparent CBE Nexus teaching sequence, not an official chapter-order claim.";
+u.aiSearchFAQs=(u.aiSearchFAQs||[]).map(f=>({q:f.question,a:f.answer}));
 u.sourceReferences=c.grade7SESSourceReferences;
 notes.push(u);
 }
