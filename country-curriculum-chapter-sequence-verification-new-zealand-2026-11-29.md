@@ -31,7 +31,7 @@
 - Study navigation: Biology, Chemistry, Physics and Mathematics.
 - Biology, Chemistry and Physics are subject-focused navigation groupings within the integrated Science learning area; they are not represented as separate official national Year 10 science courses.
 - Each subject has one learning unit. Biology has now been expanded to 12 teaching sections and 20 original practice questions; Chemistry, Physics and Mathematics remain at 6 sections and 10 questions each.
-- Current totals: 4 units, 30 sections, 50 practice questions. Biology contains 2,051 counted teaching words (section headings plus body text only); total across all four subjects is approximately 4,300 words. The original all-subject starter count was 3,258 words.
+- Current totals: 4 units, 30 sections, 50 practice questions. Biology contains 2,051 counted teaching words (section headings plus body text only); total across all four subjects is 4,423 words. The original all-subject starter count was 3,258 words.
 - Biology expansion adds prokaryotic/eukaryotic cell comparison, microscopy and magnification, discrete/continuous variation, infectious disease and prevention, mammalian thermoregulation, and ecosystem water cycles/kaitiakitanga. These align to the official Phase 4 Science knowledge and practices page.
 - Status: starter/supplementary units only; Biology is still below the 10,000-word chapter target. Chemistry, Physics and Mathematics are also below target. No prescribed textbook chapter sequence has been asserted.
 - SEO fields: country-specific titles, descriptions, keywords, canonical path, GEO context, answer-engine topics and schema hints are stored in the country learningStudioSEO record and each unit.
