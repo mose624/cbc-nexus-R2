@@ -82,3 +82,6 @@ window.CBE_COUNTRY_NOTES["Democratic Republic of the Congo"] = {curriculum:"RDC 
 
 /* Republic of the Congo — Classe de Troisième, préparation BEPC. */
 window.CBE_COUNTRY_NOTES["Republic of the Congo"] = {curriculum:"République du Congo • Collège • Classe de Troisième • BEPC",authority:"MEPPSA • INRAP",source:"https://www.sgg.cg/JO/2022/congo-jo-2022-36.pdf",levels:{}};
+
+/* Gabon — Classe de Troisième, préparation BEPC; SVT curriculum 2025-2026. */
+window.CBE_COUNTRY_NOTES["Gabon"] = {curriculum:"Gabon • Collège • Classe de Troisième • BEPC",authority:"Ministère de l’Éducation Nationale • Institut Pédagogique National",source:"https://education-nationale.gouv.ga/",levels:{}};
