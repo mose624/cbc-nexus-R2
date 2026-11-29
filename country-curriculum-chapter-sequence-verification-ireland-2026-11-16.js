@@ -34,8 +34,8 @@ export const countryCurriculumVerification = {
       "officialMapping": "Mathematics is a distinct subject in Junior Cycle and Senior Cycle. Senior Cycle offers Ordinary and Higher levels (and Foundation level where applicable); check the current specification and cohort before making transition claims.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
-      "cbeNexusChaptersWritten": 0,
-      "notes": "Do not infer textbook chapter counts from curriculum themes, standards or examination units."
+      "cbeNexusChaptersWritten": 1,
+      "notes": "One original CBE Nexus supplementary chapter published for the current Leaving Certificate Mathematics syllabus (examinations from 2015): 47 learning sections and 12,945 learner-facing body words, 62 revision questions, eight FAQs, five worked examples, four diagrams and eight practical investigations. The 2026 draft redevelopment remains non-final. Official textbook chapter count remains unverified."
     }
   ],
   "sources": [
