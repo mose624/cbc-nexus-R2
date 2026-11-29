@@ -64,3 +64,6 @@ window.CBE_COUNTRY_NOTES["Guinea"] = {curriculum:"Guinée • Collège • 7ème
 
 /* Burkina Faso is registered in the country selector; curriculum-aligned 3ème chapters load from the post-primaire module. */
 window.CBE_COUNTRY_NOTES["Burkina Faso"] = {curriculum:"Burkina Faso • Post-primaire • Classe de 3ème",authority:"Ministère de l’Éducation nationale; Faso e-education",source:"https://fasoeducation.bf/espace-enseignants/reforme-curriculaire.html",levels:{}};
+
+/* Niger is registered in the country selector; curriculum-aligned Classe de 3ème notes load from the national first-cycle programme module. */
+window.CBE_COUNTRY_NOTES["Niger"] = {curriculum:"Niger • Enseignement secondaire général • Premier cycle • Classe de 3ème",authority:"Ministère des Enseignements Secondaires; Direction de l’Enseignement Secondaire Général",source:"https://ressources.dela.education.gouv.ne/Ressources/Fran%C3%A7ais/2_Coll%C3%A8ge/Programmes%20de%20l%27enseignement/NOUVEA~2.PDF",levels:{}};
