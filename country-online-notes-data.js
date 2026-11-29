@@ -73,3 +73,6 @@ window.CBE_COUNTRY_NOTES["Chad"] = {curriculum:"Tchad • Enseignement moyen •
 
 /* Central African Republic — Troisième curriculum module registration. */
 window.CBE_COUNTRY_NOTES["Central African Republic"] = {curriculum:"République centrafricaine • Premier cycle secondaire • Troisième",authority:"Ministère de l'Éducation nationale",source:"https://www.mineduc-rca.net/",levels:{}};
+
+/* Burundi — 9ème année ECOFO: Mathématiques et Sciences et Technologie. */
+window.CBE_COUNTRY_NOTES["Burundi"] = {curriculum:"Burundi • Enseignement fondamental • 9ème année ECOFO",authority:"Ministère de l’Éducation nationale et de la Recherche scientifique",source:"https://amategeko.gov.bi/wp-content/uploads/2020/01/BOB_No5-2014.pdf",levels:{}};
