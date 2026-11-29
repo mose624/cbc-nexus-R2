@@ -76,3 +76,6 @@ window.CBE_COUNTRY_NOTES["Central African Republic"] = {curriculum:"République 
 
 /* Burundi — 9ème année ECOFO: Mathématiques et Sciences et Technologie. */
 window.CBE_COUNTRY_NOTES["Burundi"] = {curriculum:"Burundi • Enseignement fondamental • 9ème année ECOFO",authority:"Ministère de l’Éducation nationale et de la Recherche scientifique",source:"https://amategeko.gov.bi/wp-content/uploads/2020/01/BOB_No5-2014.pdf",levels:{}};
+
+/* Democratic Republic of the Congo — 8ème année EB, Domaine d'Apprentissage des Sciences. */
+window.CBE_COUNTRY_NOTES["Democratic Republic of the Congo"] = {curriculum:"RDC • 8ème année de l’Éducation de Base",authority:"Ministère de l’Éducation Nationale et Nouvelle Citoyenneté • DIPROMAD",source:"https://edu-nc.gouv.cd/programmes-nationaux",levels:{}};
