@@ -16,6 +16,8 @@ r.levels=r.levels||{};const L=r.levels[level]||(r.levels[level]={});
 const make=(subject,id,title,sections,objectives,example,activity,summary,...tail)=>{const seo=tail[tail.length-1];const questions=tail.slice(0,-1).flat();return ({
 id,title,level,objectives,sections,example,activity,summary,
 questions:questions.map(q=>({q:q[0],a:q[1],marks:q[2]||2})),
+aiSearchFAQs:questions.slice(0,8).map(q=>({q:q[0],a:q[1]})),
+geoContext:"Aotearoa New Zealand; Year 10, Phase 4 (Years 9–10), The New Zealand Curriculum pathway. Māori-medium kura may follow Te Marautanga o Aotearoa.",
 paperDuration:"60 minutes",seoTitle:seo[0],seoDescription:seo[1],seoKeywords:seo[2],
 curriculumAlignment:"CBE Nexus teaching sequence mapped to the New Zealand Curriculum 2026 Phase 4 (Years 9–10) knowledge and practices. Biology, chemistry and physics are subject-focused groupings within the integrated Science learning area, not separate national Year 10 courses.",
 assessmentNotice:"Original revision questions and suggested answers, not official NZQA or Ministry examination questions."
