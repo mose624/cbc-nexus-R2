@@ -67,3 +67,6 @@ window.CBE_COUNTRY_NOTES["Burkina Faso"] = {curriculum:"Burkina Faso • Post-pr
 
 /* Niger is registered in the country selector; curriculum-aligned Classe de 3ème notes load from the national first-cycle programme module. */
 window.CBE_COUNTRY_NOTES["Niger"] = {curriculum:"Niger • Enseignement secondaire général • Premier cycle • Classe de 3ème",authority:"Ministère des Enseignements Secondaires; Direction de l’Enseignement Secondaire Général",source:"https://ressources.dela.education.gouv.ne/Ressources/Fran%C3%A7ais/2_Coll%C3%A8ge/Programmes%20de%20l%27enseignement/NOUVEA~2.PDF",levels:{}};
+
+/* Chad is registered in the country selector; Grade 3 notes load from the national Enseignement moyen curriculum module. */
+window.CBE_COUNTRY_NOTES["Chad"] = {curriculum:"Tchad • Enseignement moyen • Classe de Troisième",authority:"Ministère de l’Éducation nationale; Centre National des Curricula",source:"https://tchadeducation.com/wp-content/uploads/2023/12/Tchad-Programmes-de-lEnseignement-Moyen.pdf",levels:{}};
