@@ -36,6 +36,14 @@ export const countryCurriculumVerification = {
       "officialChapterCount": null,
       "cbeNexusChaptersWritten": 1,
       "notes": "One original CBE Nexus supplementary chapter published for the current Leaving Certificate Mathematics syllabus (examinations from 2015): 52 learning sections and 13,802 learner-facing body words, 62 revision questions, eight FAQs, five worked examples, four diagrams and eight practical investigations. The 2026 draft redevelopment remains non-final. Official textbook chapter count remains unverified."
+    },
+    {
+      "subject": "English",
+      "officialMapping": "The current Leaving Certificate English syllabus remains applicable to examinations through June 2028. Curriculum Online states that the replacement specification will be introduced no earlier than September 2027 for fifth-year students. The current course is assessed at Higher and Ordinary Level; prescribed texts are examination-year specific.",
+      "gradeByGradeSequenceVerified": false,
+      "officialChapterCount": null,
+      "cbeNexusChaptersWritten": 1,
+      "notes": "One original CBE Nexus supplementary chapter is published for the current Leaving Certificate English syllabus: 38 learning sections, 10,125 learner-facing body words, 41 revision questions, eight FAQs, three diagrams and eight practical activities. Official textbook chapter count remains unverified; this is not an official textbook contents sequence."
     }
   ],
   "sources": [
