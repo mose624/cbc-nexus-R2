@@ -88,3 +88,6 @@ window.CBE_COUNTRY_NOTES["Gabon"] = {curriculum:"Gabon • Collège • Classe d
 
 /* Equatorial Guinea — ESBA 3º/4º, Spanish-language supplementary science notes. */
 window.CBE_COUNTRY_NOTES["Equatorial Guinea"] = {curriculum:"Guinea Ecuatorial • Educación Secundaria Básica • 3º y 4º curso",authority:"Ministerio de Educación de Guinea Ecuatorial",source:"https://www.guineaecuatorialpress.com/noticias/se_preparan_los_nuevos_libros_de_texto_para_la_esba",levels:{}};
+
+/* São Tomé e Príncipe — 9.ª classe, 1.º ciclo do ensino secundário. */
+window.CBE_COUNTRY_NOTES["São Tomé e Príncipe"] = {curriculum:"São Tomé e Príncipe • 1.º ciclo do ensino secundário • 9.ª classe",authority:"Ministério da Educação de São Tomé e Príncipe",source:"https://repositoriodigital.me.gov.st/categorias/programas-das-disciplinas-7-9",levels:{}};
