@@ -29,7 +29,7 @@ export default {
     sequenceEvidence: "The Ministry's Grade 10 course overview and current Ontario curriculum portal identify the integrated strands and their big ideas. CBE Nexus Biology/Chemistry/Climate/Physics are strand-based study views, not separate Grade 10 Ontario courses.",
     sources: ["https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf","https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc2d/big-ideas-and-fundamental-concepts","https://ontariocoursepreview.tvo.org/products/snc2d-science"],
     notesStatus: "Ontario Grade 10 Biology and Chemistry long-form supplementary strand chapters added and runtime-verified; Earth and Space Science, Physics and integrated investigation resources remain pending. Official textbook chapter counts remain unverified.",
-    strandNotes: { Biology: { sections: 52, learnerFacingTeachingWords: 10091, questions: 43 }, Chemistry: { sections: 68, learnerFacingTeachingWords: 10262, questions: 37 } },
+    strandNotes: { Biology: { sections: 52, learnerFacingTeachingWords: 10091, questions: 43 }, Chemistry: { sections: 68, learnerFacingTeachingWords: 10262, questions: 37 }, "Earth and Space Science": { sections: 71, learnerFacingTeachingWords: 10043, questions: 20 } },
     chapterCount: null,
     textbookChapterCountVerified: false,
     pathwayCaveat: "SNC2D and SNC2P share the integrated course structure but have distinct expectations and emphases. Use pathway-specific objectives and assessments when extending the notes."
