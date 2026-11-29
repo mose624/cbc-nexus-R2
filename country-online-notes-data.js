@@ -85,3 +85,6 @@ window.CBE_COUNTRY_NOTES["Republic of the Congo"] = {curriculum:"République du 
 
 /* Gabon — Classe de Troisième, préparation BEPC; SVT curriculum 2025-2026. */
 window.CBE_COUNTRY_NOTES["Gabon"] = {curriculum:"Gabon • Collège • Classe de Troisième • BEPC",authority:"Ministère de l’Éducation Nationale • Institut Pédagogique National",source:"https://education-nationale.gouv.ga/",levels:{}};
+
+/* Equatorial Guinea — ESBA 3º/4º, Spanish-language supplementary science notes. */
+window.CBE_COUNTRY_NOTES["Equatorial Guinea"] = {curriculum:"Guinea Ecuatorial • Educación Secundaria Básica • 3º y 4º curso",authority:"Ministerio de Educación de Guinea Ecuatorial",source:"https://www.guineaecuatorialpress.com/noticias/se_preparan_los_nuevos_libros_de_texto_para_la_esba",levels:{}};
