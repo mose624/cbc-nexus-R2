@@ -54,13 +54,16 @@ export const countryCurriculumVerification = {
   "cbeNexusInitialUnits": {
     "file": "country-online-notes-australia-ac-v9-learning-studio.js",
     "level": "Year 10 — Australian Curriculum v9.0 (subject-focused study pathway)",
-    "subjectsStarted": ["Biology", "Chemistry", "Physics", "Mathematics"],
-    "unitsAdded": 4,
-    "sectionsAdded": 24,
-    "sectionTeachingWordsApprox": 2140,
-    "status": "initial supplementary units published in source; not yet 10,000-word chapters",
+    "subjectsStarted": ["Biology", "Chemistry", "Physics", "Mathematics", "Science (Earth and Space Sciences strand)"],
+    "unitsAdded": 5,
+    "sectionsAdded": 45,
+    "sectionTeachingWordsApprox": 5329,
+    "status": "expanded supplementary units published in source; none yet reaches the 10,000-word chapter target",
     "importantCaveat": "These are CBE Nexus subject-focused units based on selected Year 10 Australian Curriculum content, not official textbook chapters. ACARA Year 10 Science is integrated across science strands; senior secondary subject sequences and assessments vary by jurisdiction.",
-    "readerScriptOrder": "Australia data script is loaded before country-online-notes.js in country-online-notes.html."
+    "readerScriptOrder": "Australia data script is loaded before country-online-notes.js in country-online-notes.html.",
+    "curriculumEvidence": ["https://www.australiancurriculum.edu.au/curriculum-information/understand-this-learning-area/science/", "https://www.qcaa.qld.edu.au/downloads/aciqv9/science/curriculum/ac9_science_yr10_as_cd_alignment.pdf"],
+    "verifiedYear10ScienceContentCodes": ["AC9S10U01", "AC9S10U02", "AC9S10U03", "AC9S10U04", "AC9S10U05", "AC9S10U06", "AC9S10U07"],
+    "expandedTopics": ["mitosis and meiosis", "Mendelian inheritance and model limitations", "evolutionary evidence", "selection models", "electron arrangement and periodic trends", "synthesis, decomposition and displacement", "collision model and reaction rates", "measurement uncertainty and safety", "free-body diagrams and Newtons laws", "momentum and impulse", "energy calculations", "quadratic functions", "right-angled trigonometry", "statistics", "probability", "Big Bang evidence", "Earth systems, carbon cycle and climate evidence"]
   },
   "completion": {
     "gradeByGradeTopicSequenceVerified": false,
