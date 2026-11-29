@@ -3391,8 +3391,10 @@ async function serveStatic(req,res,url){
   if(req.method==="GET"&&globalSchoolsRoute){
     const requestedCountrySlug=String(globalSchoolsRoute[1]||"").toLowerCase();
     // Preserve the legacy accented-name slug while consolidating visitors and search signals on the registry URL.
-    if(requestedCountrySlug==="cote-d-ivoire"){
-      res.writeHead(301,{"Location":"/global-schools/cote-divoire"+url.search,"Cache-Control":"public, max-age=86400"});
+    const legacyCountryRedirects={"cote-d-ivoire":"cote-divoire","holy-see":"vatican-city","republic-of-the-congo":"congo"};
+    const canonicalCountrySlug=legacyCountryRedirects[requestedCountrySlug];
+    if(canonicalCountrySlug){
+      res.writeHead(301,{"Location":"/global-schools/"+canonicalCountrySlug+url.search,"Cache-Control":"public, max-age=86400"});
       res.end();
       return;
     }
