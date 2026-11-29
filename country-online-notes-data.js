@@ -52,3 +52,6 @@ window.CBE_COUNTRY_NOTES["Botswana"] = {curriculum:"Botswana senior secondary �
 
 /* Cabo Verde is available in the country selector; subject chapters are loaded by the 9.º ano module. */
 window.CBE_COUNTRY_NOTES["Cabo Verde"] = {curriculum:"Cabo Verde • Ensino Secundário • 9.º ano",authority:"Ministério da Educação; Direção Nacional da Educação",source:"https://minedu.gov.cv/recursos_educativossearch_programa/?programa_anos=9%C2%BA+ano&programa_ciclo=Ensino+Secund%C3%A1rio",levels:{}};
+
+/* Guiné-Bissau is available in the country selector; chapters load from the INDE-aligned 9.º ano module. */
+window.CBE_COUNTRY_NOTES["Guiné-Bissau"] = {curriculum:"Guiné-Bissau • Ensino Básico • 3.º ciclo (7.º–9.º anos)",authority:"Ministério da Educação Nacional; INDE",source:"https://pt.scribd.com/document/1069278815/Ciencias-da-vida-Rev",levels:{}};
