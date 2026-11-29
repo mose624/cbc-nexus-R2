@@ -10,6 +10,12 @@
 - Year 10 is Phase 4 (Years 9–10). The curriculum expects increasingly independent inquiry, modelling, evidence critique, algebraic reasoning, data evaluation and scientific argument.
 - Years 11–13 subject curriculum is on a separate timeline. Do not present Year 10 units as NCEA assessment standards or as prescribed national subject courses.
 
+## Additional Phase 4 evidence checked on 29 November 2026
+
+- Official Phase 4 Science sequence (Years 9–10), including separate knowledge and practices, prokaryotic/eukaryotic cell organisation, variation, infectious disease, diffusion/photosynthesis/respiration, thermoregulation, ecosystems and water: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p
+- Official Science Years 0–10 2026 curriculum and implementation date: https://newzealandcurriculum.tahurangi.education.govt.nz/new-zealand-curriculum-online/new-zealand-curriculum/learning-areas/science-curriculum/5637165588.c
+- Official Phase 4 Mathematics and Statistics sequence (Years 9–10): https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---mathematics-and-statistics-phase-4-years-9-10/5637291579.p
+
 ## Official sources consulted
 
 1. Ministry of Education — Science Phases 1–4 (Years 0–10): https://newzealandcurriculum.tahurangi.education.govt.nz/5637290855.p
@@ -24,16 +30,17 @@
 - Level: Year 10 — New Zealand Curriculum 2026 (Te Mātaiaho; transition pathway).
 - Study navigation: Biology, Chemistry, Physics and Mathematics.
 - Biology, Chemistry and Physics are subject-focused navigation groupings within the integrated Science learning area; they are not represented as separate official national Year 10 science courses.
-- Each subject currently has one learning unit with 6 teaching sections and 10 original practice questions.
-- Totals: 4 units, 24 sections, 40 practice questions, 3,258 counted teaching words (section headings plus body text only).
-- Status: starter/supplementary units only; not yet full 10,000-word textbook chapters. No prescribed textbook chapter sequence has been asserted.
+- Each subject has one learning unit. Biology has now been expanded to 12 teaching sections and 20 original practice questions; Chemistry, Physics and Mathematics remain at 6 sections and 10 questions each.
+- Current totals: 4 units, 30 sections, 50 practice questions. Biology contains 2,051 counted teaching words (section headings plus body text only); total across all four subjects is approximately 4,300 words. The original all-subject starter count was 3,258 words.
+- Biology expansion adds prokaryotic/eukaryotic cell comparison, microscopy and magnification, discrete/continuous variation, infectious disease and prevention, mammalian thermoregulation, and ecosystem water cycles/kaitiakitanga. These align to the official Phase 4 Science knowledge and practices page.
+- Status: starter/supplementary units only; Biology is still below the 10,000-word chapter target. Chemistry, Physics and Mathematics are also below target. No prescribed textbook chapter sequence has been asserted.
 - SEO fields: country-specific titles, descriptions, keywords, canonical path, GEO context, answer-engine topics and schema hints are stored in the country learningStudioSEO record and each unit.
 - Validation: JavaScript syntax checked; executed in a mock browser data registry; all four subject records loaded; all question objects expose q, a and marks; HTML script order verified.
 - Live deployment, production reader rendering, search indexing and organic ranking are not verified.
 
 ## Next quality steps
 
-1. Expand each subject unit to at least 10,000 learner-visible teaching words, counting only headings and body text.
+1. Expand Biology from 2,051 to at least 10,000 learner-visible teaching words, counting only headings and body text; then deepen Chemistry, Physics and Mathematics to the same standard.
 2. Map the units more granularly to official Phase 4 knowledge and practices statements and include local Aotearoa contexts with attributed sources.
 3. Add further Year 10 mathematics and statistics learning sequences based on the official 2026 content.
 4. Test the live country selector, chapter selector, metadata and reader on the deployed website before claiming public availability.
