@@ -1,5 +1,5 @@
 /* Ghana JHS 1 / Basic 7 — NaCCA Common Core Programme.
- * Original CBE Nexus notes: 11 learning areas, 33 units, 495 revision questions.
+ * Original CBE Nexus notes: 12 learning areas, 36 units, 540 revision questions.
  * Ghanaian Language is adaptable to the school-selected language; Arabic is optional where offered.
  */
 (()=>{"use strict";
