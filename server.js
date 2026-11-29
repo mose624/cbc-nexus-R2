@@ -3389,7 +3389,14 @@ async function serveStatic(req,res,url){
   }
   const globalSchoolsRoute=url.pathname.match(/^\/global-schools(?:\/([a-z0-9-]+))?\/?$/i);
   if(req.method==="GET"&&globalSchoolsRoute){
-    const countrySlug=String(globalSchoolsRoute[1]||"").toLowerCase();
+    const requestedCountrySlug=String(globalSchoolsRoute[1]||"").toLowerCase();
+    // Preserve the legacy accented-name slug while consolidating visitors and search signals on the registry URL.
+    if(requestedCountrySlug==="cote-d-ivoire"){
+      res.writeHead(301,{"Location":"/global-schools/cote-divoire"+url.search,"Cache-Control":"public, max-age=86400"});
+      res.end();
+      return;
+    }
+    const countrySlug=requestedCountrySlug;
     const countryRegistry=await getGlobalCountryRegistry();
     const country=countrySlug?countryRegistry.find(c=>String(c.slug||"").toLowerCase()===countrySlug):null;
     if(countrySlug&&!country){
