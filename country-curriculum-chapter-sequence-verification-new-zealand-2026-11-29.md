@@ -88,3 +88,16 @@ Biology now has 31 sections, 35 revision questions and 6,647 counted learner-vis
 The additions map to official Phase 4 Science knowledge and practices: DNA, genes and chromosomes; proteins and traits; gene–environment influences; discrete/continuous variation; DNA models and evidence; and analysis of variation. Official Phase 4 sequence: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p. Framework and implementation status: https://newzealandcurriculum.tahurangi.education.govt.nz/5637290855.p.
 
 Repository data commit: 934185fec1f36a27a2639d045f277ace12d75741. The committed file was re-fetched; JavaScript syntax passed and mock browser registry loading passed for all four subject units. Live deployment, production rendering, indexing and ranking were not verified.
+
+
+## New Zealand Year 10 Biology expansion — 29 November 2026
+
+- Data file: `country-online-notes-new-zealand-nzc-2026-learning-studio.js`
+- Latest verified commit: `5bb7beb11b70705c5692cffe2c10040d6aebf44b`
+- Biology unit: 44 learner-visible sections; 77 revision questions; 10,082 counted teaching words (section headings + section bodies only; excludes objectives, examples, activities, questions, and metadata).
+- Added DNA extraction practical; inheritance probability and Punnett-square limitations; variation sampling and data displays; endemic biodiversity and conservation evidence; food-web effects and introduced predators; freshwater eutrophication and water-quality monitoring; biological report writing; disease-rate calculations; phenotype/environment interactions; photosynthesis data analysis; scientific model evaluation; and claim-evidence-reasoning.
+- SEO metadata: revised descriptive title and unique description; 33 targeted keyword phrases covering New Zealand Year 10 Biology, NZC Phase 4, DNA/genetics/inheritance, practical investigations, ecosystems, freshwater and exam revision. Keywords are descriptive topic signals, not a guarantee of ranking; avoid keyword stuffing.
+- Metadata mapping repair: Biology previously passed several question arrays as separate function arguments, causing a question group to be read as SEO metadata. The shared unit builder now flattens question groups and reads the final metadata array, preserving all 77 questions and exposing the correct title, description and keyword list.
+- Verification: latest data file re-fetched; JavaScript syntax check passed; mock registry load passed; Biology count confirmed at 10,082 words; all subject units loaded. Production deployment, crawl, indexing and ranking have not been verified.
+- Curriculum mapping remains a CBE Nexus supplementary Biology study pathway within the integrated New Zealand Science learning area, not a separate official Year 10 Biology course. Official Phase 4 sequence: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p. Science Years 9–10 implementation begins 1 January 2027 and is to be completed by 31 December 2027.
+- Search guidance: create helpful people-first content, descriptive page titles and snippets, crawlable internal links and appropriate structured data. Search engines decide whether and when to crawl, index and display pages; no ranking position or indexing outcome is promised.
