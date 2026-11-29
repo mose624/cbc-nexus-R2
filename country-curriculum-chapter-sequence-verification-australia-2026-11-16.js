@@ -51,6 +51,17 @@ export const countryCurriculumVerification = {
     "officialTextbookChapterCountsVerified": false,
     "nextAction": "Extract each grade's official topic sequence, obtain the adopted textbook edition, inspect the contents pages and map textbook chapters to curriculum topics."
   },
+  "cbeNexusInitialUnits": {
+    "file": "country-online-notes-australia-ac-v9-learning-studio.js",
+    "level": "Year 10 — Australian Curriculum v9.0 (subject-focused study pathway)",
+    "subjectsStarted": ["Biology", "Chemistry", "Physics", "Mathematics"],
+    "unitsAdded": 4,
+    "sectionsAdded": 24,
+    "sectionTeachingWordsApprox": 2140,
+    "status": "initial supplementary units published in source; not yet 10,000-word chapters",
+    "importantCaveat": "These are CBE Nexus subject-focused units based on selected Year 10 Australian Curriculum content, not official textbook chapters. ACARA Year 10 Science is integrated across science strands; senior secondary subject sequences and assessments vary by jurisdiction.",
+    "readerScriptOrder": "Australia data script is loaded before country-online-notes.js in country-online-notes.html."
+  },
   "completion": {
     "gradeByGradeTopicSequenceVerified": false,
     "officialTextbookChapterCountsVerified": false,
