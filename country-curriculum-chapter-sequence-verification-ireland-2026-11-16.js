@@ -26,8 +26,8 @@ export const countryCurriculumVerification = {
       "officialMapping": "Junior Cycle Science integrates physics within its Physical World strand. Senior Cycle Physics remains a distinct current subject pathway; a new Physical Science specification is planned from September 2027, subject to ministerial approval. Keep old and new examination cohorts separate.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
-      "cbeNexusChaptersWritten": 0,
-      "notes": "Do not infer textbook chapter counts from curriculum themes, standards or examination units."
+      "cbeNexusChaptersWritten": 1,
+      "notes": "One original CBE Nexus supplementary chapter is published for the revised September 2025 Leaving Certificate Physics specification. It contains 67 learning sections, 26,037 learner-facing body words, 63 revision questions, eight FAQs, seven worked examples and ten practical activities. The official textbook chapter count remains unverified; this is not an official textbook contents sequence."
     },
     {
       "subject": "Mathematics",
