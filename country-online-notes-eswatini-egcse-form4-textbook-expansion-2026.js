@@ -220,4 +220,88 @@
   if(!arr.some(x=>x.id===id))arr.push(ch);
  }
  c.learningStudioSEO={title:"Eswatini EGCSE Form 4 notes and revision questions | CBE Nexus",description:"Original supplementary Eswatini EGCSE Form 4 Biology, Physical Science, Mathematics and Agriculture notes with worked examples and revision practice.",authority:c.authority,source:c.source};
+ // 2026-11-29 depth pass: topic-specific application questions and local practical context.
+ const depth={
+ "Cell structure, biological molecules and enzymes":[
+  ["A drawing of a cell is 48 mm long and the actual cell is 0.16 mm long. Calculate magnification.","Magnification = 48 ÷ 0.16 = ×300."],
+  ["Why do phospholipids form a bilayer in cell membranes?","Their hydrophilic heads interact with watery environments while hydrophobic tails face inward, creating a selective barrier."],
+  ["A student tests a food sample with Biuret reagent and it turns lilac. What does this indicate?","Protein is present; the Biuret test detects peptide bonds."],
+  ["Explain why enzyme activity falls sharply above its optimum temperature.","Heat disrupts bonds maintaining the enzyme's tertiary structure, changing the active site and reducing substrate binding."],
+  ["In an amylase practical, why must pH and temperature be controlled when testing substrate concentration?","Both pH and temperature affect enzyme activity; controlling them ensures observed changes are due to substrate concentration."]
+ ],
+ "Nutrition, digestion and transport in humans":[
+  ["Explain why the small intestine is adapted for absorption.","It has many villi and microvilli for large surface area, a thin epithelium and a rich blood supply; lacteals absorb many lipid products."],
+  ["Name the enzyme that digests starch and state its products at the initial stage.","Amylase hydrolyses starch to maltose."],
+  ["Why is bile important even though it is not an enzyme?","It emulsifies fats into small droplets and helps neutralise acidic chyme, providing favourable conditions for lipase."],
+  ["State the route taken by absorbed glucose from the small intestine to the liver.","It enters blood capillaries in villi and travels through the hepatic portal vein to the liver."],
+  ["Explain why haemoglobin is important in human transport.","It binds oxygen reversibly in red blood cells, enabling oxygen transport from lungs to respiring tissues."]
+ ],
+ "Atomic structure, bonding and the periodic table":[
+  ["An atom has 17 protons and 18 electrons. State its charge and explain.","It has a −1 charge because it has one more electron than proton."],
+  ["Explain why elements in the same group have similar chemical properties.","They have the same number of electrons in their outermost occupied shell, leading to similar bonding behaviour."],
+  ["Describe the bonding in magnesium oxide.","Magnesium transfers two electrons to oxygen, forming Mg²⁺ and O²⁻ ions held together by electrostatic attraction in an ionic lattice."],
+  ["Why do simple molecular substances often have low boiling points?","Only relatively weak intermolecular forces need to be overcome when separating molecules; covalent bonds within molecules remain intact."],
+  ["An isotope contains 11 protons and 12 neutrons. Find its nucleon number.","Nucleon number = protons + neutrons = 11 + 12 = 23."]
+ ],
+ "Chemical reactions, acids, salts and quantitative chemistry":[
+  ["Balance the equation: Al + O₂ → Al₂O₃.","4Al + 3O₂ → 2Al₂O₃."],
+  ["Calculate the relative formula mass of CaCO₃ using Ca=40, C=12 and O=16.","Mr = 40 + 12 + (3×16) = 100."],
+  ["Describe how to prepare pure dry crystals of copper(II) sulfate from dilute sulfuric acid and excess copper(II) oxide.","Warm the acid, add excess oxide until no more reacts, filter off excess solid, evaporate some water, cool to crystallise, then filter and dry crystals."],
+  ["What is the pH of a neutral aqueous solution at 25°C?","pH 7; neutral solutions have equal hydrogen-ion and hydroxide-ion concentrations at this temperature."],
+  ["A reaction uses 0.20 mol of magnesium. How many moles of hydrochloric acid are required by Mg + 2HCl → MgCl₂ + H₂?","The mole ratio Mg:HCl is 1:2, so 0.20 mol Mg requires 0.40 mol HCl."]
+ ],
+ "Algebra, equations and sequences":[
+  ["Solve 4(2x−3)=20.","8x−12=20; 8x=32; x=4."],
+  ["Factorise x²−9x+20.","(x−4)(x−5)."],
+  ["The nth term of a sequence is 3n+2. Find the 10th term.","3(10)+2=32."],
+  ["Make y the subject of x=3y−7.","x+7=3y, therefore y=(x+7)/3."],
+  ["A phone plan costs E50 fixed plus E2 per minute. Write an expression for the cost of m minutes and calculate it for 30 minutes.","Cost C=50+2m; for 30 minutes C=50+60=E110."]
+ ],
+ "Geometry, trigonometry and statistics":[
+  ["The angles of a triangle are x, 2x and 3x. Find the angles.","x+2x+3x=180°, so x=30°; angles are 30°, 60° and 90°."],
+  ["A right triangle has opposite side 8 cm and hypotenuse 10 cm. Find the angle to 1 decimal place.","sin θ=8/10=0.8; θ≈53.1°."],
+  ["Find the circumference of a circle of radius 7 cm in terms of π.","C=2πr=14π cm, approximately 44.0 cm."],
+  ["The mean of five values is 12. Find their total.","Total = mean × number = 12×5=60."],
+  ["A fair six-sided die is rolled. Find the probability of obtaining a prime number.","Prime outcomes are 2, 3 and 5; probability = 3/6 = 1/2."]
+ ],
+ "Soil, water and sustainable crop production":[
+  ["Explain why loamy soil is often suitable for crop production.","It combines drainage and aeration with sufficient water and nutrient retention; its suitability still depends on crop and local conditions."],
+  ["A field has a slope and heavy seasonal rainfall. Suggest two soil conservation measures.","Contour ploughing or contour bunds slow runoff; vegetative strips, cover crops or terracing reduce erosion."],
+  ["Why should farmers test soil pH before applying fertiliser or lime?","pH affects nutrient availability and crop growth; testing helps select appropriate amendments and avoid unnecessary application."],
+  ["Distinguish irrigation from drainage.","Irrigation supplies water to crops; drainage removes excess water from soil."],
+  ["State two benefits of crop rotation that includes a legume.","Legumes may add biologically fixed nitrogen to the system and rotation can interrupt pest, disease and weed cycles."]
+ ],
+ "Animal nutrition, health and livestock management":[
+  ["Why do ruminants depend on microorganisms in the rumen?","Microorganisms ferment fibrous plant material such as cellulose, producing compounds the animal can use."],
+  ["Give two biosecurity practices for a small cattle or goat enterprise.","Quarantine new stock; isolate sick animals; clean equipment and control visitors or animal movement."],
+  ["Why is clean water essential for livestock?","Water supports digestion, nutrient transport, temperature regulation, excretion and metabolic reactions."],
+  ["Explain one risk of indiscriminate antibiotic use in livestock.","It can select for antimicrobial-resistant bacteria and may lead to residues in animal products."],
+  ["A flock of 80 chickens has 6 deaths. Calculate the mortality percentage.","(6 ÷ 80) × 100 = 7.5%."]
+ ]
+ };
+ const local={
+  Biology:["Use local food choices and public-health examples to connect digestion, nutrient deficiency, clean water and disease prevention. When collecting biological data, protect privacy and avoid diagnosing individuals from classroom observations.","For laboratory work, identify variables, repeat measurements, record units and explain limitations. Biological drawings should have clear titles, single lines and accurate labels."],
+  "Physical Science":["Connect atomic and chemical ideas to water treatment, household fuels, construction materials, food preservation and local industry. Distinguish observations from explanations and support conclusions with balanced equations or particle models.","Use appropriate protective equipment, label chemicals, follow teacher instructions and dispose of substances as directed. In calculations show formula, substitution, units and sensible significant figures."],
+  Mathematics:["Use local transport, mobile communication costs, household budgeting, building measurements and market data as modelling contexts. Define variables, state assumptions and interpret answers in context.","Show algebraic steps, label diagrams, state units and use a calculator only after selecting the correct mathematical model. For statistics, discuss sampling and whether a data set represents the population."],
+  Agriculture:["Use Highveld and Lowveld differences in rainfall, temperature, soils and water availability to discuss crop choice and farm management. Match recommendations to the local site rather than assuming one practice suits every farm.","For field investigations record location, date, weather, sampling method and units. Compare treatments fairly and consider cost, soil conservation, water use and long-term sustainability."]
+ };
+ for(const subject of Object.keys(local)){
+  (level[subject]||[]).filter(ch=>ch.id&&ch.id.startsWith("eswatini-egcse-form4-")).forEach(ch=>{
+   const bank=depth[ch.title]||[];
+   ch.questions=ch.questions||[];
+   bank.forEach(([question,answer])=>ch.questions.push({q:question,a:answer,marks:3,category:"EGCSE application and understanding"}));
+   ch.sections=ch.sections||[];
+   ["Eswatini context and transfer of learning","Practical work, evidence and examination technique"].forEach((heading,i)=>{
+    if(!ch.sections.some(x=>x.heading===heading)){const body=local[subject][i];ch.sections.push({heading,body,paragraphs:[body]});}
+   });
+   ch.objectives=Array.from(new Set([...(ch.objectives||[]),"Apply concepts to a relevant Eswatini or Southern African context.","Interpret evidence, show working and evaluate limitations in practical or mathematical tasks."]));
+   ch.aiSearchFAQs=ch.aiSearchFAQs||[];
+   ch.aiSearchFAQs.push({question:"How can I prepare for the Eswatini EGCSE Form 4 "+subject+" topic "+ch.title+"?",answer:"Study the explanations, practise the worked example, answer the revision questions without notes and compare topic coverage with the current ECESWA syllabus for your examination year."});
+   ch.revisionGuidance="Revise key terms and processes, attempt the questions independently, mark with the supplied explanations, correct errors and check the current ECESWA syllabus and examination-year requirements.";
+  });
+ }
+ c.source="https://www.examscouncil.org.sz/about-us/about-us.php ; https://swazigov.gov.sz/index.php/education-policies ; https://www.examscouncil.org.sz/upload-centre/syllabus/EGCSE%20English%20language%202027-2029%20Syllabus.pdf";
+ c.curriculumAuditStatus="supplementary-content-aligned-to-eceswa-subject-list-current-syllabus-year-check-required";
+ c.learningStudioSEO={title:"Eswatini EGCSE Form 4 and Form 5 notes, worked examples and revision questions | CBE Nexus",description:"Study Eswatini EGCSE Biology, Physical Science, Mathematics and Agriculture with original online explanations, practical guidance and answered revision questions.",authority:c.authority,source:c.source};
+
 })();
