@@ -91,3 +91,6 @@ window.CBE_COUNTRY_NOTES["Equatorial Guinea"] = {curriculum:"Guinea Ecuatorial �
 
 /* São Tomé e Príncipe — 9.ª classe, 1.º ciclo do ensino secundário. */
 window.CBE_COUNTRY_NOTES["São Tomé e Príncipe"] = {curriculum:"São Tomé e Príncipe • 1.º ciclo do ensino secundário • 9.ª classe",authority:"Ministério da Educação de São Tomé e Príncipe",source:"https://repositoriodigital.me.gov.st/categorias/programas-das-disciplinas-7-9",levels:{}};
+
+/* Cameroon — Francophone 3ème; revision clusters mapped to MINESEC first-cycle subject framework. */
+window.CBE_COUNTRY_NOTES["Cameroon"] = {curriculum:"Cameroon • Francophone General Secondary Education • Premier Cycle • 3ème",authority:"Ministère des Enseignements Secondaires (MINESEC)",source:"https://minesec.gov.cm/web/index.php/fr/systeme-educatif/progammes-officiels",levels:{}};
