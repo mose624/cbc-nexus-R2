@@ -20,6 +20,19 @@ export default {
     reconciliationRule: "Maintain 13 jurisdiction-specific curriculum maps. Do not label one province's syllabus as Canada's national curriculum.",
     source: "Council of Ministers of Education, Canada (CMEC) and provincial/territorial ministry curriculum portals."
   },
+  ontarioGrade10SNC2D_SNC2P: {
+    reviewedOn: "2026-11-29",
+    authority: "Ontario Ministry of Education",
+    curriculumDocument: "The Ontario Curriculum, Grades 9 and 10: Science (2008)",
+    courses: ["SNC2D — Grade 10 Science, Academic", "SNC2P — Grade 10 Science, Applied"],
+    integratedStrands: ["Scientific Investigation Skills and Career Exploration", "Biology: Tissues, Organs, and Systems of Living Things", "Chemistry: Chemical Reactions", "Earth and Space Science: Climate Change", "Physics: Light and Geometric Optics"],
+    sequenceEvidence: "The Ministry's Grade 10 course overview and current Ontario curriculum portal identify the integrated strands and their big ideas. CBE Nexus Biology/Chemistry/Climate/Physics are strand-based study views, not separate Grade 10 Ontario courses.",
+    sources: ["https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf","https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc2d/big-ideas-and-fundamental-concepts","https://ontariocoursepreview.tvo.org/products/snc2d-science"],
+    notesStatus: "Biology strand starter unit added; remaining Chemistry, Climate Change, Physics and investigation content still pending.",
+    chapterCount: null,
+    textbookChapterCountVerified: false,
+    pathwayCaveat: "SNC2D and SNC2P share the integrated course structure but have distinct expectations and emphases. Use pathway-specific objectives and assessments when extending the notes."
+  },
   subjectOverview: {
     Biology: "Often integrated into elementary/lower-secondary Science; distinct senior-secondary Biology or Life Sciences courses vary by jurisdiction.",
     Chemistry: "Often integrated into elementary/lower-secondary Science; distinct senior-secondary Chemistry courses vary by jurisdiction.",
