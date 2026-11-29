@@ -147,7 +147,7 @@ seoKeywords:["Gambia Grade 7 citizenship notes","citizenship education The Gambi
 ];
 c.curriculum="The Gambia • Upper Basic Education • Grade 7 — competency-based core learning area";
 c.authority=c.grade7SESAuthority;
-c.source="https://mobse.gov.gm/";
+c.source="https://mobse-website.org/education/curriculum-and-learning";
 c.resourcePortal="https://mobse-website.org/education/curriculum-and-learning";
 for(const u of units){
 u.sections=u.sections.map(s=>({heading:s.heading,body:s.content}));
@@ -160,7 +160,7 @@ u.questions=u.questions.map((q,i)=>({q:q[0],a:q[1],marks:2,category:i<5?"Knowled
 u.summary=[u.summary];
 u.lessons="Detailed explanations • Gambian examples • worked applications • practical activities • 15 revision questions";
 u.example=(u.workedExamples||[]).map((x,i)=>"Worked example "+(i+1)+": "+x.problem+" "+x.solution).join("\\n\\n");
-u.activity=(u.practicalActivities||[]).join(" ");
+u.activity=(u.practicalActivities||[]).join(" ");\nu.realLifeApplications=(u.practicalActivities||[]).slice(0,2);\nu.commonMisconceptions=(u.commonMisconceptions||[]).map(x=>({misconception:x,correction:"Use the definitions, local evidence and the relevant map or data in this unit to check the claim before drawing a conclusion."}));
 u.curriculumContext=u.curriculumReference+" Source limitation: the public MoBSE sources checked confirm the Upper Basic level and core subject area, but did not expose a current Grade 7 lesson-by-lesson syllabus. This is a transparent CBE Nexus teaching sequence, not an official chapter-order claim.";
 u.aiSearchFAQs=(u.aiSearchFAQs||[]).map(f=>({q:f.question,a:f.answer}));
 u.sourceReferences=c.grade7SESSourceReferences;
