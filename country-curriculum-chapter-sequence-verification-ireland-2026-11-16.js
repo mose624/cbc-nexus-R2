@@ -10,8 +10,8 @@ export const countryCurriculumVerification = {
       "officialMapping": "Junior Cycle Science is integrated across Nature of Science, Physical World, Chemical World, Biological World and Earth and Space. A revised Leaving Certificate Biology specification was introduced for fifth-year students in September 2025; the legacy syllabus applies to candidates sitting examinations through June 2026.",
       "gradeByGradeSequenceVerified": false,
       "officialChapterCount": null,
-      "cbeNexusChaptersWritten": 0,
-      "notes": "Do not infer textbook chapter counts from curriculum themes, standards or examination units."
+      "cbeNexusChaptersWritten": 1,
+      "notes": "One original CBE Nexus supplementary Leaving Certificate Biology chapter is published for the revised 2025 specification. It has 76 teaching sections, 11,934 learner-facing body words, 62 revision questions and eight FAQs. The official textbook chapter count remains unverified; this is not an official textbook contents sequence."
     },
     {
       "subject": "Chemistry",
