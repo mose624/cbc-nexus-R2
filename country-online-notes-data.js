@@ -61,3 +61,6 @@ window.CBE_COUNTRY_NOTES["The Gambia"] = {curriculum:"The Gambia • Upper Basic
 
 /* Guinea is registered in the country selector; Grade 9 chapters are loaded by the supplementary collège module. */
 window.CBE_COUNTRY_NOTES["Guinea"] = {curriculum:"Guinée • Collège • 7ème–10ème année",authority:"Ministère de l’Enseignement Pré-universitaire et de l’Alphabétisation; INRAP",source:"https://mepua.gov.gn/",levels:{}};
+
+/* Burkina Faso is registered in the country selector; curriculum-aligned 3ème chapters load from the post-primaire module. */
+window.CBE_COUNTRY_NOTES["Burkina Faso"] = {curriculum:"Burkina Faso • Post-primaire • Classe de 3ème",authority:"Ministère de l’Éducation nationale; Faso e-education",source:"https://fasoeducation.bf/espace-enseignants/reforme-curriculaire.html",levels:{}};
