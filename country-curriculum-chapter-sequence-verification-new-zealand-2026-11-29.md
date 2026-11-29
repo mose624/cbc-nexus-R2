@@ -59,3 +59,21 @@ Added six detailed learner-facing sections to the existing Phase 4 Biology study
 The question bank increased from 20 to 35 questions. Verified learner-visible content now has 18 sections, 35 revision questions and 3,205 words counted from section headings and teaching bodies only. This remains below the project's 10,000-word chapter target; it is a further expansion, not a completed textbook-length chapter. Official Phase 4 sequence includes photosynthesis, cellular respiration, diffusion, thermoregulation and practical investigation of these processes; see the official Ministry/Tāhūrangi Phase 4 Science sequence: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p. The Science Years 0–10 2026 curriculum begins 1 January 2027; Years 9–10 full implementation is required by 31 December 2027. The existing 2007 Science curriculum remains in force during the transition until 1 January 2027.
 
 Repository data file update commit: cb7f4dd4592035fa4935e656f12d73706111f681. JavaScript syntax and mock reader-data loading passed after re-fetching the committed file. Live deployment, production rendering and search indexing were not verified.
+
+
+## New Zealand Year 10 Biology — immunity, disease evidence and ecosystem fieldwork expansion (29 November 2026)
+
+Added seven learner-facing sections to the Biology study pathway:
+- Innate defences, physical/chemical barriers, inflammation and phagocytosis.
+- Adaptive immunity, antigens, antibodies, lymphocytes and memory cells.
+- Vaccination and public-health protection, including absolute versus relative risk and evidence evaluation.
+- Disease-spread data, epidemic patterns, rates per 100,000 and interpretation limitations.
+- Antimicrobial resistance as natural selection in bacterial populations.
+- Ecosystem fieldwork using quadrats, transects and abiotic measurements.
+- Ecosystem restoration, baseline monitoring, comparison sites and place-based kaitiakitanga.
+
+Biology now contains 25 teaching sections, 35 original revision questions and 5,200 counted learner-visible teaching words. Count includes section headings and body text only; it excludes objectives, worked examples, activities, summaries, questions, metadata and SEO. The chapter remains below the 10,000-word target and requires further substantive expansion. The three other New Zealand units remain starter content: Chemistry 6 sections / 822 words; Physics 6 / 801; Mathematics 6 / 749. Across all four subjects: 43 sections, 65 questions and 7,572 counted teaching words.
+
+Curriculum mapping is based on the official Phase 4 Science knowledge and practices sequence. It explicitly includes disease and immunity (pathogens, barriers, white blood cells, antibodies, vaccines), analysis of infectious-disease spread and prevention evidence, and ecological sampling and human impacts. Source: https://newzealandcurriculum.tahurangi.education.govt.nz/nzc---science-phase-4-years-9-10/5637290857.p. The official Phase 4 framework expects evidence critique, data-quality evaluation and scientific argument: https://newzealandcurriculum.tahurangi.education.govt.nz/5637290855.p.
+
+Repository data file commit: 3e16e69f4252b8f6c9dce7a3d9c5885af3025694. The committed file was fetched again; JavaScript syntax passed, the script loaded into a mock browser registry, all four subject records loaded, and all Biology question records exposed q, a and marks fields. Live deployment, production rendering, indexing and ranking remain unverified.
