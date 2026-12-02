@@ -13,7 +13,8 @@ const jsFiles = [
 const cssFiles = [
   "styles.css",
   "customer-care.css",
-  "admin-interactive-questions.css"
+  "admin-interactive-questions.css",
+  "mobile-responsive.css"
 ];
 
 async function buildJavaScript(file) {
@@ -36,9 +37,28 @@ async function buildCss(file) {
   console.log("Minified " + file + ": " + Buffer.byteLength(source) + " -> " + Buffer.byteLength(result.styles) + " bytes");
 }
 
+async function applyMobileStylesheetToAllPages(directory = root) {
+  const entries = await fs.readdir(directory, { withFileTypes: true });
+  for (const entry of entries) {
+    if (entry.name === "node_modules" || entry.name === ".git" || entry.name === "backups") continue;
+    const fullPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      await applyMobileStylesheetToAllPages(fullPath);
+      continue;
+    }
+    if (!entry.isFile() || !/\.html?$/i.test(entry.name)) continue;
+    let html = await fs.readFile(fullPath, "utf8");
+    if (/mobile-responsive\.css(?:\?|["'])/i.test(html) || !/<\/head>/i.test(html)) continue;
+    html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/mobile-responsive.css?v=20261202-mobile1">\\n</head>');
+    await fs.writeFile(fullPath, html, "utf8");
+  }
+}
+
 (async () => {
   for (const file of jsFiles) await buildJavaScript(file);
   for (const file of cssFiles) await buildCss(file);
+  await applyMobileStylesheetToAllPages();
+  console.log("Applied mobile-responsive.css to all HTML pages.");
 })().catch(error => {
   console.error("Asset minification failed:", error);
   process.exitCode = 1;
