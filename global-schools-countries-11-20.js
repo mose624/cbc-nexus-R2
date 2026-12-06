@@ -717,67 +717,79 @@ Object.assign(d,{
     ]
   },
   "eswatini": {
-    "researchStatus": "Curriculum framework and teacher-service information linked to Government of Eswatini; examinations linked to the Examinations Council of Eswatini (ECESWA). Use current Council and Ministry notices for assessment changes.",
-    "officialLanguages": "siSwati and English are the official languages. English is widely used in formal education, with siSwati taught and used throughout the school system.",
-    "authority": "Ministry of Education and Training; Examinations Council of Eswatini (ECESWA); Teaching Service Commission.",
-    "curriculum": "The National Curriculum Framework for General Education describes learning from Grade 0 through Form 6 and guides subject syllabuses, teaching materials and assessment. Consult the Ministry for current curriculum documents and updates.",
-    "system": "The general education pathway spans early childhood, primary and secondary education through Form 6. ECESWA administers the Eswatini Primary Certificate (EPC), Junior Certificate (JC), Eswatini General Certificate of Secondary Education (EGCSE), Eswatini Prevocational Certificate of Secondary Education (EPCSE) and a lower-secondary checkpoint assessment pilot.",
-    "termCalendar": "The school calendar follows the Ministry's annual guidance. Confirm the current school-year dates and regional notices with the Ministry.",
-    "calendar": "ECESWA publishes examination syllabuses, candidate guidance and assessment information. Check the Council for current examination schedules and pilot assessment status.",
-    "qualificationRequirements": "The Teaching Service Commission publishes public teacher employment requirements. Government guidance lists a Primary Teachers Diploma for primary teachers, a Secondary Teachers Diploma for junior secondary, and a degree with education for senior secondary, or an accepted equivalent; confirm current rules with the Commission.",
+    "researchStatus": "Updated against the Government of Eswatini education framework, ECESWA programme pages and current syllabuses. EPSA is the current primary assessment label on the ECESWA website; older EPC references remain in syllabus and historical material. Confirm cohort-specific assessment notices with ECESWA.",
+    "officialLanguages": "siSwati and English are the official languages. Both are taught in the school system; English is widely used as a language of instruction, with language arrangements depending on stage and school policy.",
+    "authority": "Ministry of Education and Training (MoET); National Curriculum Centre (NCC); Examinations Council of Eswatini (ECESWA); Teaching Service Commission.",
+    "educationStages": "Early Childhood Care and Development; Primary Grades 1–7; Junior Secondary Forms 1–3; Senior Secondary Forms 4–5; then technical and vocational education, A/AS-level or other recognised pathways, and tertiary education. Grade/Form equivalencies can vary across reporting systems.",
+    "instructionLanguages": "siSwati and English are central school languages. English is widely used for teaching and assessment in later grades, while siSwati is taught as a subject and is also used in learning contexts. Check the current syllabus and school policy for the language used in a particular grade.",
+    "curriculum": "Eswatini's National Curriculum Framework for General Education guides the school curriculum. Competency-based education (CBE) is explicitly reflected in the Grade 5–7 primary syllabuses and in junior-secondary CBE syllabuses. Senior-secondary EGCSE syllabuses specify compulsory subjects and elective fields. Use the syllabus for the learner's exact grade, form and examination cohort.",
+    "system": "The broad pathway is seven years of primary education, three years of junior secondary and two years of senior secondary. Primary assessment is now labelled Eswatini Primary School Assessment (EPSA) on the ECESWA website; older EPC/Eswatini Primary Certificate references remain in documents. Junior Certificate (JC) is the junior-secondary examination, and EGCSE is the senior-secondary qualification. Prevocational and international routes are also available.",
+    "termCalendar": "The Ministry issues school-year calendars and notices. Dates may vary by year and school; consult the current Ministry circular or school notice rather than reusing an old calendar.",
+    "calendar": "ECESWA publishes programme syllabuses, specimen papers, past examination papers, examiner reports, registration guidance and annual timetables. Confirm the latest notices and the applicable syllabus year before preparing for an examination.",
+    "qualificationRequirements": "Public teacher recruitment and appointment requirements are published through the Teaching Service Commission and relevant government vacancy notices. Qualification requirements depend on the teaching level, subject and post; verify the current official advert rather than relying on a single generic pass grade.",
     "exams": [
       {
-        "name": "Eswatini Primary Certificate (EPC)",
-        "body": "ECESWA examination and certification for primary school graduates. The Council publishes subject and candidate information.",
-        "level": "Primary completion",
-        "url": "https://www.examscouncil.org.sz/about-us/about-us.php"
+        "name": "Eswatini Primary School Assessment (EPSA; formerly EPC)",
+        "body": "ECESWA's current website lists EPSA subjects including English, Mathematics, siSwati, Science, Social Studies, Agriculture, Consumer Science, Religious Education, Practical Arts and Technology, Expressive Arts, Health and Physical Education, and ICT. Older syllabuses may use the EPC name.",
+        "level": "Primary completion — Grade 7",
+        "url": "https://www.examscouncil.org.sz/"
       },
       {
         "name": "Junior Certificate (JC)",
-        "body": "ECESWA examination within the secondary education pathway. Check the Council for current syllabus, candidate and timetable details.",
-        "level": "Junior secondary",
-        "url": "https://www.examscouncil.org.sz/about-us/about-us.php"
+        "body": "ECESWA junior-secondary examination. The Council publishes syllabuses and subject information including English, siSwati, Mathematics, Science, Agriculture, Business Studies, Geography, History and other options.",
+        "level": "Junior secondary — Form 3",
+        "url": "https://www.examscouncil.org.sz/"
       },
       {
         "name": "Eswatini General Certificate of Secondary Education (EGCSE)",
-        "body": "National senior-secondary qualification administered by ECESWA. Consult current Council information for subjects and candidate arrangements.",
-        "level": "Senior secondary",
-        "url": "https://www.examscouncil.org.sz/about-us/about-us.php"
+        "body": "Senior-secondary qualification. The current syllabus framework for Forms 4–5 identifies compulsory subjects and elective fields; ECESWA publishes subject syllabuses, specimen papers and past papers.",
+        "level": "Senior secondary — Forms 4–5",
+        "url": "https://www.examscouncil.org.sz/programmes/subject.php?id=43&programme=EGCSE"
       },
       {
         "name": "Eswatini Prevocational Certificate of Secondary Education (EPCSE)",
-        "body": "ECESWA administers the prevocational secondary certificate route. Check current Council guidance for programme and assessment details.",
+        "body": "Prevocational secondary pathway with applied subjects such as Agriculture Technology, Business Accounting, Entrepreneurship, ICT, Technical Studies and Food and Textile Technology. Check ECESWA for current programme requirements.",
         "level": "Prevocational secondary",
-        "url": "https://www.examscouncil.org.sz/about-us/about-us.php"
+        "url": "https://eswatini.learningpassport.org/"
       }
     ],
     "schools": [
       {
         "name": "Ministry of Education and Training",
-        "type": "National education policy and curriculum framework",
+        "type": "National education policy and school-sector information",
         "url": "https://www.gov.sz/index.php/education-policies"
       },
       {
-        "name": "Examinations Council of Eswatini",
-        "type": "National examinations and certification",
-        "url": "https://www.examscouncil.org.sz/about-us/about-us.php"
+        "name": "National Curriculum Centre / Ministry curriculum resources",
+        "type": "National curriculum frameworks and subject syllabuses",
+        "url": "https://www.gov.sz/images/Educationdocuments/Curriculum-Framework.pdf"
       },
       {
-        "name": "Teaching Service Commission",
-        "type": "Public teacher recruitment and employment requirements",
-        "url": "https://www.gov.sz/index.php/departments-sp-799263136/teaching-service-commission"
+        "name": "Examinations Council of Eswatini (ECESWA)",
+        "type": "National assessments, examinations, syllabuses, past papers and certification",
+        "url": "https://www.examscouncil.org.sz/"
+      },
+      {
+        "name": "Eswatini Learning Passport",
+        "type": "Digital curriculum resources, CBE syllabuses, examination resources and learning materials",
+        "url": "https://eswatini.learningpassport.org/"
       }
     ],
     "papers": [
       {
-        "name": "ECESWA",
-        "type": "Official examination syllabuses, candidate information and assessment notices",
-        "url": "https://www.examscouncil.org.sz/about-us/about-us.php"
+        "name": "ECESWA examination programmes",
+        "type": "Official EPSA, JC and EGCSE subject syllabuses, specimen papers, past papers and examiner reports",
+        "url": "https://www.examscouncil.org.sz/"
       },
       {
-        "name": "National Curriculum Framework",
-        "type": "Government curriculum framework for general education",
-        "url": "https://www.gov.sz/images/Educationdocuments/Curriculum-Framework.pdf"
+        "name": "Eswatini Learning Passport",
+        "type": "Digital learning materials for EPSA, JC, EGCSE, EPCSE and junior-secondary CBE syllabuses",
+        "url": "https://eswatini.learningpassport.org/"
+      },
+      {
+        "name": "EGCSE subject syllabuses",
+        "type": "Current subject syllabus editions and specimen assessment resources",
+        "url": "https://www.examscouncil.org.sz/programmes/subject.php?id=43&programme=EGCSE"
       }
     ],
     "jobs": [
@@ -790,61 +802,108 @@ Object.assign(d,{
     "teachers": [
       {
         "name": "Teaching Service Commission",
-        "type": "Teacher qualification and public employment information",
+        "type": "Public teacher appointment, qualification and employment information",
         "url": "https://www.gov.sz/index.php/departments-sp-799263136/teaching-service-commission"
       }
     ],
     "further": [
       {
-        "name": "Government of Eswatini — Education Policies",
-        "type": "Education policy and curriculum framework documents",
-        "url": "https://www.gov.sz/index.php/education-policies"
+        "name": "Eswatini Higher Education Council",
+        "type": "Higher education quality assurance and institutional information",
+        "url": "https://www.shec.org.sz/"
+      },
+      {
+        "name": "Eswatini Learning Passport",
+        "type": "School and teacher digital learning resources",
+        "url": "https://eswatini.learningpassport.org/"
       }
     ],
     "sources": [
       {
-        "label": "ECESWA — examination mandate and qualifications",
-        "url": "https://www.examscouncil.org.sz/about-us/about-us.php"
+        "label": "Examinations Council of Eswatini — programmes and examinations",
+        "url": "https://www.examscouncil.org.sz/"
       },
       {
-        "label": "Government of Eswatini — Curriculum Framework",
-        "url": "https://www.gov.sz/images/Educationdocuments/Curriculum-Framework.pdf"
+        "label": "ECESWA — EGCSE subjects and syllabuses",
+        "url": "https://www.examscouncil.org.sz/programmes/subject.php?id=43&programme=EGCSE"
       },
       {
-        "label": "Government of Eswatini — Teaching Service Commission",
-        "url": "https://www.gov.sz/index.php/departments-sp-799263136/teaching-service-commission"
+        "label": "ECESWA — EGCSE 2027–2029 English syllabus",
+        "url": "https://www.examscouncil.org.sz/upload-centre/syllabus/EGCSE%20English%20language%202027-2029%20Syllabus.pdf"
       },
       {
-        "label": "Government of Eswatini — Education Policies",
-        "url": "https://www.gov.sz/index.php/education-policies"
+        "label": "Government of Eswatini — National General Education Report 2024",
+        "url": "https://www.gov.sz/images/Educationdocuments/National%20General%20Education%20Report%202024%202_compressed.pdf"
+      },
+      {
+        "label": "Eswatini Learning Passport",
+        "url": "https://eswatini.learningpassport.org/"
+      },
+      {
+        "label": "UNESCO IICBA — Eswatini Education Country Brief",
+        "url": "https://www.iicba.unesco.org/en/eswatini"
       }
     ],
-    "seoHeading": "Eswatini Curriculum, EPC, JC & EGCSE",
-    "seoTitle": "Eswatini Curriculum, EPC, JC & EGCSE Resources | CBE Nexus",
-    "seoDescription": "Explore Eswatini's national curriculum framework, EPC, JC, EGCSE and EPCSE examinations, ECESWA assessment resources and teacher requirements.",
-    "seoIntro": "Eswatini's National Curriculum Framework for General Education guides learning from Grade 0 to Form 6. The Examinations Council of Eswatini (ECESWA) administers national examinations and certification, including EPC, JC, EGCSE and EPCSE. The Teaching Service Commission publishes public teacher employment requirements. This page links learners and teachers to the official curriculum, examination and teacher-service portals.",
+    "seoHeading": "Eswatini Curriculum, EPSA, Junior Certificate & EGCSE",
+    "seoTitle": "Eswatini Education System, EPSA, JC & EGCSE Resources | CBE Nexus",
+    "seoDescription": "Explore Eswatini's CBE curriculum, Grades 1–7, Forms 1–5, EPSA (formerly EPC), Junior Certificate, EGCSE syllabuses, past papers and official learning resources.",
+    "seoIntro": "Explore Eswatini's education system, competency-based curriculum, primary and secondary school subjects, and national assessments. Find official ECESWA information for EPSA (formerly EPC), Junior Certificate and EGCSE, plus digital learning materials through Eswatini Learning Passport.",
     "seoTopics": [
-      "Eswatini curriculum framework",
+      "Eswatini education system",
+      "Eswatini CBE curriculum",
+      "Eswatini EPSA Grade 7",
       "Eswatini EPC examination",
-      "Eswatini Junior Certificate",
-      "Eswatini EGCSE",
+      "Eswatini Junior Certificate JC",
+      "Eswatini EGCSE Form 4 Form 5",
       "ECESWA past papers",
+      "Eswatini Mathematics syllabus",
+      "Eswatini Biology and Physical Science",
+      "Eswatini Learning Passport",
       "Eswatini teacher qualifications"
     ],
     "seoFaqs": [
       {
-        "question": "Which examinations does ECESWA administer?",
-        "answer": "ECESWA administers the Eswatini Primary Certificate (EPC), Junior Certificate (JC), EGCSE and EPCSE, and is piloting a lower-secondary checkpoint assessment."
+        "question": "What is the education system in Eswatini?",
+        "answer": "The broad general education pathway comprises seven years of primary education, three years of junior secondary and two years of senior secondary, followed by vocational, higher or other recognised pathways."
       },
       {
-        "question": "Where can teachers find Eswatini's curriculum framework?",
-        "answer": "The Government of Eswatini publishes the National Curriculum Framework for General Education through its education policy resources."
+        "question": "What does CBE mean in Eswatini education?",
+        "answer": "CBE means Competency-Based Education. Eswatini's primary Grade 5–7 syllabuses and junior-secondary syllabuses include competency-based curriculum and assessment approaches."
       },
       {
-        "question": "What qualifications are required for public-school teachers in Eswatini?",
-        "answer": "Government Teaching Service Commission guidance lists a Primary Teachers Diploma for primary, a Secondary Teachers Diploma for junior secondary and a degree with education for senior secondary, or an accepted equivalent. Confirm current requirements with the Commission."
+        "question": "What is the primary school examination in Eswatini?",
+        "answer": "ECESWA currently lists the Eswatini Primary School Assessment (EPSA). Older syllabus documents and references may call the primary qualification the Eswatini Primary Certificate (EPC). Check the current ECESWA notice for the learner's examination year."
+      },
+      {
+        "question": "What is the Junior Certificate in Eswatini?",
+        "answer": "The Junior Certificate (JC) is an ECESWA examination in the junior-secondary pathway, normally associated with completion of Form 3. Check ECESWA for current subjects and candidate rules."
+      },
+      {
+        "question": "What is EGCSE in Eswatini?",
+        "answer": "EGCSE stands for Eswatini General Certificate of Secondary Education. It is the senior-secondary qualification with syllabuses for Forms 4 and 5."
+      },
+      {
+        "question": "Which subjects are compulsory for Eswatini EGCSE?",
+        "answer": "The current EGCSE syllabus guidance identifies SiSwati (first or second language), English Language, Mathematics, Science and Religious Education as compulsory, with additional electives selected from fields of study. Always check the subject-specific syllabus for the candidate's examination year."
+      },
+      {
+        "question": "Where can I download Eswatini past examination papers?",
+        "answer": "Use the Examinations Council of Eswatini website at examscouncil.org.sz for available syllabuses, specimen papers, past papers and examiner reports. Availability differs by subject and year."
+      },
+      {
+        "question": "Where can learners find free Eswatini curriculum notes?",
+        "answer": "The Eswatini Learning Passport provides digital learning resources, including primary, junior-secondary CBE and EGCSE materials. Check the platform for the subjects and grades currently available."
+      },
+      {
+        "question": "Which languages are used in Eswatini schools?",
+        "answer": "siSwati and English are official languages and both appear in the school curriculum. English is widely used in formal teaching and assessment at later levels; confirm the language policy for a particular school and grade."
+      },
+      {
+        "question": "What qualifications do teachers need in Eswatini?",
+        "answer": "Requirements depend on the level and vacancy. Public-school applicants should check the Teaching Service Commission and the exact government vacancy notice for accepted teacher training, subject specialism and appointment conditions."
       }
-    ]
+    ],
+    "curriculumAuditStatus": "Updated 6 December 2026 using ECESWA, Government of Eswatini, UNESCO and Eswatini Learning Passport references; check current annual notices for dates and cohort-specific rules."
   },
   "madagascar": {
     "researchStatus": "Education system and examination information linked to Madagascar's Ministry of National Education. The Ministry publishes official CEPE and BEPC notices, curriculum programmes and information on the Baccalauréat; current session dates must be checked in the annual official calendar.",
