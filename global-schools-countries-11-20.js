@@ -1332,4 +1332,55 @@ Object.assign(d.namibia,{
  ],
  curriculumAuditStatus:"nied-and-dnea-official-portals-checked-2026; verify-grade-specific-subject-combinations-and-school-implementation-before-publishing-individual-topic-sequences"
 });
+
+/* Lesotho 2026 examination pathway refresh — MoET/ECoL verified. */
+Object.assign(d.lesotho,{
+ researchStatus:"Updated using current Ministry of Education and Training, National Curriculum Development Centre and Examinations Council of Lesotho sources. The historic JC/PSLE exam sequence is not presented as current: the JC examination was phased out in 2021 and the current ECoL public pathway includes Grade 7 End-of-Level Assessment and Grade 11 LGCSE.",
+ authority:"Ministry of Education and Training (MoET); National Curriculum Development Centre (NCDC); Examinations Council of Lesotho (ECoL); Teaching Service Department.",
+ system:"Lesotho's current arrangement comprises seven years of primary education followed by four years of secondary education. Learners sit the Grade 7 End-of-Level Assessment at the transition to secondary education and the Lesotho General Certificate of Secondary Education (LGCSE) public examination in Grade 11. The former Junior Certificate (JC) examination was phased out in 2021 as the system moved towards academic, technical and vocational pathways. Grade R/Reception has been introduced in selected pilot schools; it should not be assumed to be universal.",
+ educationStages:"Early Childhood Care and Development (ECCD); Grade R/Reception in selected pilot schools; Primary Grades 1–7; Secondary Grades 8–11; then technical and vocational education, teacher training or higher education. Grade 7 marks the end of primary/basic education assessment, and Grade 11 is the current LGCSE examination year.",
+ curriculum:"The Ministry of Education and Training sets national education policy and curriculum direction. The National Curriculum Development Centre develops and reviews syllabuses and instructional materials. The 2021 Basic Education Curriculum Policy reshaped the pathway towards academic, technical and vocational streams. The seven primary years use an integrated basic-education approach with learning areas and gradual emergence of subjects; secondary syllabuses are published by grade and subject. Check the current NCDC syllabus rather than relying on older JC-era curriculum descriptions.",
+ instructionLanguages:"Sesotho is the main language used in early primary teaching, with English introduced and becoming the medium of instruction in upper primary and secondary education. The Ministry's current language and curriculum guidance should be checked for the exact grade and school.",
+ exams:[
+ {name:"Grade 7 End-of-Level Assessment",authority:"Examinations Council of Lesotho (ECoL)",body:"Measures attainment of primary learning goals as learners transition to the secondary phase. This is the current assessment described by ECoL, rather than the historic PSLE label.",level:"End of Primary — Grade 7",url:"https://www.examscouncil.org.ls/"},
+ {name:"Lesotho General Certificate of Secondary Education (LGCSE)",authority:"Examinations Council of Lesotho (ECoL)",body:"ECoL manages the Grade 11 public examinations leading to the LGCSE qualification, endorsed by the National University of Lesotho for quality assurance.",level:"Secondary — Grade 11",url:"https://www.examscouncil.org.ls/"},
+ {name:"Lesotho National Assessment of Education Progress (LNAEP)",authority:"Examinations Council of Lesotho (ECoL)",body:"National learning assessment activity has included assessments in Grades 4 and 6; check ECoL for current cycles and reporting.",level:"Selected primary grades",url:"https://www.examscouncil.org.ls/"}
+ ],
+ schools:[
+ {name:"Ministry of Education and Training",type:"National education policy, curriculum and teacher-service information",url:"https://www.education.gov.ls/"},
+ {name:"National Curriculum Development Centre",type:"National curriculum, subject syllabuses and teaching materials",url:"https://www.education.gov.ls/"},
+ {name:"Examinations Council of Lesotho",type:"Grade 7 assessment, Grade 11 LGCSE examinations, registration and results",url:"https://www.examscouncil.org.ls/"}
+ ],
+ papers:[
+ {name:"Examinations Council of Lesotho",type:"Official examination registration, e-services, results and assessment information",url:"https://www.examscouncil.org.ls/"},
+ {name:"Ministry — Secondary School Syllabuses",type:"Grade 8–11 subject syllabuses and teacher guides",url:"https://www.education.gov.ls/schools.php?id=secondary+school+syllabus&target=89"},
+ {name:"Lesotho Learning Passport",type:"Grade 1–12 digital learning materials and curriculum resources",url:"https://moetls.learningpassport.org/"}
+ ],
+ sources:[
+ {label:"Ministry of Education and Training — official portal",url:"https://www.education.gov.ls/"},
+ {label:"Government of Lesotho — Education",url:"https://www.gov.ls/about-lesotho/education/"},
+ {label:"Examinations Council of Lesotho — current mandate and public examinations",url:"https://www.examscouncil.org.ls/"},
+ {label:"Ministry — Secondary School Syllabus Library",url:"https://www.education.gov.ls/schools.php?id=secondary+school+syllabus&target=89"},
+ {label:"Lesotho Learning Passport — grade-based digital resources",url:"https://moetls.learningpassport.org/"},
+ {label:"UNESCO — Lesotho basic education and examination transition",url:"https://www.uis.unesco.org/sites/default/files/medias/fichiers/2025/08/WG_GAML10_15_Lesotho-AMPL-.pdf"}
+ ],
+ seoTitle:"Lesotho Education System, Grade 7 Assessment & LGCSE | CBE Nexus",
+ seoDescription:"Explore Lesotho's Grades 1–11 education system, Sesotho and English learning, curriculum, Grade 7 End-of-Level Assessment, Grade 11 LGCSE and official ECoL resources.",
+ seoHeading:"Lesotho Education System, Curriculum and National Examinations",
+ seoIntro:"Lesotho's current school pathway includes seven years of primary education and four years of secondary education. ECoL administers the Grade 7 End-of-Level Assessment and Grade 11 LGCSE public examinations. Find Ministry and NCDC curriculum guidance, grade-based syllabuses, digital learning materials and official assessment links.",
+ seoTopics:["Lesotho education system","Lesotho school curriculum","Lesotho primary education Grades 1 to 7","Lesotho secondary education Grades 8 to 11","Lesotho Grade 7 End-of-Level Assessment","Lesotho LGCSE Grade 11 examination","Examinations Council of Lesotho ECoL","Lesotho National Curriculum Development Centre NCDC","Lesotho Grade 8 syllabus","Lesotho Grade 9 syllabus","Lesotho Grade 10 syllabus","Lesotho Grade 11 syllabus","Lesotho Biology syllabus","Lesotho Chemistry syllabus","Lesotho Physics syllabus","Lesotho Mathematics syllabus","Lesotho Learning Passport study materials"],
+ seoFaqs:[
+ {question:"How is the education system structured in Lesotho?",answer:"The current arrangement comprises seven years of primary education followed by four years of secondary education. Learners are assessed at the end of Grade 7 and sit the LGCSE public examinations in Grade 11. Grade R is available in selected pilot schools, not necessarily nationwide."},
+ {question:"What is the current primary school leaving examination in Lesotho?",answer:"ECoL describes the Grade 7 End-of-Level Assessment as the assessment of primary learning goals before transition to secondary school. Older sources may refer to a Primary School Leaving Examination (PSLE), so use current ECoL terminology and notices."},
+ {question:"Is the Junior Certificate (JC) examination still used in Lesotho?",answer:"The JC examination was phased out in 2021 as Lesotho moved towards a four-year secondary phase and academic, technical and vocational pathways. Do not assume that older JC syllabuses or exam timetables apply to current learners."},
+ {question:"What is the LGCSE in Lesotho?",answer:"The Lesotho General Certificate of Secondary Education is the national senior secondary qualification for which ECoL manages Grade 11 public examinations. ECoL states that the qualification is endorsed by the National University of Lesotho for quality assurance."},
+ {question:"Who develops Lesotho's school curriculum?",answer:"The Ministry of Education and Training sets education policy and curriculum direction. The National Curriculum Development Centre develops and reviews curricula, subject syllabuses and instructional materials."},
+ {question:"Which subjects are taught in Lesotho schools?",answer:"Primary education uses integrated learning areas, including language and literacy, mathematics, personal and social learning, science and technology, and creativity and entrepreneurship. Secondary subject offerings vary by grade and approved syllabus; check NCDC and Ministry materials."},
+ {question:"Which languages are used for teaching in Lesotho?",answer:"Sesotho is used extensively in early primary teaching. English is introduced and becomes the medium of instruction in upper primary and secondary education. Check Ministry guidance and the school's approved language arrangements."},
+ {question:"Where can I find Lesotho Grade 8 to Grade 11 syllabuses?",answer:"The Ministry's Secondary School Syllabus Library publishes grade- and subject-specific syllabuses and teacher guides. The National Curriculum Development Centre is responsible for curriculum development and instructional materials."},
+ {question:"Where can learners access Lesotho examination registration and results?",answer:"Use the official Examinations Council of Lesotho website for online registration, e-services, results and current assessment information."},
+ {question:"Are CBE Nexus Lesotho notes official Ministry textbooks or ECoL examination papers?",answer:"CBE Nexus notes and practice questions are supplementary learning resources. They are not official Ministry textbooks or ECoL examination papers unless explicitly identified and linked to an official publication. Use MoET, NCDC and ECoL sources for authoritative curriculum and assessment information."}
+ ],
+ curriculumAuditStatus:"moet-ncdc-ecol-official-pathway-checked; grade-by-grade-subject-sequence-and-current-textbook-editions-require-further-review"
+});
 })();
