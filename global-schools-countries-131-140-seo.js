@@ -65,32 +65,42 @@ Object.assign(d,{
    ]
  },
  "panama":{
-   "seoHeading": "Panama Education System, National Curriculum & Secondary Qualifications",
-   "seoTitle": "Panama Education System, Curriculum, Exams & School Resources | CBE Nexus",
-   "seoDescription": "Explore Panama's MEDUCA curriculum, premedia and media education, Spanish-language learning and secondary academic pathways.",
-   "seoIntro": "Panama's national education system is overseen by the Ministry of Education (MEDUCA). Schooling commonly includes pre-school, primary, premedia and media education. Spanish is the principal language of instruction, while indigenous language and intercultural bilingual education are relevant in recognised communities. Secondary media pathways include academic and professional or technical options. Curriculum organisation and assessment details should be confirmed from current MEDUCA documents and the student's school, particularly where bilingual or specialised programmes apply. Choose study materials by grade, subject, academic or technical pathway and language of delivery.",
-   "seoTopics": [
-     "Panama MEDUCA national curriculum",
-     "Panama primary education",
-     "Panama premedia curriculum",
-     "Panama media academic technical pathway",
-     "Panama secondary school examinations",
-     "Panama Spanish bilingual education",
-     "Panama mathematics science resources"
+   "seoHeading":"Panama Education System, MEDUCA Curriculum & Bachillerato Pathways",
+   "seoTitle":"Panama Education System: Curriculum, Premedia, Media & Exams | CBE Nexus",
+   "seoDescription":"Explore Panama's education system: preschool, primary, premedia Grades 7–9, media Grades 10–12, 2026 curriculum redesign, Bachillerato and school calendar.",
+   "seoIntro":"Panama's Ministry of Education (MEDUCA) oversees national school education. The General Basic Education pathway includes preschool, primary Grades 1–6 and premedia Grades 7–9, followed by media education, generally Grades 10–12, with academic and professional or technical options. Spanish is the principal language of instruction, while intercultural bilingual education supports Indigenous communities. In 2026, MEDUCA began experimental implementation and validation of updated curriculum content in official schools; families and teachers should check the applicable grade and subject programme on the Educa Panamá portal.",
+   "seoTopics":[
+     "Panama MEDUCA education system",
+     "Panama preschool and primary education",
+     "Panama premedia Grades 7 8 9 curriculum",
+     "Panama media education Grades 10 11 12",
+     "Panama Bachillerato academic pathway",
+     "Panama professional and technical education",
+     "Panama 2026 curriculum redesign",
+     "Panama mathematics natural sciences and Spanish curriculum",
+     "Panama intercultural bilingual education",
+     "Panama 2026 school calendar"
    ],
-   "seoFaqs": [
-     {
-       "question": "Which authority manages Panama's national education system?",
-       "answer": "The Ministry of Education, known as MEDUCA, is responsible for national education policy and curriculum guidance."
-     },
-     {
-       "question": "What are premedia and media in Panama?",
-       "answer": "Premedia is the lower-secondary stage following primary education, while media education is the upper-secondary stage with academic and professional or technical options."
-     },
-     {
-       "question": "What is the main language of instruction in Panama?",
-       "answer": "Spanish is the principal language of instruction. Intercultural bilingual education is also important in indigenous communities."
-     }
+   "seoFaqs":[
+     {"question":"What is the education system in Panama?","answer":"Panama's school system is overseen by the Ministry of Education (MEDUCA). The General Basic Education pathway includes preschool, primary education from Grades 1–6 and premedia from Grades 7–9. Media education generally covers Grades 10–12 and offers academic and professional or technical pathways."},
+     {"question":"What are the school levels in Panama?","answer":"The main levels are Educación Preescolar (preschool), Educación Primaria (Grades 1–6), Educación Premedia (Grades 7–9) and Educación Media (commonly Grades 10–12). The official MEDUCA study plans specify subject areas and weekly periods by grade and level."},
+     {"question":"What is premedia in Panama?","answer":"Premedia is the three-year lower-secondary stage of General Basic Education, covering Grades 7, 8 and 9 after primary school. The study plan includes subjects such as Spanish, Mathematics, Natural Sciences, Geography, History, Civics, English, technology and physical education."},
+     {"question":"What is media education in Panama?","answer":"Educación Media is the upper-secondary stage, commonly Grades 10–12. Students follow an academic Bachillerato or a professional and technical pathway, depending on the programme offered by the school. Subject combinations and qualifications depend on the selected modality."},
+     {"question":"What is the 2026 curriculum redesign in Panama?","answer":"MEDUCA authorised experimental implementation during the 2026 school year of updated academic content for General Basic Education and Media in official schools. The redesign is intended to strengthen learning and incorporate areas such as socio-emotional competencies, entrepreneurship, technology, critical thinking, reading and writing. The 2026 process includes validation and diagnosis, so consult the current programme for the relevant grade and subject."},
+     {"question":"When did the 2026 school year start in Panama?","answer":"Under Executive Decree No. 49 of 8 September 2025, the 2026 school calendar set teacher organisation week for 23–27 February and the first day of classes for 2 March 2026. The calendar applies to official and private schools in the first and second levels of regular and non-regular education. Later term dates and breaks should be checked in the official MEDUCA calendar."},
+     {"question":"What language is used in Panamanian schools?","answer":"Spanish is the principal language used in Panama's school system. Intercultural bilingual education is also relevant in Indigenous communities and recognised territories, where local languages and cultural contexts are incorporated according to the programme and school. Language arrangements can vary by region and institution."},
+     {"question":"Which subjects do students study in Panama?","answer":"The official study plan includes Spanish, Mathematics, Religion, Moral and Values, Social Studies, Natural Sciences, English, Physical Education, Art and Technology. At premedia level, Social Studies is divided into Geography, History and Civics. Upper-secondary subjects and specialisations depend on the academic or professional-technical programme."},
+     {"question":"Does Panama have separate Biology, Chemistry and Physics subjects in every grade?","answer":"No. In the General Basic Education study plan, Natural Sciences is an integrated subject area in primary and premedia. At media level, science subjects and their combinations depend on the Bachillerato or professional-technical modality. Check MEDUCA's current grade- and programme-specific study plans before selecting notes or textbooks."},
+     {"question":"Where can teachers and students find Panama's official curriculum and study plans?","answer":"MEDUCA publishes updated curriculum programmes and study plans through its Educa Panamá educational portal. The portal's 2026 curriculum redesign section organises resources by preschool, primary, premedia and media academic or professional-technical levels. Teachers should use the version approved for their grade, subject and school year."}
+   ],
+   "seoKeywords":"Panama education system, Panama curriculum, MEDUCA, Panama school system, Panama primary education, Panama premedia, premedia Grades 7 8 9, Panama media education, Bachillerato Panama, Panama technical education, Panama 2026 curriculum redesign, Panama school calendar 2026, Panama Natural Sciences, Panama Mathematics syllabus, Panama Biology Chemistry Physics, Spanish language education Panama, intercultural bilingual education Panama",
+   "seoOfficialSources":[
+     {"name":"Ministry of Education (MEDUCA)","url":"https://www.meduca.gob.pa/"},
+     {"name":"Educa Panamá — 2026 Curriculum Redesign","url":"https://educapanama.edu.pa/?q=programa-rediseno-curricular-2026&qt-redise_o_prueba_de_tabs=2"},
+     {"name":"MEDUCA — 2026 School Calendar","url":"https://www.meduca.gob.pa/calendario-escolar-2026/"},
+     {"name":"Executive Decree No. 49 of 8 September 2025 — 2026 school calendar","url":"https://www.meduca.gob.pa/wp-content/uploads/2025/09/114627.pdf"},
+     {"name":"Official Gazette — Resuelto No. 425-AL, experimental curriculum implementation in 2026","url":"https://www.gacetaoficial.gob.pa/storage/gacetas/2026/03/30479_D/101332.pdf"},
+     {"name":"MEDUCA — 2026 curriculum redesign overview","url":"https://www.meduca.gob.pa/una-mirada-a-la-actualizacion-educativa-con-el-rediseno-curricular/"}
    ]
  },
  "papua-new-guinea":{
