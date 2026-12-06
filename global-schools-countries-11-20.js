@@ -1232,4 +1232,63 @@ Object.assign(d,{
     ]
   }
 });
+
+/* Botswana evidence-led profile refresh — 2026-12-06. */
+Object.assign(d.botswana,{
+  system:"Botswana's established public-school pathway comprises seven years of primary education (Standard 1–7), three years of junior secondary (Forms 1–3), and two years of senior secondary (Forms 4–5). The Ministry describes primary education as ending with PSLE. BEC administers PSLE, JCE and senior-secondary examinations. Senior-secondary assessment is undergoing curriculum transition: BEC's 2025 results release reports both legacy BGCSE and new Botswana Senior Secondary Education (BSSE) subjects. Check the learner's cohort and current BEC syllabus before assuming the same subject or qualification route.",
+  educationStages:"Early Childhood Care and Education (provision varies); Primary Standards 1–7; Junior Secondary Forms 1–3; Senior Secondary Forms 4–5; then tertiary, technical and vocational education and training. The Ministry also supports out-of-school and adult basic education programmes.",
+  instructionLanguages:"English is the official language and Setswana is the principal national language. The language used for classroom instruction and language subjects can vary by level and approved curriculum. Confirm the current Ministry syllabus and school language policy.",
+  curriculum:"The Ministry of Child Welfare and Basic Education is responsible for policy, curriculum development and evaluation, and support materials from pre-primary through senior secondary. Curriculum provision includes STEM, social sciences, pre-vocational and humanities learning areas. BEC's 2025 BGCSE results release confirms the introduction of 25 Botswana Senior Secondary Education (BSSE) subjects alongside 21 legacy BGCSE subjects, so senior-secondary learners must use the correct cohort-specific syllabus.",
+  termCalendar:"The Ministry issues annual school calendars and operational guidance. School opening dates and term arrangements can change; consult the current Ministry calendar and the learner's school.",
+  qualificationRequirements:"Public teacher recruitment and teaching-service administration are handled through the Ministry's Teaching Service Administration. Confirm the current subject-specific qualification, recognised teacher-training award and appointment conditions in the relevant public-service vacancy notice.",
+  exams:[
+    {name:"Primary School Leaving Examination (PSLE)",authority:"Botswana Examinations Council (BEC)",url:"https://www.bec.co.bw/index.php/qualifications-programmes/psle-products/psle-administration"},
+    {name:"Junior Certificate Examination (JCE)",authority:"Botswana Examinations Council (BEC)",url:"https://www.bec.co.bw/"},
+    {name:"Botswana General Certificate of Secondary Education (BGCSE)",authority:"Botswana Examinations Council (BEC)",url:"https://www.bec.co.bw/index.php/component/sppagebuilder/?id=90&view=page"},
+    {name:"Botswana Senior Secondary Education (BSSE) subject assessments",authority:"Botswana Examinations Council (BEC)",url:"https://www.bec.co.bw/"}
+  ],
+  sources:[
+    {name:"Ministry of Child Welfare and Basic Education — mandate and education structure",url:"https://www.gov.bw/ministries/ministry-child-welfare-and-basic-education"},
+    {name:"Botswana Examinations Council",url:"https://www.bec.co.bw/"},
+    {name:"BEC — PSLE administration and 2026 guidance",url:"https://www.bec.co.bw/index.php/qualifications-programmes/psle-products/psle-administration"},
+    {name:"BEC — BGCSE qualification and assessment",url:"https://www.bec.co.bw/index.php/component/sppagebuilder/?id=90&view=page"},
+    {name:"BEC — BGCSE subject syllabuses",url:"https://www.bec.co.bw/index.php/qualifications-programmes/bgcse-products/bgcse-assesssment/bgcse-syllabi"},
+    {name:"BEC — 2025 BGCSE results and BSSE transition",url:"https://www.bec.co.bw/images/2026/press-release/press-release-2025-bgcse-results-fm-ld-final-31.03.2026.pdf"},
+    {name:"Government of Botswana — examination results",url:"https://www.gov.bw/learning-and-teaching/how-access-exam-results"}
+  ],
+  seoTitle:"Botswana Education System, PSLE, JCE & BGCSE/BSSE | CBE Nexus",
+  seoDescription:"Explore Botswana's school system, Standards 1–7, Forms 1–5, curriculum, PSLE, JCE, BGCSE and new BSSE subjects, plus official BEC learning resources.",
+  seoHeading:"Botswana education system, curriculum and national examinations",
+  seoIntro:"Botswana's public-school pathway includes seven years of primary education, three years of junior secondary and two years of senior secondary. The Ministry leads education policy and curriculum development, while the Botswana Examinations Council administers national examinations. Senior-secondary assessment is transitioning, with BEC reporting new BSSE subjects alongside legacy BGCSE subjects. Check current cohort-specific syllabuses and examination notices.",
+  seoTopics:[
+    "Botswana education system",
+    "Botswana school curriculum",
+    "Botswana primary education Standards 1 to 7",
+    "Botswana junior secondary Forms 1 to 3",
+    "Botswana senior secondary Forms 4 and 5",
+    "Botswana Competence Based Curriculum and curriculum reforms",
+    "Botswana PSLE examination",
+    "Botswana JCE examination",
+    "Botswana BGCSE examination",
+    "Botswana Senior Secondary Education BSSE subjects",
+    "Botswana Biology syllabus",
+    "Botswana Chemistry syllabus",
+    "Botswana Physics syllabus",
+    "Botswana Mathematics syllabus",
+    "Botswana Examination Council past papers and syllabuses"
+  ],
+  seoFaqs:[
+    {question:"How does the education system work in Botswana?",answer:"The established public-school pathway is seven years of primary education (Standards 1–7), three years of junior secondary (Forms 1–3) and two years of senior secondary (Forms 4–5), followed by tertiary or vocational study. Early childhood and out-of-school education programmes are also provided."},
+    {question:"What curriculum is used in Botswana schools?",answer:"The Ministry of Child Welfare and Basic Education is responsible for developing and evaluating curricula from pre-primary through senior secondary. Learners should use current Ministry syllabuses and school guidance because subject offerings and senior-secondary assessment are changing."},
+    {question:"What is the PSLE in Botswana?",answer:"The Primary School Leaving Examination is administered by BEC for candidates who have completed seven years of primary education or an equivalent programme. BEC lists Mathematics, Setswana, English, Social Studies, Science, Agriculture, and Religious and Moral Education among the examination subjects."},
+    {question:"What is the JCE in Botswana?",answer:"The Junior Certificate Examination is a national junior-secondary assessment administered by the Botswana Examinations Council. Candidates should consult BEC for current subject syllabuses, registration and examination notices."},
+    {question:"What is the difference between BGCSE and BSSE in Botswana?",answer:"BGCSE is the established Botswana General Certificate of Secondary Education qualification. BEC's 2025 results release reported 21 legacy BGCSE subjects and 25 new Botswana Senior Secondary Education (BSSE) subjects assessed for the first time. The applicable subject route depends on the learner's cohort and syllabus."},
+    {question:"Which science subjects are available in Botswana secondary schools?",answer:"BEC's published BGCSE syllabus list includes Biology, Chemistry, Physics, Science Single Award, Science Double Award and Human and Social Biology. New BSSE subject options may differ, so confirm the correct syllabus with BEC and the school."},
+    {question:"Which authority is responsible for education in Botswana?",answer:"The Ministry of Child Welfare and Basic Education leads education policy, curriculum development and evaluation, basic education and teaching-service administration. The Botswana Examinations Council administers national examinations and assessments."},
+    {question:"What languages are used in Botswana schools?",answer:"English is Botswana's official language and Setswana is the principal national language. Consult the current Ministry curriculum and the individual school's policy for the language of instruction and language subjects at each level."},
+    {question:"Where can I find official Botswana examination syllabuses and past papers?",answer:"Use the Botswana Examinations Council website for PSLE, JCE and BGCSE information, subject syllabuses, candidate guidance, examination notices and results services. Always select the syllabus that matches the learner's examination year."},
+    {question:"Are CBE Nexus Botswana notes official government textbooks?",answer:"CBE Nexus notes and practice questions are supplementary learning resources. They are not official Ministry textbooks or BEC examination papers unless a resource is explicitly labelled and linked to an official publication. Use Ministry and BEC documents as the authoritative curriculum and assessment references."}
+  ],
+  curriculumAuditStatus:"ministry-and-bec-official-sources-verified; grade-by-grade-subject-sequence-and-current-bsse-textbook-editions-still-require-audit"
+});
 })();
