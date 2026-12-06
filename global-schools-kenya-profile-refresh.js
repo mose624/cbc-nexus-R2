@@ -1,0 +1,52 @@
+(()=>{"use strict";const d=window.CBE_GLOBAL_COUNTRY_DATA||(window.CBE_GLOBAL_COUNTRY_DATA={});d.kenya=Object.assign(d.kenya||{},{
+authority:"Ministry of Education; Kenya Institute of Curriculum Development (KICD); Kenya National Examinations Council (KNEC); Teachers Service Commission (TSC)",
+educationStages:"Basic Education: Pre-Primary (PP1–PP2), Primary (Grades 1–6), Junior School (Grades 7–9), and Senior School (Grades 10–12). Senior School offers three pathways: Science, Technology, Engineering and Mathematics (STEM); Social Sciences; and Arts and Sports Science. Higher education and technical and vocational education follow basic education.",
+curriculum:"Kenya's Competency-Based Curriculum (CBC) is the national curriculum framework developed by KICD. It emphasises competencies, values, pertinent and contemporary issues, learner-centred teaching, practical application and continuous assessment. The Competency-Based Education (CBE) approach describes the broader education and learning approach used in implementation.",
+language:"Kiswahili and English are official languages and are used in education. The language of instruction depends on the grade, school policy and applicable curriculum guidelines; Kenyan Sign Language and indigenous languages are also recognised in relevant learning contexts.",
+system:"Kenya's basic education structure comprises two years of Pre-Primary, six years of Primary, three years of Junior School and three years of Senior School. The pioneer Senior School cohort entered Grade 10 in 2026. Senior School learners select a pathway and subject combination aligned with their strengths, interests and career aspirations. KICD develops curriculum designs, KNEC administers national assessments, TSC manages the teaching workforce and the Ministry of Education oversees policy and implementation.",
+exams:"Kenya Primary School Education Assessment (KPSEA) at the end of Grade 6; Kenya Junior School Education Assessment (KJSEA) at the end of Grade 9; school-based assessments throughout learning; and the Kenya Certificate of Secondary Education (KCSE) for learners completing the outgoing 8-4-4 secondary cycle during the transition period.",
+examsDetail:[
+{name:"Kenya Primary School Education Assessment (KPSEA)",level:"End of Grade 6",body:"Kenya National Examinations Council (KNEC)",url:"https://www.knec.ac.ke/"},
+{name:"Kenya Junior School Education Assessment (KJSEA)",level:"End of Grade 9",body:"Kenya National Examinations Council (KNEC)",url:"https://www.knec.ac.ke/"},
+{name:"Kenya Certificate of Secondary Education (KCSE)",level:"Outgoing 8-4-4 secondary cycle during transition",body:"Kenya National Examinations Council (KNEC)",url:"https://www.knec.ac.ke/"},
+{name:"School-Based Assessment (SBA)",level:"Across CBC/CBE grades",body:"Schools under KNEC assessment framework",url:"https://www.knec.ac.ke/"}
+],
+schools:[
+{name:"Public primary and junior schools",type:"Government-supported schools implementing the national CBC curriculum",url:"https://www.education.go.ke/"},
+{name:"Public senior schools",type:"Senior School institutions offering approved STEM, Social Sciences, and Arts & Sports Science pathways",url:"https://www.education.go.ke/"},
+{name:"Private schools",type:"Registered non-government schools offering the national curriculum or approved alternative curricula",url:"https://www.education.go.ke/"},
+{name:"National and special-needs schools",type:"Institutions offering specialised programmes and learner support",url:"https://www.education.go.ke/"}
+],
+papers:[
+{name:"KICD curriculum designs",type:"Official curriculum designs for Pre-Primary, Primary, Junior and Senior School",url:"https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/"},
+{name:"KICD Senior School designs",type:"Grade 10, Grade 11 and Grade 12 subject designs and pathways",url:"https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/"},
+{name:"KNEC assessment information",type:"KPSEA, KJSEA, KCSE and school-based assessment notices",url:"https://www.knec.ac.ke/"},
+{name:"Ministry of Education",type:"Official education policy, school placement and implementation circulars",url:"https://www.education.go.ke/"}
+],
+sources:[
+{label:"Kenya Institute of Curriculum Development – Curriculum Designs",url:"https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/"},
+{label:"KICD – Senior School Curriculum Designs and Pathways",url:"https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/"},
+{label:"Kenya National Examinations Council",url:"https://www.knec.ac.ke/"},
+{label:"Ministry of Education, Kenya",url:"https://www.education.go.ke/"},
+{label:"Teachers Service Commission",url:"https://www.tsc.go.ke/"},
+{label:"Basic Education Act, 2013",url:"https://www.kenyalaw.org/lex/actview.xql?actid=No.%2014%20of%202013"}
+],
+seoTitle:"Kenya CBC & CBE Education System, Curriculum, KJSEA and Senior School | CBE Nexus",
+seoDescription:"Understand Kenya's CBC and Competency-Based Education (CBE): PP1 to Grade 12 structure, KJSEA and KPSEA assessments, 2026 Senior School pathways, curriculum designs, subject choices and learning resources.",
+seoHeading:"Kenya CBC and CBE Education System: Curriculum, Grades, KJSEA and Senior School",
+seoIntro:"Find reliable education guidance for Kenya's Competency-Based Curriculum (CBC) and Competency-Based Education (CBE). Explore the PP1–Grade 12 structure, learning areas, curriculum designs, KPSEA and KJSEA assessments, the 2026 Senior School transition, STEM, Social Sciences, Arts and Sports Science pathways, and resources for parents, learners and teachers.",
+seoTopics:["CBC in Kenya","What is CBE in education in Kenya","What does CBE stand for in Kenya","CBC vs CBE difference","Kenya Competency-Based Curriculum","Kenya education system PP1 to Grade 12","Kenya CBC curriculum designs","KJSEA 2026","KPSEA Grade 6 assessment","Kenya Grade 10 Senior School 2026","Senior School pathways Kenya","STEM pathway Kenya","Social Sciences pathway Kenya","Arts and Sports Science pathway","Kenya Grade 10 subject combinations","KICD curriculum designs","KNEC examination resources","CBC notes and revision questions Kenya","Kenya school assessment","CBE learning resources"],
+seoFaqs:[
+{question:"What is CBE in education in Kenya?",answer:"CBE stands for Competency-Based Education. In Kenya, it describes an education approach that focuses on helping learners develop and demonstrate knowledge, skills, values and attitudes through meaningful learning experiences and assessment. It is the broader approach used to implement the national curriculum reforms."},
+{question:"What does CBC stand for in Kenya?",answer:"CBC stands for Competency-Based Curriculum. It is the national curriculum framework developed by the Kenya Institute of Curriculum Development (KICD). It sets out what learners should learn and the competencies they should develop at each level of education."},
+{question:"Is it CBC or CBE in Kenya?",answer:"Both terms are used, but they mean different things. CBC means Competency-Based Curriculum—the curriculum framework. CBE means Competency-Based Education—the wider education approach focused on developing and demonstrating competencies. Kenya's curriculum is commonly called CBC, while the implementation approach is also described as CBE."},
+{question:"How is the Kenya CBC education system structured from PP1 to Grade 12?",answer:"Kenya's basic education structure has four levels: Pre-Primary (PP1 and PP2), Primary (Grades 1–6), Junior School (Grades 7–9), and Senior School (Grades 10–12). Senior School is a three-year stage that allows learners to specialise through pathways and subject combinations."},
+{question:"What are the three Senior School pathways in Kenya?",answer:"The three pathways are Science, Technology, Engineering and Mathematics (STEM); Social Sciences; and Arts and Sports Science. Learners choose pathways and subjects with guidance based on their interests, strengths, demonstrated potential and future career plans."},
+{question:"What is KJSEA in Kenya and which grade takes it?",answer:"KJSEA means Kenya Junior School Education Assessment. It is the national assessment taken at the end of Grade 9. Its results form part of the information used to guide transition and placement into Senior School. Check KNEC for the assessment framework and current-year instructions."},
+{question:"What is KPSEA and when do learners take it?",answer:"KPSEA means Kenya Primary School Education Assessment. It is administered at the end of Grade 6, marking the end of the Primary School stage. It is part of the broader assessment framework used to monitor learner progress through basic education."},
+{question:"How are learners placed into Grade 10 Senior School in Kenya?",answer:"Grade 10 placement takes account of learners' assessment information, selected pathway and subject combinations, school choices and the applicable Ministry of Education placement criteria. KJSEA and earlier school-based assessment information contribute to the placement process. Families should use official Ministry announcements and placement channels for the relevant cohort."},
+{question:"What subjects are compulsory in Kenya Senior School?",answer:"The published Senior School framework identifies four core learning areas: English, Kiswahili or Kenyan Sign Language as applicable, Core Mathematics or Essential Mathematics, and Community Service Learning. Learners also select three additional subjects based on their pathway, interests and career aspirations. Confirm current subject requirements using KICD and Ministry guidance."},
+{question:"Where can parents, teachers and learners get official Kenya CBC curriculum designs and examination information?",answer:"Use KICD's curriculum designs portal at https://kicd.ac.ke/cbc-materials/curriculum-designs/ for official grade and subject designs, including Senior School Grades 10–12. Use https://www.knec.ac.ke/ for national assessment notices and https://www.education.go.ke/ for Ministry policy, placement and implementation announcements."}
+],
+curriculumAuditStatus:"Kenya-specific profile refreshed with distinction between CBC and CBE, four-level PP1–Grade 12 structure, KJSEA/KPSEA, 2026 Senior School pathways, official KICD and KNEC sources, and 10 targeted FAQs. Do not conflate the outgoing KCSE cycle with CBC cohort assessments."
+});})();
