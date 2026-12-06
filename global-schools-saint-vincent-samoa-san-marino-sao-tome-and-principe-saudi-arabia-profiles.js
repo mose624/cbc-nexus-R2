@@ -166,4 +166,88 @@ Object.assign(d["samoa"],{
   {question:"Where can students find official Samoa curriculum and examination information?",answer:"The Ministry of Education, Sports and Culture (MESC) publishes education-system information, primary curriculum statements, assessment policies and examination services at mesc.gov.ws. The Samoa Qualifications Authority provides information on qualifications and quality assurance, while individual schools issue cohort-specific timetables and notices."}
  ]
 });
+
+Object.assign(d["san-marino"],{
+ seoHeading:"San Marino Education System, Italian Curriculum, Scuola Elementare, Scuola Media and Maturità",
+ seoTitle:"San Marino Education System & Curriculum: School Stages, Maturità and Vocational Training | CBE Nexus",
+ seoDescription:"Explore San Marino's education system: preschool ages 3–6, five-year primary, three-year middle school, upper-secondary pathways, compulsory education and vocational training.",
+ seoKeywords:["San Marino education system","San Marino school curriculum","San Marino scuola elementare five years","San Marino scuola media three years","San Marino scuola superiore five years","San Marino compulsory education ages 6 to 16","San Marino Maturità diploma","San Marino vocational education CFP","San Marino Centro Formazione Professionale","San Marino liceo scientifico","San Marino liceo classico","San Marino liceo linguistico","San Marino technical industrial institute","San Marino Italian language instruction","San Marino school statistics 2026 2027"],
+ seoIntro:"The Republic of San Marino organises its school system into early childhood, primary and secondary education. Children generally attend Scuola dell'Infanzia from ages 3–6, followed by five years of Scuola Elementare from age 6, three years of Scuola Media from about age 11, and upper-secondary study from about age 14. Compulsory education and training lasts ten years: five years of primary, three years of lower secondary and the first two years of upper-secondary or vocational education. After middle school, learners can choose academic or technical upper-secondary pathways or vocational training at the Centro di Formazione Professionale (CFP). Upper-secondary routes include classical, scientific, linguistic and business-economic lyceums and an industrial technical pathway. Italian is the principal language of instruction, with English and French taught as foreign languages. The final upper-secondary qualification is the diploma di maturità.",
+ seoTopics:["San Marino early childhood education Scuola dell'Infanzia","San Marino primary education Scuola Elementare five years","San Marino middle school Scuola Media three years","San Marino upper secondary school Scuola Superiore","San Marino compulsory education 5+3+2 ages 6 to 16","San Marino Maturità upper secondary diploma","San Marino Liceo Classico and Liceo Scientifico","San Marino Liceo Linguistico and Liceo Economico Aziendale","San Marino Istituto Tecnico Industriale","San Marino Centro di Formazione Professionale CFP","San Marino vocational courses industry services catering","San Marino middle school Mathematics Chemistry Physics Natural Sciences","San Marino Italian English French school languages","San Marino school enrolment statistics 2026 2027"],
+ seoOfficialSources:[
+  {name:"San Marino Education Portal — School system and training",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo.html"},
+  {name:"State Secretariat — Official school system overview",url:"https://www.istruzioneecultura.sm/pub1/IstruzioneSM/istruzione/SISTEMA-SCOLASTICO-E-FORMATIVO.html"},
+  {name:"Scuola Media — subjects and weekly timetable",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo/scuola-media/articolo41002149.html"},
+  {name:"Secondary and vocational study options",url:"https://www.media.educazione.sm/on-line/home-portale-scuole-medie/didattica/orientamento/offerta-di-istruzione-e-formazione-in-territorio.html"},
+  {name:"School Observatory — 2026–2027 enrolment and school statistics",url:"https://www.istruzioneecultura.sm/pub1/IstruzioneSM/Istruzione/OSSERVATORIO-SCOLASTICO/NumeriScuola.html"},
+  {name:"Law 22/1998 — education cycles",url:"https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17022070.html"},
+  {name:"University of the Republic of San Marino",url:"https://www.unirsm.sm/"}
+ ],
+ curriculum:"San Marino's education system has an early-childhood cycle, a five-year primary cycle, a three-year lower-secondary cycle and a five-year upper-secondary cycle. Compulsory education and training lasts ten years from age six, covering primary, lower secondary and the first two years of upper-secondary school or vocational training. At the end of Scuola Media, students choose among upper-secondary academic/technical pathways or the Centro di Formazione Professionale.",
+ curriculumDescription:"The official school-system portal sets out three years of Scuola dell'Infanzia (ages 3–6), five years of Scuola Elementare (ages 6–11), three years of Scuola Media (ages 11–14) and upper-secondary education of five years (ages 14–19), organised as a 2+3 structure. The first ten years of education/training are compulsory (5+3+2). Middle-school curriculum includes Italian, San Marino history, civic education and geography, English, French, mathematical/chemical/physical/natural sciences, technical education, arts, music and physical education. Weekly instruction is listed as 32 hours. Upper-secondary routes include Liceo Classico, Liceo Scientifico, Liceo Linguistico, Liceo Economico Aziendale and the first two years of the Istituto Tecnico Industriale; the vocational centre offers three-year courses across four occupational sectors.",
+ curriculumAuthority:"State Secretariat for Education and Culture; Department of Education and Culture; San Marino Education Portal; school leadership and the Centro di Formazione Professionale.",
+ curriculumLanguages:"Italian is the principal language of instruction. English and French are taught as foreign languages; the official middle-school curriculum specifies both languages.",
+ curriculumExamination:"Assessment takes place within each school cycle. At the end of upper-secondary education, students who complete the five-year pathway may obtain the diploma di maturità. The compulsory education requirement is completed after the first two years of upper-secondary or vocational education; students may continue to the end of the full upper-secondary or vocational pathway.",
+ curriculumSource:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo.html ; https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo/scuola-media/articolo41002149.html ; https://www.media.educazione.sm/on-line/home-portale-scuole-medie/didattica/orientamento/offerta-di-istruzione-e-formazione-in-territorio.html ; https://www.istruzioneecultura.sm/pub1/IstruzioneSM/Istruzione/OSSERVATORIO-SCOLASTICO/NumeriScuola.html",
+ curriculumAuditStatus:"official-education-portal-school-stages-and-compulsory-5-3-2-pathway-verified; middle-school-subjects-and-32-hour-week-verified; upper-secondary-pathways-and-CFP-sectors-verified; 2026-2027-school-observatory-data-available",
+ system:"Three-year early childhood education (ages 3–6), five-year primary school (ages 6–11), three-year middle school (ages 11–14), and five-year upper-secondary school (ages 14–19). Compulsory education/training covers the 5+3+2 years from age 6 to approximately 16. Vocational training is an alternative pathway after middle school.",
+ authority:"State Secretariat for Education and Culture; Department of Education and Culture; San Marino Education Portal.",
+ language:"Italian is the principal language of instruction. English and French are taught as foreign languages.",
+ instructionLanguages:"Italian is used for formal classroom teaching. The middle-school timetable includes English and French language instruction.",
+ calendar:"The school year follows the calendar issued by the San Marino education authorities. The official School Observatory publishes annual school statistics, including 2026–2027 enrolment figures, but term dates and holidays should be checked against the current school-year calendar and individual school notices.",
+ qualificationRequirements:"Teacher recruitment and professional qualifications are governed by San Marino public-sector and education rules. Requirements vary by school level and subject; applicants should consult current public recruitment notices and the relevant school administration rather than rely on a single general qualification rule.",
+ exams:[
+  {name:"Scuola Media completion assessment",level:"End of the three-year lower-secondary cycle",body:"Learners complete the compulsory middle-school cycle after three years. Progression to upper-secondary or vocational education follows the applicable school assessment and admission arrangements.",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo/scuola-media/articolo41002149.html"},
+  {name:"Diploma di Maturità",level:"End of the five-year upper-secondary pathway",body:"Students who complete the full upper-secondary programme may obtain the diploma di maturità. The upper-secondary system offers classical, scientific, linguistic, business-economic and technical-industrial study routes.",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo.html"},
+  {name:"Centro di Formazione Professionale qualifications",level:"Vocational training; courses generally three years",body:"The CFP provides vocational training in industry and crafts, personal services, business services and catering. Course completion and certification depend on the programme and applicable vocational rules.",url:"https://www.media.educazione.sm/on-line/home-portale-scuole-medie/didattica/orientamento/offerta-di-istruzione-e-formazione-in-territorio.html"}
+ ],
+ schools:[
+  {name:"Scuola Elementare",type:"Five-year primary education",url:"https://www.istruzioneecultura.sm/pub1/IstruzioneSM/Istruzione/SISTEMA-SCOLASTICO-E-FORMATIVO/ScuolaElementare.html"},
+  {name:"Scuola Media",type:"Three-year lower-secondary education",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo/scuola-media/articolo41002149.html"},
+  {name:"Scuola Secondaria Superiore",type:"Upper-secondary academic and technical pathways",url:"https://www.media.educazione.sm/on-line/home-portale-scuole-medie/didattica/orientamento/offerta-di-istruzione-e-formazione-in-territorio.html"},
+  {name:"Centro di Formazione Professionale",type:"Vocational education and occupational training",url:"https://www.media.educazione.sm/on-line/home-portale-scuole-medie/didattica/orientamento/offerta-di-istruzione-e-formazione-in-territorio.html"},
+  {name:"University of the Republic of San Marino",type:"Higher education",url:"https://www.unirsm.sm/"}
+ ],
+ curriculumLinks:[
+  {name:"Official school system and training pathways",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo.html"},
+  {name:"Scuola Media subjects and weekly timetable",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo/scuola-media/articolo41002149.html"},
+  {name:"Upper-secondary and vocational pathway options",url:"https://www.media.educazione.sm/on-line/home-portale-scuole-medie/didattica/orientamento/offerta-di-istruzione-e-formazione-in-territorio.html"},
+  {name:"Education laws and regulations — Law 22/1998",url:"https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17022070.html"}
+ ],
+ papers:[
+  {name:"Official education portal — school system and qualifications",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo.html"},
+  {name:"Scuola Media — curriculum subjects",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo/scuola-media/articolo41002149.html"},
+  {name:"School Observatory — 2026–2027 data",url:"https://www.istruzioneecultura.sm/pub1/IstruzioneSM/Istruzione/OSSERVATORIO-SCOLASTICO/NumeriScuola.html"}
+ ],
+ teachers:[
+  {name:"San Marino Education Portal",url:"https://www.educazione.sm/"},
+  {name:"State Secretariat for Education and Culture",url:"https://www.istruzioneecultura.sm/"},
+  {name:"School Observatory — annual school data",url:"https://www.istruzioneecultura.sm/pub1/IstruzioneSM/Istruzione/OSSERVATORIO-SCOLASTICO/NumeriScuola.html"}
+ ],
+ further:[
+  {name:"University of the Republic of San Marino",url:"https://www.unirsm.sm/"},
+  {name:"Centro di Formazione Professionale",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo.html"},
+  {name:"San Marino Education Portal",url:"https://www.educazione.sm/"}
+ ],
+ sources:[
+  {name:"San Marino Education Portal — school system, stages and compulsory 5+3+2 education",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo.html"},
+  {name:"State Secretariat — official education system description",url:"https://www.istruzioneecultura.sm/pub1/IstruzioneSM/istruzione/SISTEMA-SCOLASTICO-E-FORMATIVO.html"},
+  {name:"Scuola Media — official subject list and 32-hour weekly timetable",url:"https://www.educazione.sm/on-line/home/sistema-scolastico-e-formativo/scuola-media/articolo41002149.html"},
+  {name:"Secondary and vocational education pathways",url:"https://www.media.educazione.sm/on-line/home-portale-scuole-medie/didattica/orientamento/offerta-di-istruzione-e-formazione-in-territorio.html"},
+  {name:"School Observatory — 2026–2027 school statistics",url:"https://www.istruzioneecultura.sm/pub1/IstruzioneSM/Istruzione/OSSERVATORIO-SCOLASTICO/NumeriScuola.html"},
+  {name:"Law 22/1998 — education cycles",url:"https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17022070.html"}
+ ],
+ seoFaqs:[
+  {question:"How is the education system structured in San Marino?",answer:"San Marino has three main cycles: early childhood education, primary education and secondary education. Children generally attend Scuola dell'Infanzia from ages 3–6, Scuola Elementare for five years, Scuola Media for three years and Scuola Superiore for five years. Vocational education is another pathway after middle school."},
+  {question:"At what age does compulsory education begin in San Marino?",answer:"Compulsory education begins at age six, when children start the first year of Scuola Elementare. The ten-year compulsory requirement covers five years of primary, three years of middle school and the first two years of upper-secondary school or vocational education."},
+  {question:"How many years is primary school in San Marino?",answer:"Scuola Elementare lasts five years, generally from age six to age eleven. It is the primary cycle of the national education system and follows the three-year Scuola dell'Infanzia."},
+  {question:"How long is Scuola Media in San Marino?",answer:"Scuola Media lasts three years, generally from age eleven to fourteen. It is compulsory and free. The official curriculum includes Italian, history and civic education, geography, English, French, mathematical and natural sciences, technical education, arts, music and physical education."},
+  {question:"What subjects are taught in San Marino middle schools?",answer:"The official middle-school timetable lists Italian, history including San Marino history, civic education, geography, English, French, mathematical, chemical, physical and natural sciences, technical education, art, music, physical education and religion. The published timetable totals 32 lesson hours per week."},
+  {question:"What upper-secondary pathways are available in San Marino?",answer:"The Scuola Superiore offers classical, scientific, linguistic and business-economic lyceums, as well as the first two years of the industrial technical institute. Students can continue their chosen pathway through the five-year upper-secondary cycle."},
+  {question:"What is the Maturità diploma in San Marino?",answer:"The diploma di maturità is awarded after successful completion of the full five-year upper-secondary pathway. It is the final qualification of the Scuola Superiore and supports progression to higher education."},
+  {question:"Can students choose vocational training after middle school?",answer:"Yes. After Scuola Media, learners may enrol in the Centro di Formazione Professionale (CFP). The CFP offers vocational courses in industry and crafts, personal services, business services and catering. Its programmes generally last three years."},
+  {question:"What languages are used in San Marino schools?",answer:"Italian is the main language of instruction. English and French are taught as foreign languages; both appear in the official Scuola Media timetable. The amount and level of language study vary by school cycle and programme."},
+  {question:"How many students attend San Marino schools in 2026–2027?",answer:"The State Secretariat's School Observatory reports 3,643 students across schools and the vocational training centre for 2026–2027. Its published breakdown includes 1,231 primary pupils, 909 middle-school pupils and 704 upper-secondary students, alongside early-childhood and vocational enrolments. The figures are annual administrative statistics and may be updated."}
+ ]
+});
 window.CBE_NEXUS_PROFILE_BATCH_146_150=Object.keys(P);})();
