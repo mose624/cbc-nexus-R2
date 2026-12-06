@@ -147,32 +147,45 @@ Object.assign(d,{
    ]
  },
  "paraguay":{
-   "seoHeading": "Paraguay Education System, National Curriculum & Secondary Bachillerato",
-   "seoTitle": "Paraguay Education System, Curriculum, Bachillerato & School Resources | CBE Nexus",
-   "seoDescription": "Explore Paraguay's MEC education framework, basic and secondary education, Spanish and Guarani language context and Bachillerato pathways.",
-   "seoIntro": "Paraguay's education system is overseen by the Ministry of Education and Sciences (MEC) and includes initial, basic school and secondary education. Spanish and Guarani are official languages and both are important in the country's bilingual education context; language of instruction and materials can vary by school and community. Upper-secondary education includes scientific and technical options within the Bachillerato pathway. Curriculum and assessment expectations should be checked against current MEC plans and the learner's school. Select resources by cycle, grade, subject, pathway and language, and distinguish official examination documents from independent practice materials.",
-   "seoTopics": [
-     "Paraguay MEC national curriculum",
-     "Paraguay basic school education",
-     "Paraguay secondary Bachillerato",
-     "Paraguay scientific technical education",
+   "seoHeading":"Paraguay Education System, MEC Curriculum, EEB Cycles & Bachillerato",
+   "seoTitle":"Paraguay Education System: EEB, Bachillerato, Curriculum & Exams | CBE Nexus",
+   "seoDescription":"Explore Paraguay's education system: Inicial, EEB Grades 1–9, Media Grades 10–12, scientific and technical Bachillerato, bilingual Spanish–Guarani learning and 2026 school calendar.",
+   "seoIntro":"Paraguay's Ministry of Education and Sciences (MEC) oversees national education policy and curriculum. Formal schooling includes Educación Inicial, nine grades of Educación Escolar Básica (EEB) arranged in three cycles, and three years of Educación Media. Upper-secondary learners follow the Bachillerato Científico or Bachillerato Técnico. Spanish and Guarani are official languages and both are included in the national bilingual education framework, with language practices shaped by community and school context. The 2026 national calendar sets classes from 23 February to 30 November for official, private and subsidised private schools.",
+   "seoTopics":[
+     "Paraguay MEC education system and curriculum",
+     "Educación Inicial Paraguay pre jardín jardín preescolar",
+     "Educación Escolar Básica EEB Grades 1 to 9",
+     "Paraguay EEB first second third cycle",
+     "Paraguay Educación Media Grades 10 to 12",
+     "Bachillerato Científico Paraguay",
+     "Bachillerato Técnico Paraguay",
      "Paraguay Spanish Guarani bilingual education",
-     "Paraguay school assessments",
-     "Paraguay mathematics science resources"
+     "Paraguay SNEPE national learning assessment",
+     "Paraguay 2026 national school calendar",
+     "Paraguay Mathematics Natural Sciences Biology Chemistry Physics",
+     "Paraguay technical and vocational education"
    ],
-   "seoFaqs": [
-     {
-       "question": "Which authority is responsible for education in Paraguay?",
-       "answer": "The Ministry of Education and Sciences (MEC) oversees national education policy and curriculum frameworks."
-     },
-     {
-       "question": "What is the Bachillerato in Paraguay?",
-       "answer": "The Bachillerato is the upper-secondary stage and includes scientific and technical orientations."
-     },
-     {
-       "question": "Are Spanish and Guarani used in Paraguay education?",
-       "answer": "Yes. Spanish and Guarani are official languages and both are important in bilingual education, although school-level language practice can vary."
-     }
+   "seoFaqs":[
+     {"question":"How is the education system structured in Paraguay?","answer":"Paraguay's formal education system has three main levels: Educación Inicial, Educación Escolar Básica (EEB) and Educación Media, followed by higher education. EEB has nine grades in three cycles of three years each. Educación Media lasts three academic years and includes scientific and technical Bachillerato pathways."},
+     {"question":"What are the three cycles of Educación Escolar Básica (EEB)?","answer":"The first cycle covers Grades 1–3, the second cycle Grades 4–6 and the third cycle Grades 7–9. EEB is the nine-grade basic education stage. Students who complete the third cycle and meet its learning objectives receive the Graduado en Educación Escolar Básica credential, which allows progression to Educación Media."},
+     {"question":"What is Educación Inicial in Paraguay?","answer":"Educación Inicial serves children before and around the start of compulsory school. Common programme stages include Pre-jardín (around age 3), Jardín (around age 4) and Preescolar (age 5), alongside early-childhood care and non-formal provision. Exact enrolment ages and programme arrangements should be checked with MEC and the school."},
+     {"question":"What is Educación Media in Paraguay?","answer":"Educación Media is the three-year upper-secondary stage, commonly followed after Grade 9 of EEB. It includes the Bachillerato Científico and Bachillerato Técnico. The scientific pathway offers different emphases, while technical programmes include areas such as industrial, services and agricultural training."},
+     {"question":"What is the difference between Bachillerato Científico and Bachillerato Técnico?","answer":"Bachillerato Científico is an academic upper-secondary route with emphases that can include letters and arts, social sciences, or basic sciences and technology. Bachillerato Técnico combines general education with technical specialisation, including areas such as industrial, services and agricultural fields. Available specialisations depend on the school and its authorised programme."},
+     {"question":"Are Spanish and Guarani taught in Paraguayan schools?","answer":"Yes. Spanish and Guarani are the country's official languages and are central to Paraguay's bilingual education framework. Both languages are included in school learning, but the language used for instruction and the balance between languages can vary by community, school and educational level. Indigenous-language education also requires culturally and linguistically appropriate provision."},
+     {"question":"What is SNEPE in Paraguay?","answer":"SNEPE is the Sistema Nacional de Evaluación del Proceso Educativo, Paraguay's national system for standardised evaluation of educational learning and system performance. It is designed to provide evidence about learning outcomes and educational quality. It is not simply one school-leaving examination that every learner takes at the end of Grade 9 or Grade 12."},
+     {"question":"When does the 2026 school year start and end in Paraguay?","answer":"MEC's 2026 national education calendar sets the official start of classes for 23 February 2026 and the end of classes for 30 November 2026. The calendar applies to official, private and subsidised private institutions across the country. The school-year administrative closure is scheduled for 11 December 2026, and winter break is 13–24 July 2026."},
+     {"question":"Which subjects do students study in Paraguay's basic education?","answer":"The EEB curriculum includes language and communication in Spanish and Guarani, Mathematics, Natural and Social Sciences, and learning areas such as work and technology, arts, health and physical education. Subject titles and content progress by cycle and grade. In upper grades, science areas may be organised as integrated Natural Sciences rather than separate Biology, Chemistry and Physics subjects in every grade."},
+     {"question":"Where can students and teachers find Paraguay's official curriculum and school information?","answer":"The Ministry of Education and Sciences (MEC) is the official source for national curriculum, school regulations and the annual calendar. Teachers should use the study plans and learning indicators for the correct EEB cycle or Media Bachillerato modality. SNEPE publications and MEC's Revista Paraguaya de Educación provide additional evidence and research on assessment and learning."}
+   ],
+   "seoKeywords":"Paraguay education system, Paraguay school system, MEC Paraguay curriculum, Educación Inicial Paraguay, Educación Escolar Básica, EEB Paraguay Grades 1-9, first second third cycle EEB, Educación Media Paraguay, Bachillerato Científico, Bachillerato Técnico, Paraguay school calendar 2026, Paraguay 2026 school year, Spanish Guarani bilingual education, SNEPE Paraguay assessment, Paraguay Mathematics syllabus, Paraguay Natural Sciences curriculum, Paraguay Biology Chemistry Physics, Paraguay technical education",
+   "seoOfficialSources":[
+     {"name":"Ministry of Education and Sciences (MEC) Paraguay","url":"https://www.mec.gov.py/"},
+     {"name":"Law No. 1264/98 — General Education Law","url":"https://cultura.gov.py/marcolegal/ley-no-126498-general-de-educacion/"},
+     {"name":"Law No. 5749/2017 — Organic Charter of the Ministry of Education and Sciences","url":"https://www.bacn.gov.py/leyes-paraguayas/5260/texto"},
+     {"name":"National Education Plan 2024 — education structure and pathways","url":"https://informacionpublica.paraguay.gov.py/public/1222241-2PlanNacionaldeEducacion2024pdf-2.PlanNacionaldeEducacion2024.pdf"},
+     {"name":"MEC Revista Paraguaya de Educación — SNEPE standardized assessment, 2026","url":"https://ojs.mec.gov.py/index.php/rpe/article/view/177"},
+     {"name":"MEC — 2026 National Education Calendar, Resolution No. 2065","url":"https://www.ip.gov.py/ip/2025/12/18/periodo-lectivo-2026-las-clases-iniciaran-oficialmente-el-23-de-febrero-y-se-extenderan-hasta-el-30-de-noviembre/"},
+     {"name":"UNESCO SITEAL — Paraguay country education profile","url":"https://siteal.iiep.unesco.org/pais/paraguay"}
    ]
  },
  "peru":{
