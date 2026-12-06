@@ -55,4 +55,58 @@ Object.assign(z,{
   ],
   curriculumAuditStatus:"official-framework-and-syllabi-sources-identified-grade-by-grade-topic-and-textbook-edition-audit-pending"
 });
+
+const zw=d.zimbabwe;
+Object.assign(zw,{
+  system:"Zimbabwe's national Heritage-Based Curriculum Framework covers 2024–2030. The school structure is Infant (ECD A, ECD B, Grades 1–2), Junior (Grades 3–7), and Secondary (Forms 1–6). Grade 7 marks the end of primary education; Form 4 is Ordinary Level and Forms 5–6 are Advanced Level. The framework emphasises heritage, applied competencies, school-based projects and career pathways.",
+  educationStages:"Infant: ECD A, ECD B, Grades 1–2; Junior: Grades 3–7; Secondary: Forms 1–4 (lower secondary / Ordinary Level) and Forms 5–6 (upper secondary / Advanced Level). Learners may also progress to technical, vocational, tertiary, apprenticeship and other professional training.",
+  instructionLanguages:"At Infant level, the framework specifies an indigenous language commonly spoken in the local area as the medium of instruction. English and indigenous languages are taught as learning areas; language choices and implementation depend on the approved syllabus and school context. Zimbabwe recognises multiple indigenous languages, including Shona and Ndebele.",
+  termCalendar:"The Ministry of Primary and Secondary Education issues school-term calendars and opening-date notices. Dates may be revised; consult the current Ministry circular and the individual school.",
+  qualificationRequirements:"Teacher preparation and professional requirements are governed by Zimbabwe's education laws and relevant teacher-training and regulatory arrangements. Qualification requirements depend on level, subject and employer. Confirm current registration, recognition and recruitment requirements with the Ministry and the employing school.",
+  exams:[
+    {name:"Grade 7 national examinations",authority:"Zimbabwe School Examinations Council (ZIMSEC)",url:"https://www.zimsec.co.zw/"},
+    {name:"Zimbabwe General Certificate of Education Ordinary Level (Form 4)",authority:"ZIMSEC",url:"https://www.zimsec.co.zw/"},
+    {name:"Zimbabwe General Certificate of Education Advanced Level (Forms 5–6)",authority:"ZIMSEC",url:"https://www.zimsec.co.zw/"}
+  ],
+  sources:[
+    {name:"Ministry of Primary and Secondary Education",url:"https://www.mopse.gov.zw/"},
+    {name:"Zimbabwe Learning Passport — Heritage-Based Curriculum syllabuses and digital materials",url:"https://mopsezw.learningpassport.org/"},
+    {name:"Zimbabwe School Examinations Council (ZIMSEC)",url:"https://www.zimsec.co.zw/"},
+    {name:"Heritage-Based Curriculum Framework 2024–2030",url:"https://myeclass.ac.zw/pluginfile.php/2794/mod_resource/content/1/Zim_Curriculum_Framework.pdf"},
+    {name:"Government implementation announcement — Heritage-Based Curriculum",url:"https://www.zbcnews.co.zw/government-begins-implementation-of-heritage-based-curriculum-framework/"}
+  ],
+  seoTitle:"Zimbabwe Education System & Heritage-Based Curriculum 2024–2030 | CBE Nexus",
+  seoDescription:"Understand Zimbabwe's Heritage-Based Curriculum, ECD to Grade 7, Forms 1–6, STEM and vocational pathways, ZIMSEC examinations and official learning resources.",
+  seoHeading:"Zimbabwe education system, Heritage-Based Curriculum and ZIMSEC examinations",
+  seoIntro:"Zimbabwe's Heritage-Based Curriculum Framework (2024–2030) organises learning from ECD through Grade 7 and Forms 1–6. This guide explains infant, junior and secondary stages, core learning areas, indigenous-language instruction, upper-secondary career pathways and national examinations. Always check the latest Ministry and ZIMSEC notices for cohort-specific syllabuses and examination arrangements.",
+  seoTopics:[
+    "Zimbabwe Heritage-Based Curriculum 2024–2030",
+    "Zimbabwe education system ECD Grade 7 Forms 1 to 6",
+    "Zimbabwe infant and junior curriculum",
+    "Zimbabwe secondary school curriculum Forms 1 to 6",
+    "Zimbabwe ZIMSEC Grade 7 examinations",
+    "Zimbabwe ZIMSEC O Level and A Level",
+    "Zimbabwe Biology syllabus",
+    "Zimbabwe Chemistry syllabus",
+    "Zimbabwe Physics syllabus",
+    "Zimbabwe Mathematics syllabus",
+    "Zimbabwe STEM pathway curriculum",
+    "Zimbabwe technical vocational education",
+    "Zimbabwe school-based projects assessment",
+    "Zimbabwe curriculum notes and revision questions"
+  ],
+  seoFaqs:[
+    {question:"What curriculum is used in Zimbabwe?",answer:"Zimbabwe's national Heritage-Based Curriculum Framework covers 2024–2030. It integrates Zimbabwean heritage, knowledge, values and applied competencies across infant, junior and secondary education. Schools should follow the Ministry's current syllabuses and implementation circulars."},
+    {question:"What are the school levels in Zimbabwe?",answer:"The framework organises schooling into Infant (ECD A, ECD B and Grades 1–2), Junior (Grades 3–7) and Secondary (Forms 1–6). Forms 1–4 lead to Ordinary Level and Forms 5–6 to Advanced Level."},
+    {question:"What is the difference between infant and junior school in Zimbabwe?",answer:"Infant school covers ECD A, ECD B and Grades 1–2 and focuses on foundational learning. Junior school covers Grades 3–7 and builds broader knowledge, skills and competencies before transition to secondary school."},
+    {question:"Which subjects are compulsory in Zimbabwe secondary schools?",answer:"The 2024 implementation guidance identifies core learning areas including Mathematics, English Language, Indigenous Language and Literature, Combined Science and Heritage Studies at Forms 1–4, alongside electives. Learners should check the current syllabus and school subject offering."},
+    {question:"What pathways are available in Zimbabwe Forms 5 and 6?",answer:"The Heritage-Based Curriculum provides upper-secondary pathways including Science, Technology, Engineering and Mathematics (STEM), Visual and Performing Arts, Technical and Vocational Education and Training (TVET), Humanities and Commercials. Available learning areas depend on the approved pathway and school capacity."},
+    {question:"What language is used for teaching in Zimbabwe?",answer:"At Infant level, the framework specifies an indigenous language commonly spoken in the local area as the medium of instruction. English and indigenous languages are also curriculum learning areas. Confirm the applicable language policy with the school and current Ministry syllabus."},
+    {question:"What examinations are taken in Zimbabwe?",answer:"National examination milestones include Grade 7, Zimbabwe General Certificate of Education Ordinary Level at Form 4, and Advanced Level at Forms 5–6. ZIMSEC publishes examination notices, syllabuses, registration details and timetables."},
+    {question:"What is ZIMSEC?",answer:"The Zimbabwe School Examinations Council (ZIMSEC) is the national examinations body responsible for administering Zimbabwe's public school examinations and related assessment services. Use its official website for current candidate information."},
+    {question:"How is learning assessed under the Heritage-Based Curriculum?",answer:"The framework combines classroom and continuous assessment with school-based projects and national examinations. Government's 2024 implementation briefing described an 80 percent summative examination and 20 percent continuous assessment weighting for Grade 7, O-Level and Advanced Level certification; check current ZIMSEC and Ministry rules for the relevant examination year."},
+    {question:"Where can I find official Zimbabwe curriculum syllabuses and learning materials?",answer:"The Ministry's Zimbabwe Learning Passport provides Heritage-Based Curriculum syllabuses and digital learning materials for infant, junior and secondary levels, including science, languages, humanities, commercials and TVET. ZIMSEC is the source for examination notices and examination syllabuses."}
+  ],
+  curriculumAuditStatus:"heritage-based-framework-and-official-learning-passport-identified-grade-by-grade-subject-sequence-and-textbook-edition-audit-pending"
+});
 window.CBE_NEXUS_PROFILE_BATCH_191_193=Object.keys(P);})();
