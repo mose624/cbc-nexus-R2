@@ -307,35 +307,53 @@ Object.assign(d,{
    ]
  },
  "qatar":{
-   "seoHeading": "Qatar Education System, National Curriculum & Secondary School Examinations",
-   "seoTitle": "Qatar Education System, Curriculum, Secondary Exams & School Resources | CBE Nexus",
-   "seoDescription": "Explore Qatar's Ministry of Education curriculum, public and private school pathways, Arabic and English instruction and secondary assessments.",
-   "seoIntro": "Qatar's education system is overseen by the Ministry of Education and Higher Education (MOEHE). Public schools follow national curriculum and assessment requirements, with Arabic playing a central role in instruction and English taught as a core subject. Private and international schools may offer British, American, IB, Indian and other curricula, each with distinct grade structures and examinations. Secondary-school assessment and graduation requirements should be checked against current MOEHE guidance and the school's approved programme. Select study resources by curriculum, grade, subject and language rather than treating all schools in Qatar as one examination system.",
-   "seoTopics": [
-     "Qatar MOEHE national curriculum",
-     "Qatar public school grades",
-     "Qatar private international school curricula",
-     "Qatar secondary school examinations",
-     "Qatar Arabic English education",
-     "Qatar mathematics chemistry biology physics resources",
-     "Qatar school assessment requirements"
+   "seoHeading":"Qatar Education System, National Curriculum, Grade Structure & 2026–2027 Updates",
+   "seoTitle":"Qatar Education System & Curriculum: Grades, Exams and School Resources | CBE Nexus",
+   "seoDescription":"Explore Qatar's KG–Grade 12 education system, MOEHE national curriculum, public and international schools, assessments and 2026–2027 curriculum updates.",
+   "seoKeywords":[
+     "Qatar education system","Qatar school system","Qatar national curriculum","MOEHE Qatar curriculum","Qatar school grades","Qatar primary preparatory secondary education","Qatar Grade 10 science curriculum","Qatar secondary school exams","Qatar general secondary certificate","Qatar private international schools","Qatar Arabic English education","Qatar mathematics notes","Qatar biology chemistry physics resources","Qatar 2026 2027 academic calendar","Qatar AI education"
    ],
-   "seoFaqs": [
-     {
-       "question": "Which authority oversees education in Qatar?",
-       "answer": "The Ministry of Education and Higher Education (MOEHE) oversees national education policy and public-school curriculum guidance."
-     },
-     {
-       "question": "Do all schools in Qatar use the same curriculum?",
-       "answer": "No. Public schools follow the national curriculum, while private and international schools may offer British, American, IB, Indian and other approved programmes."
-     },
-     {
-       "question": "What language is used in Qatari public schools?",
-       "answer": "Arabic has a central role in public-school instruction and English is taught as a core subject. International schools may use other languages."
-     }
+   "seoIntro":"Education in Qatar is overseen by the Ministry of Education and Higher Education (MOEHE). The national school pathway runs from kindergarten through Grade 12: primary education covers Grades 1–6, preparatory education Grades 7–9, and secondary education Grades 10–12. Kindergarten commonly includes KG1 and KG2, with pre-school provision before Grade 1. Public schools follow the national curriculum and ministry assessment requirements. Private schools may follow Qatar national standards or an approved international programme such as British, American, IB or Indian curricula, so grade equivalencies and examinations differ. Arabic, Islamic Education and Qatar History are important national curriculum subjects; English is also widely taught. The 2026–2027 curriculum updates include an integrated Grade 10 Science course and expanded life and vocational skills learning. Always select resources by school programme, grade and subject.",
+   "seoTopics":[
+     "Qatar MOEHE national education curriculum and standards",
+     "Qatar kindergarten KG1 KG2 and early education",
+     "Qatar primary education Grades 1 to 6",
+     "Qatar preparatory education Grades 7 to 9",
+     "Qatar secondary education Grades 10 to 12",
+     "Qatar Arabic Islamic Education and Qatar History subjects",
+     "Qatar Grade 10 integrated Science Physics Chemistry Biology",
+     "Qatar Life and Vocational Skills financial literacy entrepreneurship",
+     "Qatar general secondary certificate examinations",
+     "Qatar continuous classroom and quarterly assessment",
+     "Qatar private schools British American IB Indian curricula",
+     "Qatar mathematics biology chemistry physics study notes",
+     "Qatar 2026 2027 school calendar and exam timetables",
+     "Qatar artificial intelligence data science and digital learning"
+   ],
+   "seoOfficialSources":[
+     {"name":"Ministry of Education and Higher Education – Education in Qatar","url":"https://www.edu.gov.qa/en/"},
+     {"name":"MOEHE – Compulsory Education Platform for Visa Holders (grade stages and admission ages)","url":"https://www.edu.gov.qa/en/Content/CompulsoryEducationVisaHolders"},
+     {"name":"MOEHE – Student Evaluation Department","url":"https://www.edu.gov.qa/en/Content/StudentEvaluationDepartment"},
+     {"name":"MOEHE – Tests Timetable","url":"https://www.edu.gov.qa/en/Content/TestsTimetable"},
+     {"name":"MOEHE – Annual School Calendar","url":"https://www.edu.gov.qa/ar/Content/AnnualCalendar"},
+     {"name":"MOEHE – 2026–2027 updated subjects announcement","url":"https://www.edu.gov.qa/en/News/Details/18921000"},
+     {"name":"MOEHE – Education Annual Statistics","url":"https://www.edu.gov.qa/en/Content/EducationAnnualStatistics"},
+     {"name":"MOEHE – Vocational, Technical and Specialized Education","url":"https://www.edu.gov.qa/en/Content/AboutEducationalAffairs"}
+   ],
+   "seoFaqs":[
+     {"question":"How is the education system organised in Qatar?","answer":"The public-school pathway includes kindergarten, primary Grades 1–6, preparatory Grades 7–9 and secondary Grades 10–12. Private schools may follow the Qatar national curriculum or an approved international curriculum with a different structure."},
+     {"question":"At what age do children start Grade 1 in Qatar?","answer":"The Ministry's public-school admission guidance lists six years as the minimum age for Grade 1, subject to the published age cut-off and current admission rules. Check the ministry's registration portal for the applicable school year."},
+     {"question":"What is taught in Qatar primary schools?","answer":"Primary education covers foundational literacy, numeracy, science and wider learning. In national-curriculum schools, Arabic, Islamic Education and Qatar History are mandatory subjects, alongside English and other curriculum areas."},
+     {"question":"What is the difference between preparatory and secondary education in Qatar?","answer":"Preparatory education covers Grades 7–9. Secondary education covers Grades 10–12 and includes general and specialised study pathways intended to prepare learners for higher education, vocational training or employment."},
+     {"question":"Which curriculum do public schools in Qatar follow?","answer":"Government public schools follow the national curriculum and MOEHE study plans, learning resources and assessment requirements. Private schools may follow the national standards or an approved international programme."},
+     {"question":"Do all private schools in Qatar use the same curriculum?","answer":"No. Qatar has private schools offering different approved programmes, including British, American, International Baccalaureate and Indian curricula, as well as schools following Qatar national standards. Check each school's approval and examination route."},
+     {"question":"What changed in Qatar's Grade 10 Science curriculum for 2026–2027?","answer":"MOEHE announced a unified Grade 10 Science course integrating Physics, Chemistry and Biology. It is being introduced gradually in public schools and private schools that follow the national curriculum; it does not automatically apply to every international school."},
+     {"question":"What is the Life and Vocational Skills subject in Qatar?","answer":"MOEHE describes it as a subject offered across primary, preparatory and secondary stages. Its programmes include financial literacy, entrepreneurship, information literacy, family literacy, home economics or life management, and personal development according to stage and learner group."},
+     {"question":"How are students assessed in Qatar public schools?","answer":"Assessment includes classroom and continuous assessment, quarterly tests, end-of-term examinations, secondary certificate examinations and achievement or international tests. The precise pattern and weighting depend on grade and current MOEHE regulations."},
+     {"question":"When did the 2026–2027 school year begin in Qatar?","answer":"MOEHE announced that students returned on 30 August 2026, with school employees beginning work on 23 August. Examination dates and school breaks are published in the ministry's annual calendar and tests timetable; consult the current official schedule for updates."}
    ]
  },
- "romania":{
+"romania":{
    "seoHeading": "Romania Education System, National Curriculum & Bacalaureat",
    "seoTitle": "Romania Education System, Curriculum, Evaluarea Națională & Bacalaureat | CBE Nexus",
    "seoDescription": "Explore Romania's national curriculum, primary and lower-secondary pathways, Evaluarea Națională and upper-secondary Bacalaureat examination.",
