@@ -1,0 +1,56 @@
+(()=>{const d=window.CBE_GLOBAL_COUNTRY_DATA||(window.CBE_GLOBAL_COUNTRY_DATA={});const n=d["new-zealand"];if(!n)return;Object.assign(n,{
+system:"New Zealand schooling is organised into year levels, generally Years 1–13. Primary schools commonly cover Years 1–6 or Years 1–8; intermediate schools commonly cover Years 7–8; secondary schools usually cover Years 9–13, although school configurations vary. School boards adopt either The New Zealand Curriculum (NZC) pathway, generally used in English-medium settings, or Te Marautanga o Aotearoa for Māori-medium settings; some bilingual schools may use both in specified circumstances. Early childhood education is guided by Te Whāriki. The 2026 National Curriculum Statement was gazetted in November 2026 and comes into force on 1 January 2027, with staged implementation. Senior secondary qualifications are also changing: NCEA Level 1 is scheduled to be removed in 2028, NZCE introduced for Year 12 in 2029 and NZACE for Year 13 in 2030.",
+educationStages:"Early childhood education: Te Whāriki; primary and intermediate: typically Years 1–8; secondary: Years 9–13; senior secondary qualifications and curriculum pathways are in transition. Some schools combine primary and secondary year levels, and Māori-medium kura use Te Marautanga o Aotearoa.",
+instructionLanguages:"English is the principal language in many NZC schools. Te reo Māori is the language of learning and teaching in Māori-medium kura and immersion settings. New Zealand Sign Language and Pacific, community and international language learning are also represented in the education system. The adopted curriculum pathway and language of instruction depend on the school and programme.",
+curriculumFramework:"The Education (The New Zealand Curriculum and Te Marautanga o Aotearoa) National Curriculum Statement 2026 was made on 3 November, published on 5 November 2026 and commences on 1 January 2027. It establishes the updated Years/Tau 0–10 curriculum pathways and transition arrangements. From 1 January 2027, specified components including Years 0–10 English and Mathematics and Statistics and the corresponding Māori-medium Te Reo Rangatira and Te Pāngarau requirements apply; other learning areas are phased in. Years 11–13 subject content is on a separate development and implementation timetable. Do not imply every new learning area or senior qualification is already fully implemented in December 2026.",
+seniorQualifications:"The current NCEA system is being replaced in stages. The Year 11 NCEA Level 1 qualification is scheduled to be removed in 2028 when a literacy-and-numeracy-focused Foundational Award is introduced. The New Zealand Certificate of Education (NZCE) is planned for Year 12 from 2029, replacing NCEA Level 2; the New Zealand Advanced Certificate of Education (NZACE) is planned for Year 13 from 2030, replacing NCEA Level 3. Transitional arrangements are intended for learners completing existing NCEA qualifications. Check NZQA and Ministry guidance for cohort-specific rules.",
+exams:[
+{name:"NCEA (current senior-secondary qualifications during transition)",authority:"New Zealand Qualifications Authority (NZQA)",url:"https://www.nzqa.govt.nz/ncea/"},
+{name:"New Zealand Certificate of Education (NZCE), planned Year 12 from 2029",authority:"Ministry of Education and NZQA",url:"https://tahurangi.education.govt.nz/senior-secondary-quals-finalised"},
+{name:"New Zealand Advanced Certificate of Education (NZACE), planned Year 13 from 2030",authority:"Ministry of Education and NZQA",url:"https://tahurangi.education.govt.nz/senior-secondary-quals-finalised"},
+{name:"National Curriculum Statement 2026",authority:"Ministry of Education",url:"https://www.education.govt.nz/our-work/legislation/secondary-legislation/national-curriculum-statement-2026"}
+],
+sources:[
+{name:"Ministry of Education — National Curriculum Statement 2026",url:"https://www.education.govt.nz/our-work/legislation/secondary-legislation/national-curriculum-statement-2026"},
+{name:"Tāhūrangi — National Curriculum Statement 2026 gazetted, 5 November 2026",url:"https://tahurangi.education.govt.nz/national-curriculum-statement-2026-gazetted"},
+{name:"Tāhūrangi — new senior secondary qualifications and transition timeline",url:"https://tahurangi.education.govt.nz/senior-secondary-quals-finalised"},
+{name:"Tāhūrangi — Years 11–13 curriculum and qualification timeline",url:"https://tahurangi.education.govt.nz/years-11-13-curriculum"},
+{name:"New Zealand Qualifications Authority (NZQA)",url:"https://www.nzqa.govt.nz/"},
+{name:"The New Zealand Curriculum — Tāhūrangi",url:"https://newzealandcurriculum.tahurangi.education.govt.nz/"},
+{name:"Te Marautanga o Aotearoa — Māori-medium curriculum",url:"https://tahurangi.education.govt.nz/te-marautanga-o-aotearoa/"},
+{name:"Te Whāriki — early childhood curriculum",url:"https://tewhariki.tahurangi.education.govt.nz/"},
+{name:"Education Review Office (ERO)",url:"https://ero.govt.nz/"},
+{name:"Ministry of Education — schooling and attendance",url:"https://www.education.govt.nz/"},
+],
+seoTitle:"New Zealand Education System, NZ Curriculum, NCEA & NZCE | CBE Nexus",
+seoDescription:"Explore New Zealand education from early childhood to Years 1–13, NZC and Te Marautanga o Aotearoa, NCEA transition, NZCE 2029 and NZACE 2030.",
+seoHeading:"New Zealand education system, national curriculum and school qualifications",
+seoIntro:"Understand education in New Zealand, including early childhood learning under Te Whāriki, school Years 1–13, The New Zealand Curriculum and Te Marautanga o Aotearoa. Follow the 2026 National Curriculum Statement and its staged start from 1 January 2027, plus the planned transition from NCEA to the Foundational Award, NZCE in 2029 and NZACE in 2030. Find curriculum guidance and supplementary Mathematics, Science, Biology, Chemistry and Physics study resources.",
+seoTopics:[
+"New Zealand education system Years 1 to 13",
+"New Zealand Curriculum NZC Te Mātaiaho 2026",
+"Te Marautanga o Aotearoa Māori medium curriculum",
+"New Zealand National Curriculum Statement 2026 starts 2027",
+"New Zealand NCEA changes 2028",
+"New Zealand Certificate of Education NZCE Year 12 2029",
+"New Zealand Advanced Certificate NZACE Year 13 2030",
+"New Zealand Foundational Award literacy numeracy",
+"New Zealand primary school intermediate and secondary school years",
+"New Zealand Te Whāriki early childhood curriculum",
+"New Zealand Mathematics Science Biology Chemistry Physics curriculum",
+"New Zealand school examinations NZQA NCEA transition"
+],
+seoFaqs:[
+{question:"How does the education system work in New Zealand?",answer:"New Zealand schools generally use year levels from Year 1 to Year 13. Primary schools commonly cover Years 1–6 or 1–8, intermediate schools often cover Years 7–8, and secondary schools usually cover Years 9–13. Early childhood education comes before school and is guided by Te Whāriki. School structures vary, including composite schools."},
+{question:"What curriculum do schools use in New Zealand?",answer:"State schools adopt either The New Zealand Curriculum (NZC) pathway or Te Marautanga o Aotearoa, the Māori-medium curriculum pathway. The 2026 National Curriculum Statement provides the updated legal framework for Years/Tau 0–10 and begins on 1 January 2027, with staged implementation. Check the official Ministry and Tāhūrangi timelines for each learning area."},
+{question:"What is Te Mātaiaho in New Zealand education?",answer:"Te Mātaiaho is the framework underpinning The New Zealand Curriculum pathway. It sets overarching expectations for teaching, learning and assessment. The National Curriculum Statement 2026 incorporates the framework and transition arrangements, with components being implemented in stages from 2027."},
+{question:"What is Te Marautanga o Aotearoa?",answer:"Te Marautanga o Aotearoa is the national curriculum pathway for Māori-medium education. It provides curriculum guidance through te reo Māori and Māori knowledge, values and learning contexts. The 2026 National Curriculum Statement also establishes the updated Māori-medium pathway and its staged implementation arrangements."},
+{question:"What is changing in New Zealand's school curriculum from 2027?",answer:"The National Curriculum Statement 2026 commences on 1 January 2027. English and Mathematics and Statistics for Years 0–10, and the corresponding Te Reo Rangatira and Te Pāngarau pathways, have specified early implementation requirements. Other learning areas are phased in under transition arrangements; full implementation is not instantaneous for every subject or year level."},
+{question:"Is NCEA being replaced in New Zealand?",answer:"Yes. The Government has announced a staged replacement of NCEA. NCEA Level 1 is scheduled to be removed in 2028, with a Foundational Award focused on literacy and numeracy introduced. NZCE is planned for Year 12 from 2029, and NZACE for Year 13 from 2030. Current NCEA arrangements and transition rules still matter for students completing existing qualifications."},
+{question:"What is the New Zealand Certificate of Education (NZCE)?",answer:"The New Zealand Certificate of Education (NZCE) is the planned new Year 12 qualification, due to be introduced in 2029 as the replacement for NCEA Level 2. It is designed around subject-based assessment aligned with the updated senior secondary curriculum. Check Ministry and NZQA publications for final operational and cohort rules."},
+{question:"What is the New Zealand Advanced Certificate of Education (NZACE)?",answer:"The New Zealand Advanced Certificate of Education (NZACE) is the planned Year 13 qualification, scheduled for 2030 as the replacement for NCEA Level 3. It forms part of the new two-year senior secondary qualification structure, alongside NZCE at Year 12."},
+{question:"What is the Foundational Award in New Zealand schools?",answer:"The Foundational Award is a planned qualification focused on literacy and numeracy and benchmarked at Year 11 level. It is scheduled to be introduced in 2028. Under the announced design, it is required for students to be awarded NZCE or NZACE, with transitional arrangements for early cohorts."},
+{question:"Where can students find official New Zealand curriculum and examination information?",answer:"Use the Ministry of Education and Tāhūrangi for curriculum statements, learning areas and implementation dates; NZQA for NCEA, assessment and qualification information; and the Education Review Office for school evaluation information. CBE Nexus provides supplementary study notes and practice questions and does not replace official curriculum or examination notices."}
+],
+curriculumAuditStatus:"2026-national-curriculum-statement-and-2028-2030-ncea-replacement-timeline-verified-against-ministry-and-tahurangi; distinguish-commencement-from-full-implementation"
+});})();
