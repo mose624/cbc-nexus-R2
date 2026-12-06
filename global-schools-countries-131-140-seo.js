@@ -262,32 +262,48 @@ Object.assign(d,{
    ]
  },
  "portugal":{
-   "seoHeading": "Portugal Education System, Aprendizagens Essenciais & National Exams",
-   "seoTitle": "Portugal Education System, Curriculum, National Exams & School Resources | CBE Nexus",
-   "seoDescription": "Explore Portugal's basic and secondary education, Aprendizagens Essenciais, school cycles, national assessments and Portuguese-language resources.",
-   "seoIntro": "Portugal's education system is overseen by the Ministry of Education and includes pre-school, basic education and upper-secondary education. Basic education is organised into three cycles, followed by secondary programmes with scientific-humanistic, professional and other pathways. The Aprendizagens Essenciais documents specify essential learning by subject and year, while national assessment and access arrangements are set by current regulations. Portuguese is the principal language of instruction, with additional language support and specialised provision in some settings. Match resources to the cycle, year, subject and pathway; check the Directorate-General for Education and current examination authority guidance.",
-   "seoTopics": [
-     "Portugal Aprendizagens Essenciais curriculum",
-     "Portugal ensino básico three cycles",
-     "Portugal ensino secundário pathways",
-     "Portugal national secondary examinations",
-     "Portugal scientific humanistic professional courses",
-     "Portugal Portuguese language school resources",
-     "Portugal mathematics science study notes"
+   "seoHeading":"Portugal Education System, Aprendizagens Essenciais, School Cycles & National Exams",
+   "seoTitle":"Portugal Education System & Curriculum: Grades, National Exams and Study Resources | CBE Nexus",
+   "seoDescription":"Understand Portugal's 12-year compulsory education system: basic education cycles, secondary pathways, Aprendizagens Essenciais, 9th-grade exams and 2026–27 school calendar.",
+   "seoKeywords":[
+     "Portugal education system","Portugal school system","Portuguese national curriculum","Aprendizagens Essenciais","ensino básico","ensino secundário","Portugal school grades","Portugal 9th grade national exam","exames nacionais Portugal","Provas ModA","Portugal scientific-humanistic courses","Portugal professional courses","Portuguese language education","Portugal mathematics notes","Portugal biology chemistry physics resources"
    ],
-   "seoFaqs": [
-     {
-       "question": "How is basic education organised in Portugal?",
-       "answer": "Ensino básico is organised into three cycles, followed by upper-secondary education. Check the learner's year and pathway when selecting curriculum resources."
-     },
-     {
-       "question": "What are Aprendizagens Essenciais?",
-       "answer": "They are subject-specific essential learning documents that guide curriculum planning and expected learning at relevant school years."
-     },
-     {
-       "question": "What upper-secondary pathways are available in Portugal?",
-       "answer": "Options include scientific-humanistic and professional programmes, among other specialised routes. Requirements and qualifications vary by programme."
-     }
+   "seoIntro":"Portugal provides three years of non-compulsory pre-school education followed by 12 years of compulsory schooling, normally from ages 6 to 18. Ensino básico lasts nine years and is divided into the 1.º ciclo (Years 1–4), 2.º ciclo (Years 5–6) and 3.º ciclo (Years 7–9). Ensino secundário covers Years 10–12 and includes scientific-humanistic, professional, specialised artistic and other recognised routes. The national curriculum is guided by the Perfil dos Alunos à Saída da Escolaridade Obrigatória and subject-specific Aprendizagens Essenciais. Schools have curriculum autonomy within national requirements. Portuguese is the main language of instruction; Portuguese as a Non-Native Language (PLNM) supports eligible learners. Use the exact year, cycle and programme when choosing study notes or exam preparation.",
+   "seoTopics":[
+     "Portugal Aprendizagens Essenciais curriculum by year and subject",
+     "Portugal ensino básico 1.º ciclo Years 1 to 4",
+     "Portugal ensino básico 2.º ciclo Years 5 and 6",
+     "Portugal ensino básico 3.º ciclo Years 7 to 9",
+     "Portugal ensino secundário Years 10 11 and 12",
+     "Portugal scientific-humanistic courses and university preparation",
+     "Portugal professional vocational education and dual certification",
+     "Portugal Provas de Monitorização da Aprendizagem ModA",
+     "Portugal 9th year final examinations Portuguese and Mathematics",
+     "Portugal national secondary examinations and higher education access",
+     "Portugal mathematics natural sciences physics chemistry biology",
+     "Portugal Portuguese language PLNM and inclusive education",
+     "Portugal 2026 2027 school calendar"
+   ],
+   "seoOfficialSources":[
+     {"name":"Direção-Geral da Educação (DGE) – Aprendizagens Essenciais","url":"https://www.dge.mec.pt/aprendizagens-essenciais"},
+     {"name":"DGE – Aprendizagens Essenciais, Ensino Secundário","url":"https://www.dge.mec.pt/aprendizagens-essenciais-ensino-secundario"},
+     {"name":"Diário da República – Decreto-Lei n.º 55/2018 (consolidated)","url":"https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-115645941"},
+     {"name":"DGE – Basic Education FAQs and 9th-year final exams","url":"https://www.dge.mec.pt/node/3272"},
+     {"name":"DGE – 2026 General Examination Guide","url":"https://www.dge.mec.pt/sites/default/files/JNE/guia_geral_exames_2026.pdf"},
+     {"name":"Diário da República – 2026 external assessment regulation","url":"https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2026-1055938294"},
+     {"name":"Diário da República – 2026–27 school calendar amendment","url":"https://diariodarepublica.pt/dr/detalhe/despacho/10430-2026-1160677001"}
+   ],
+   "seoFaqs":[
+     {"question":"How many years of education are compulsory in Portugal?","answer":"Compulsory schooling lasts 12 years, normally from age 6 until a learner completes Year 12 or reaches age 18. Pre-school education is available before compulsory schooling and is not itself compulsory."},
+     {"question":"How is basic education organised in Portugal?","answer":"Ensino básico lasts nine years and has three cycles: 1.º ciclo (Years 1–4), 2.º ciclo (Years 5–6) and 3.º ciclo (Years 7–9)."},
+     {"question":"What is taught in Portugal's 1st, 2nd and 3rd cycles?","answer":"The first cycle provides a broad foundational curriculum. The second and third cycles introduce and expand subject-based learning, including Portuguese, Mathematics, Sciences, languages, humanities, arts and physical education according to the national curriculum and school organisation."},
+     {"question":"What are Aprendizagens Essenciais in Portugal?","answer":"Aprendizagens Essenciais are subject- and year-specific essential learning documents that describe core knowledge, skills and learning outcomes. They guide teaching, curriculum planning and assessment alongside the Perfil dos Alunos à Saída da Escolaridade Obrigatória."},
+     {"question":"What is the difference between ensino básico and ensino secundário?","answer":"Ensino básico covers Years 1–9. Ensino secundário covers Years 10–12 and offers different academic, vocational and specialised pathways."},
+     {"question":"What secondary-school pathways are available in Portugal?","answer":"Learners may choose scientific-humanistic courses, professional courses, specialised artistic education and other recognised education or training routes. The best pathway depends on interests, progression plans and programme entry requirements."},
+     {"question":"Which national examinations do Portuguese students take at the end of basic education?","answer":"Eligible learners take final examinations in Portuguese or an applicable Portuguese-language subject and Mathematics at the end of Year 9. The current examination regulation sets the applicable rules and exemptions."},
+     {"question":"What are the ModA assessments in Portugal?","answer":"Provas de Monitorização da Aprendizagem (ModA) are learning-monitoring assessments used at specified school years and subjects. They are distinct from the Year 9 final examinations and from secondary national examinations."},
+     {"question":"How do students qualify for higher education in Portugal?","answer":"Admission commonly depends on completing an eligible secondary qualification and meeting the course-specific entrance examination and application requirements. Requirements vary by institution and degree programme; consult the Directorate-General for Higher Education and the current application guide."},
+     {"question":"What is the 2026–2027 school calendar in Portugal?","answer":"For mainland public pre-school and basic education, the first term begins between 11 and 15 September 2026. Scientific-humanistic secondary courses begin on 21 September 2026 following the August 2026 amendment. Term dates and end dates vary by year group; the Azores and Madeira may have separate regional calendars."}
    ]
  },
  "qatar":{
