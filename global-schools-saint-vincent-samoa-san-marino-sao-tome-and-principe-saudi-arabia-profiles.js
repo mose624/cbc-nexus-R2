@@ -81,4 +81,89 @@ Object.assign(d["saint-vincent-and-the-grenadines"],{
   {question:"What language is used in schools in Saint Vincent and the Grenadines?",answer:"English is the formal language used for instruction and assessment. Vincentian Creole is widely spoken in everyday communication and community life. Learners should develop strong standard English literacy while recognising the local language context."}
  ]
 });
+
+Object.assign(d["samoa"],{
+ seoHeading:"Samoa Education System, National Curriculum, SPELL, SPECA, SSC and SSLC",
+ seoTitle:"Samoa Education System & Curriculum: Years 1–13, SPELL, SPECA, SSC and SSLC | CBE Nexus",
+ seoDescription:"Explore Samoa's education system: ECE, primary Years 1–8, secondary Years 9–13, National School Curriculum Framework, SPELL, SPECA, SSC, SSLC and TVET.",
+ seoKeywords:["Samoa education system","Samoa national school curriculum framework 2024 2034","Samoa primary education Years 1 to 8","Samoa secondary education Years 9 to 13","Samoa SPELL literacy assessment","Samoa SPECA Year 8 examination","Samoa School Certificate SSC Year 12","Samoa Secondary Leaving Certificate SSLC Year 13","Samoa National Assessment Policy 2024 2029","Samoa curriculum statements English Mathematics Science Samoan","Samoa bilingual education Samoan English","Samoa TVET secondary education","Samoa education policy 2024 2029","Samoa school examinations"],
+ seoIntro:"Samoa's national education pathway includes early childhood education, primary school from Year 1 to Year 8, and secondary school from Year 9 to Year 13. The Ministry of Education, Sports and Culture (MESC) oversees curriculum, teaching and learning, national assessment and school operations. The National School Curriculum Framework 2024–2034 guides curriculum development, supported by the National Teaching and Learning Policy 2024–2029 and National Assessment Policy 2024–2029. National assessments include Samoa Primary Education Literacy Level (SPELL), Samoa Primary Education Certificate of Attainment (SPECA), Samoa School Certificate (SSC) and Samoa Secondary Leaving Certificate (SSLC). Official primary curriculum statements cover English, Mathematics, Samoan, Science, Social Science, Health and Physical Education, and Visual Arts. Samoan and English are both important in the education system, with bilingual policy development and school-level language practices shaping instruction.",
+ seoTopics:["Samoa early childhood education ECE","Samoa primary school Years 1 to 8","Samoa secondary school Years 9 to 13","Samoa National School Curriculum Framework 2024–2034","Samoa National Teaching and Learning Policy 2024–2029","Samoa National Assessment Policy 2024–2029","Samoa SPELL assessment Years 4 and 6","Samoa SPECA Year 8 achievement assessment","Samoa School Certificate SSC Year 12","Samoa Secondary Leaving Certificate SSLC Year 13","Samoa English Mathematics Samoan Science Social Science curriculum","Samoa bilingual Samoan English education","Samoa technical vocational education and training TVET","Samoa teacher development and school assessment"],
+ seoOfficialSources:[
+  {name:"MESC — Education system and school stages",url:"https://www.mesc.gov.ws/education/"},
+  {name:"MESC — Primary Curriculum Statements",url:"https://www.mesc.gov.ws/education/primary-curriculum-statements/"},
+  {name:"MESC — National Assessment Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NATIONAL-ASSESSMENT-POLICY_2024-2029.pdf"},
+  {name:"MESC — National Teaching and Learning Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NTLP-2024-2029.pdf"},
+  {name:"Samoa Education Act 2009",url:"https://mygov.gov.ws/wp-content/uploads/simple-file-list/Education-Act-2009.pdf"},
+  {name:"MESC — Assessment and Examinations / Curriculum Design services",url:"https://www.mesc.gov.ws/our-services/"},
+  {name:"Samoa Qualifications Authority",url:"https://www.sqa.gov.ws/"}
+ ],
+ curriculum:"Samoa's school system comprises early childhood education, primary education (Years 1–8) and secondary education (Years 9–13), followed by tertiary education and vocational pathways. The Ministry of Education, Sports and Culture (MESC) is responsible for national curriculum, assessment policy, school operations and education services. The National School Curriculum Framework 2024–2034 is a foundational reference for curriculum planning and review.",
+ curriculumDescription:"MESC publishes primary curriculum statements for English, Mathematics, Samoan, Science, Social Science, Health and Physical Education, and Visual Arts. The National Teaching and Learning Policy 2024–2029 guides implementation of teaching and learning across subjects. The National Assessment Policy 2024–2029 applies to early childhood, primary, secondary, college and special-needs settings and identifies national assessment points including Years 4, 6, 8, 10 and 12. Curriculum delivery and language practices should be checked with individual schools, especially where bilingual provision or special learning support applies.",
+ curriculumAuthority:"Ministry of Education, Sports and Culture (MESC); Curriculum Design and Materials Division; Assessment and Examinations Division; National Curriculum Council; Samoa Qualifications Authority.",
+ curriculumLanguages:"Samoan and English are both used in education. Samoan is central to national identity and learning; English is also used as a language of instruction, particularly in secondary and tertiary pathways. The Draft National Bilingual Policy 2024–2029 is listed among related national education policies; confirm implementation details with MESC.",
+ curriculumExamination:"SPELL is a diagnostic literacy assessment used at primary level (the current MESC education page identifies Years 4 and 6). SPECA is an achievement assessment at the end of Year 8. Students sit the Samoa School Certificate (SSC) at the end of Year 12 to determine progression to Year 13, and the Samoa Secondary Leaving Certificate (SSLC) at the end of Year 13 for tertiary progression. The National Assessment Policy also identifies national assessment points at Years 4, 6, 8, 10 and 12; consult current MESC notices for the particular test or cohort.",
+ curriculumSource:"https://www.mesc.gov.ws/education/ ; https://www.mesc.gov.ws/education/primary-curriculum-statements/ ; https://www.mesc.gov.ws/wp-content/uploads/2026/01/NATIONAL-ASSESSMENT-POLICY_2024-2029.pdf ; https://www.mesc.gov.ws/wp-content/uploads/2026/01/NTLP-2024-2029.pdf ; https://mygov.gov.ws/wp-content/uploads/simple-file-list/Education-Act-2009.pdf",
+ curriculumAuditStatus:"MESC-school-structure-and-assessment-pathways-verified; primary-curriculum-subject-statements-verified; National-School-Curriculum-Framework-2024-2034-and-National-Assessment-Policy-2024-2029-identified; school-specific-language-and-term-details-require-local-confirmation",
+ system:"Early childhood education is followed by primary education in Years 1–8 and secondary education in Years 9–13. The SSC at Year 12 determines progression to Year 13; the SSLC at Year 13 supports progression to tertiary education. TVET and other post-secondary options are available.",
+ authority:"Ministry of Education, Sports and Culture (MESC), including Curriculum Design and Materials and Assessment and Examinations functions; Samoa Qualifications Authority.",
+ language:"Samoan and English are both used in education; language of instruction and bilingual provision can vary by school and level.",
+ instructionLanguages:"Samoan is an important language of learning and national identity, while English is also used in teaching and assessment, particularly in higher year levels. The Ministry lists a Draft National Bilingual Policy 2024–2029 among related policies; check the school for its current language-of-instruction arrangements.",
+ calendar:"MESC produces the annual school term calendar through its Policy, Planning and Research functions. The current public education pages identify national assessment arrangements but do not provide a verified 2026/2027 full term-date table in the sources used for this profile. Schools and families should use the latest MESC circular or their school's official notice for term dates, holidays and examination schedules.",
+ qualificationRequirements:"Teacher development, appraisal and professional learning are addressed through MESC policy and teacher-development services. Teaching appointments and qualification requirements depend on role and current Ministry or school recruitment rules; applicants should consult current MESC vacancies and the Samoa Qualifications Authority for programme accreditation.",
+ exams:[
+  {name:"Samoa Primary Education Literacy Level (SPELL)",level:"Primary diagnostic assessment; Years 4 and 6 on current MESC education page",body:"SPELL is a diagnostic and competency-oriented literacy assessment used to monitor primary learners' progress. The Ministry's current education overview identifies Years 4 and 6; confirm current test dates and reporting arrangements with MESC.",url:"https://www.mesc.gov.ws/education/"},
+  {name:"Samoa Primary Education Certificate of Attainment (SPECA)",level:"End of Year 8",body:"SPECA is an achievement assessment aligned with Samoa's outcomes-based curriculum and is used at the end of primary education.",url:"https://www.mesc.gov.ws/education/"},
+  {name:"Samoa School Certificate (SSC)",level:"End of Year 12",body:"The national SSC examination determines progression to Year 13. Subject combinations and assessment arrangements are set by MESC and should be checked for the relevant cohort.",url:"https://www.mesc.gov.ws/education/"},
+  {name:"Samoa Secondary Leaving Certificate (SSLC)",level:"End of Year 13",body:"The SSLC is sat by Year 13 students and supports decisions and preparation for tertiary or post-secondary education.",url:"https://www.mesc.gov.ws/education/"}
+ ],
+ schools:[
+  {name:"Ministry of Education, Sports and Culture",type:"National education authority, curriculum, assessment and school operations",url:"https://www.mesc.gov.ws/"},
+  {name:"Samoa Qualifications Authority",type:"Qualifications framework, accreditation and quality assurance",url:"https://www.sqa.gov.ws/"},
+  {name:"National University of Samoa",type:"University and tertiary education",url:"https://nus.edu.ws/"},
+  {name:"MESC Curriculum Design and Materials",type:"Curriculum statements, learning materials and teacher support",url:"https://www.mesc.gov.ws/our-services/"}
+ ],
+ curriculumLinks:[
+  {name:"MESC Education — system and national assessment overview",url:"https://www.mesc.gov.ws/education/"},
+  {name:"Primary Curriculum Statements",url:"https://www.mesc.gov.ws/education/primary-curriculum-statements/"},
+  {name:"National Assessment Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NATIONAL-ASSESSMENT-POLICY_2024-2029.pdf"},
+  {name:"National Teaching and Learning Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NTLP-2024-2029.pdf"},
+  {name:"Education Act 2009",url:"https://mygov.gov.ws/wp-content/uploads/simple-file-list/Education-Act-2009.pdf"}
+ ],
+ papers:[
+  {name:"MESC — National Assessment Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NATIONAL-ASSESSMENT-POLICY_2024-2029.pdf"},
+  {name:"MESC — Primary Curriculum Statements",url:"https://www.mesc.gov.ws/education/primary-curriculum-statements/"},
+  {name:"MESC — Assessment and Examinations services",url:"https://www.mesc.gov.ws/our-services/"}
+ ],
+ teachers:[
+  {name:"MESC — National Teaching and Learning Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NTLP-2024-2029.pdf"},
+  {name:"MESC — Curriculum Design and Materials services",url:"https://www.mesc.gov.ws/our-services/"},
+  {name:"Samoa Qualifications Authority",url:"https://www.sqa.gov.ws/"}
+ ],
+ further:[
+  {name:"National University of Samoa",url:"https://nus.edu.ws/"},
+  {name:"Samoa Qualifications Authority",url:"https://www.sqa.gov.ws/"},
+  {name:"MESC — Education",url:"https://www.mesc.gov.ws/education/"}
+ ],
+ sources:[
+  {name:"MESC — Education system, Years 1–8 primary, Years 9–13 secondary, SPELL, SPECA, SSC and SSLC",url:"https://www.mesc.gov.ws/education/"},
+  {name:"MESC — Primary Curriculum Statements: English, Mathematics, Samoan, Science, Social Science, Health and PE, Visual Arts",url:"https://www.mesc.gov.ws/education/primary-curriculum-statements/"},
+  {name:"MESC — National Assessment Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NATIONAL-ASSESSMENT-POLICY_2024-2029.pdf"},
+  {name:"MESC — National Teaching and Learning Policy 2024–2029",url:"https://www.mesc.gov.ws/wp-content/uploads/2026/01/NTLP-2024-2029.pdf"},
+  {name:"Samoa Education Act 2009 — curriculum and assessment authority",url:"https://mygov.gov.ws/wp-content/uploads/simple-file-list/Education-Act-2009.pdf"},
+  {name:"MESC — Assessment and Examinations and Curriculum Design functions",url:"https://www.mesc.gov.ws/our-services/"}
+ ],
+ seoFaqs:[
+  {question:"How is the education system structured in Samoa?",answer:"Samoa's school pathway includes early childhood education, primary education from Year 1 to Year 8, and secondary education from Year 9 to Year 13. Learners may progress to tertiary education, vocational training and other post-secondary programmes."},
+  {question:"What is the Samoa National School Curriculum Framework?",answer:"The National School Curriculum Framework 2024–2034 is a foundational national document guiding curriculum planning and review. It is supported by policies covering teaching and learning, numeracy, science education, assessment and other areas."},
+  {question:"What subjects are taught in Samoa primary schools?",answer:"MESC publishes primary curriculum statements for English, Mathematics, Samoan, Science, Social Science, Health and Physical Education, and Visual Arts. Schools implement these learning areas through the approved curriculum and relevant teaching resources."},
+  {question:"What is SPELL in Samoa?",answer:"SPELL means Samoa Primary Education Literacy Level. It is a diagnostic and competency-based literacy assessment. MESC's current education overview identifies Years 4 and 6 as assessment levels; families should check current school and Ministry notices for dates and reporting."},
+  {question:"What is SPECA in Samoa?",answer:"SPECA means Samoa Primary Education Certificate of Attainment. It is taken at the end of Year 8 and is described by MESC as an achievement assessment aligned with the country's outcomes-based curriculum."},
+  {question:"What is the Samoa School Certificate (SSC)?",answer:"The SSC is Samoa's national examination at the end of Year 12. It helps determine whether a student progresses to Year 13. Subject entries and assessment arrangements are set by MESC for each examination cohort."},
+  {question:"What is the Samoa Secondary Leaving Certificate (SSLC)?",answer:"The SSLC is sat by Year 13 students. It is intended to determine and prepare learners for enrolment into tertiary or post-secondary education."},
+  {question:"Are Samoan and English both used in schools?",answer:"Yes. Samoan and English are both used in education. The language of instruction and bilingual provision can vary by school and level. MESC lists a Draft National Bilingual Policy 2024–2029 among related policy documents, so families should confirm a school's current language arrangements."},
+  {question:"What does Samoa's National Assessment Policy 2024–2029 cover?",answer:"The policy guides classroom, school and national assessment, with a focus on fair and reliable evidence of student learning. It applies across early childhood, primary, secondary, college and special-needs settings, and identifies national assessment points including Years 4, 6, 8, 10 and 12."},
+  {question:"Where can students find official Samoa curriculum and examination information?",answer:"The Ministry of Education, Sports and Culture (MESC) publishes education-system information, primary curriculum statements, assessment policies and examination services at mesc.gov.ws. The Samoa Qualifications Authority provides information on qualifications and quality assurance, while individual schools issue cohort-specific timetables and notices."}
+ ]
+});
 window.CBE_NEXUS_PROFILE_BATCH_146_150=Object.keys(P);})();
