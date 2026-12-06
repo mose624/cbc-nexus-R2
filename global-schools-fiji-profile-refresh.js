@@ -1,0 +1,46 @@
+(()=>{"use strict";const d=window.CBE_GLOBAL_COUNTRY_DATA||(window.CBE_GLOBAL_COUNTRY_DATA={});d.fiji=Object.assign(d.fiji||{},{
+authority:"Fiji Ministry of Education; Education Act 2026 establishes a National Curriculum and Assessment Authority. The Ministry's Examinations and Assessment Unit administers national school examinations during the transition.",
+researchStatus:"Updated 6 December 2026 using the Education Act 2026, Ministry of Education strategic plan and Higher Education Commission school education overview. Confirm commencement and operational transition notices with the Ministry.",
+educationStages:"Early Childhood Education; primary Years 1–8; secondary Years 9–13; followed by TVET and higher education. The Higher Education Commission overview describes primary Years 1–8 and secondary Years 9–13.",
+officialLanguages:"English, iTaukei (Vosa Vakaviti) and Fiji Hindi are important school languages; Rotuman and other community languages are also supported.",
+instructionLanguages:"English is the primary language of instruction. iTaukei, Fiji Hindi, Rotuman and other prescribed languages are included in language learning.",
+curriculum:"The Fiji Islands National Curriculum Framework guides early childhood, primary and secondary learning. The Education Act 2026 establishes a National Curriculum and Assessment Authority to develop and review frameworks, syllabuses, learning standards and assessments. The Act specifies digital literacy and AI, civic responsibility, Fiji languages, health, sport, arts, practical skills, climate sustainability and local cultures and history.",
+system:"Early Childhood Education, primary Years 1–8 and secondary Years 9–13. TVET and higher education follow school education. The 2026 Act creates a statutory National Curriculum and Assessment Authority; consult Ministry circulars for transition and commencement details.",
+termCalendar:"The Ministry publishes annual school calendars and circulars. Use the current year's official calendar and school notices.",
+calendar:"The Ministry's Examinations and Assessment Unit publishes external examination timetables and candidate notices. School-based assessments also apply at specified year levels.",
+exams:[
+{name:"Fiji Year 8 Examination (FY8E)",body:"National external examination at the end of primary school. Papers include English, Healthy Living, Basic Science, Social Science, Mathematics and language papers as applicable.",level:"Year 8",url:"https://www.education.gov.fj/"},
+{name:"Fiji Year 12 Certificate Examination (FY12CE)",body:"National external secondary examination taken at Year 12. Subject offerings include science, business, technical, academic and language subjects; check the current Ministry syllabus and timetable.",level:"Year 12",url:"https://www.education.gov.fj/"},
+{name:"Fiji Year 13 Certificate Examination (FY13CE)",body:"Final-year secondary external examination and qualification used for progression to higher education, subject to institution-specific admission requirements.",level:"Year 13",url:"https://www.education.gov.fj/"},
+{name:"School-based assessments",body:"Continuous assessment and annual school examinations apply in specified year groups alongside national external examinations. Follow current Ministry circulars.",level:"Years 1–7 and 9–11",url:"https://www.education.gov.fj/"}],
+schools:[
+{name:"Fiji Ministry of Education",type:"National policy, curriculum, school calendars and examinations",url:"https://www.education.gov.fj/"},
+{name:"Fiji Education Act 2026",type:"Legislation establishing curriculum and assessment authority",url:"https://www.parliament.gov.fj/wp-content/uploads/2026/06/Act-5-Education-Act-2026.pdf"},
+{name:"Higher Education Commission Fiji — School Education",type:"School stages, curriculum framework, language and assessments",url:"https://nic.hec.gov.fj/school-education"}],
+papers:[
+{name:"Fiji Islands National Curriculum Framework",type:"National framework for early childhood, primary and secondary learning",url:"https://www.education.gov.fj/"},
+{name:"Ministry of Education — Examinations and Assessment",type:"FY8E, FY12CE and FY13CE timetables and notices",url:"https://www.education.gov.fj/"},
+{name:"Education Act 2026",type:"Curriculum, assessment, learning standards and statutory requirements",url:"https://www.parliament.gov.fj/wp-content/uploads/2026/06/Act-5-Education-Act-2026.pdf"}],
+sources:[
+{label:"Fiji Education Act 2026 (Act No. 5 of 2026)",url:"https://www.parliament.gov.fj/wp-content/uploads/2026/06/Act-5-Education-Act-2026.pdf"},
+{label:"Fiji Ministry of Education Strategic Plan 2023–2026",url:"https://www.education.gov.fj/wp-content/uploads/2024/04/2023-2026-MOE-SP.pdf"},
+{label:"Higher Education Commission Fiji — School Education",url:"https://nic.hec.gov.fj/school-education"},
+{label:"Fiji Ministry of Education",url:"https://www.education.gov.fj/"}],
+seoTitle:"Fiji Education System, National Curriculum & Year 8–13 Exams | CBE Nexus",
+seoDescription:"Explore Fiji's Years 1–13 school system, National Curriculum Framework, 2026 Education Act, FY8E, FY12CE, FY13CE, subjects and official education resources.",
+seoHeading:"Fiji Education System, National Curriculum and National Examinations",
+seoIntro:"Explore Fiji's school system from early childhood through primary Years 1–8 and secondary Years 9–13. Learn about the National Curriculum Framework, 2026 Education Act, English-medium learning, iTaukei and Fiji Hindi, and FY8E, FY12CE and FY13CE examinations.",
+seoTopics:["Fiji education system Years 1–13","Fiji National Curriculum Framework","Fiji Education Act 2026","Fiji Year 8 Examination FY8E","Fiji Year 12 Certificate Examination FY12CE","Fiji Year 13 Certificate Examination FY13CE","Fiji school subjects Mathematics Science English","Fiji Biology Chemistry Physics syllabus","iTaukei and Fiji Hindi in schools","Fiji Ministry of Education examination timetable"],
+seoFaqs:[
+{question:"What is the education system in Fiji?",answer:"Fiji's school system includes early childhood education, primary Years 1–8 and secondary Years 9–13, followed by TVET and higher education."},
+{question:"How many years is primary school in Fiji?",answer:"Primary education covers Year 1 to Year 8. The Fiji Year 8 Examination is the national external examination at the end of this stage."},
+{question:"How many years is secondary school in Fiji?",answer:"Secondary school runs from Year 9 to Year 13. National external examinations are held in Years 12 and 13."},
+{question:"What curriculum is used in Fiji schools?",answer:"The Fiji Islands National Curriculum Framework guides learning. The Education Act 2026 provides for a National Curriculum and Assessment Authority to develop frameworks, syllabuses and learning standards."},
+{question:"What is the Fiji Year 8 Examination?",answer:"FY8E is a national external examination at the end of primary school. Subjects include English, Mathematics, Basic Science, Social Science, Healthy Living and relevant language papers."},
+{question:"What is FY12CE in Fiji?",answer:"FY12CE means Fiji Year 12 Certificate Examination, a national external examination taken by Year 12 students."},
+{question:"What is the Fiji Year 13 Certificate Examination?",answer:"FY13CE is the national external examination at the end of Year 13. The qualification supports progression to higher education subject to institution admission rules."},
+{question:"What language is used to teach in Fiji schools?",answer:"English is the primary language of instruction. iTaukei, Fiji Hindi, Rotuman and other prescribed languages are also included in the curriculum."},
+{question:"Where can I find Fiji examination timetables?",answer:"Check the Fiji Ministry of Education website for official external examination timetables, candidate notices, school calendars and curriculum information."},
+{question:"What changed under Fiji's Education Act 2026?",answer:"The Act establishes a National Curriculum and Assessment Authority with functions covering curriculum frameworks, syllabuses, learning standards, examinations and certification. Check Ministry notices for implementation details."}],
+curriculumAuditStatus:"Updated 6 December 2026 using official Ministry, HEC and Parliament sources; operational transition details require current Ministry confirmation."
+});})();
