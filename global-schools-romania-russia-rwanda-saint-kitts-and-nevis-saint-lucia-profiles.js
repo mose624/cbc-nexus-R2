@@ -72,5 +72,94 @@ Object.assign(d["rwanda"],{
   {question:"When does Rwanda's 2026–2027 school year run?",answer:"The published calendar sets Term 1 from 7 September to 17 December 2026, Term 2 from 14 January to 2 April 2027, and Term 3 from 19 April to 2 July 2027. PLE is scheduled for 6–8 July 2027 and written secondary national examinations for 14–23 July 2027; verify any updated NESA notices."}
  ]
 });
-})();
+Object.assign(d["saint-kitts-and-nevis"],{
+ seoHeading:"Saint Kitts and Nevis Education System, Primary Curriculum, CSEC, CAPE & TVET",
+ seoTitle:"Saint Kitts and Nevis Education System & Curriculum: Grades, CSEC, CAPE and TVET | CBE Nexus",
+ seoDescription:"Explore education in Saint Kitts and Nevis: preschool, primary Grades 1–6, secondary Forms 1–5, CSEC, CAPE, vocational pathways and 2026 curriculum developments.",
+ seoKeywords:["Saint Kitts and Nevis education system","Saint Kitts school curriculum","Nevis education system","Saint Kitts primary school Grades 1 to 6","Saint Kitts secondary school Forms 1 to 5","Saint Kitts Grade 6 Test of Standards","Saint Kitts CSEC examinations","Saint Kitts CAPE sixth form","Saint Kitts TVET AVEC NSTP","Saint Kitts OECS Harmonized Primary Curriculum","Saint Kitts Grade 3 enhanced mathematics curriculum","Saint Kitts education for sustainable development 2026","Saint Kitts school year 2026 2027","Saint Kitts science mathematics English curriculum","Clarence Fitzroy Bryant College admission"],
+ seoIntro:"Saint Kitts and Nevis provides universal, compulsory and co-educational schooling from ages 5 to 16. Early childhood services include nursery and preschool, generally from birth to age five, followed by primary education (Kindergarten to Grade 6) and a five-year secondary cycle (Forms 1–5). Primary learners progress through infant, lower-primary and upper-primary stages. The Grade 6 Test of Standards supports transition planning, while secondary learners follow broad lower-secondary studies before selecting Caribbean Examinations Council (CXC) subjects for CSEC in the senior forms. Some learners continue to sixth form and CAPE, or enter technical and vocational programmes such as the Advanced Vocational Education Centre (AVEC) and National Skills Training Programme (NSTP). The Ministry of Education oversees the system across both islands, with local education administration on St. Kitts and Nevis. English is the formal language of instruction; Saint Kitts and Nevis Creole varieties are part of everyday community life. In 2026–2027, the country is piloting enhanced OECS primary curriculum components and integrating Education for Sustainable Development (ESD) into selected grade levels.",
+ seoTopics:["Saint Kitts and Nevis early childhood education and preschool ages 0 to 5","Saint Kitts primary education Kindergarten to Grade 6","Saint Kitts infant lower primary and upper primary stages","Saint Kitts Grade 6 Test of Standards and transition to Form 1","Saint Kitts secondary education Forms 1 to 5","Saint Kitts CSEC subjects and Caribbean Examinations Council","Saint Kitts sixth form and CAPE two-year programme","Saint Kitts TVET AVEC and National Skills Training Programme","Saint Kitts OECS Harmonized Primary Curriculum pilot 2026","Saint Kitts Grade 3 Enhanced Mathematics Curriculum","Saint Kitts Education for Sustainable Development curriculum 2026–2027","Saint Kitts Mathematics English General Science Social Studies curriculum","Saint Kitts Clarence Fitzroy Bryant College certificates diplomas associate degrees","Nevis education administration and school system"],
+ seoOfficialSources:[
+  {name:"Government of Saint Kitts and Nevis — System of Education",url:"https://www.gov.kn/in-skn-system-of-education/"},
+  {name:"Ministry of Education — About and compulsory education",url:"https://education.gov.kn/about/"},
+  {name:"Ministry of Education — Primary Education",url:"https://education.gov.kn/primary-education/"},
+  {name:"Ministry of Education — Secondary Education",url:"https://education.gov.kn/secondary-education/"},
+  {name:"Ministry of Education — Curriculum Development Unit",url:"https://education.gov.kn/"},
+  {name:"Saint Kitts and Nevis Education Schools Regulations — curriculum and assessment",url:"https://education.gov.kn/wp-content/uploads/2022/11/Education-Schools-Regulations.pdf"},
+  {name:"Caribbean Examinations Council (CXC)",url:"https://www.cxc.org/"},
+  {name:"Clarence Fitzroy Bryant College",url:"https://cfbc.edu.kn/"},
+  {name:"Advanced Vocational Education Centre (AVEC)",url:"https://www.gov.kn/"}
+ ],
+ curriculum:"Saint Kitts and Nevis national education pathway: early childhood services; primary education from Kindergarten to Grade 6; five-year secondary education Forms 1–5; and post-secondary options including sixth form/CAPE, Clarence Fitzroy Bryant College and technical-vocational programmes. Primary and secondary curricula are set by the Ministry of Education and supplemented by approved CXC syllabuses in examination classes.",
+ curriculumDescription:"Primary core subjects include Language Arts, Mathematics, General Science, Social Studies, Health and Family Life Education, and Physical Education. Schools also provide recreational, technological and aesthetic learning such as Home Economics, Agriculture, Music, Information Technology, Art and Craft and practical skills. Secondary academic and vocational programmes include Mathematics and English, at least one foreign language and at least one science subject, and are aligned with approved examination-board syllabuses and national workforce needs. In 2026–2027, selected primary curriculum components are being piloted through the OECS Harmonized Primary Curriculum, including enhanced Grade 3 Mathematics. Education for Sustainable Development is being piloted with Grade 3 and Grade 5 learners and embedded in selected primary and secondary learning areas.",
+ curriculumAuthority:"Ministry of Education, Government of Saint Kitts and Nevis; Department of Education on St. Kitts and the education administration on Nevis implement policy; Curriculum Development Unit supports curriculum development and teacher training; CXC provides regional examination syllabuses and certification.",
+ curriculumLanguages:"English is the formal language of instruction and official school communication. Saint Kitts Creole and Nevisian Creole are widely used in everyday communication and cultural life. French is taught as a modern foreign language in secondary schools; language offerings depend on the school.",
+ curriculumExamination:"Primary schools use continuous and periodic assessment and the Grade 6 Test of Standards. Secondary schools conduct school-based assessment and prepare learners for CXC examinations, including CSEC in Forms 4–5 and CAPE in sixth form. CSEC is generally taken in Form 5; CAPE is a two-year post-secondary programme. TVET learners follow competency-based training and relevant qualification assessments.",
+ curriculumSource:"https://www.gov.kn/in-skn-system-of-education/ ; https://education.gov.kn/primary-education/ ; https://education.gov.kn/secondary-education/ ; https://education.gov.kn/wp-content/uploads/2022/11/Education-Schools-Regulations.pdf ; https://www.cxc.org/",
+ curriculumAuditStatus:"national-system-and-CXC-pathways-identified; 2026-2027-OECS-curriculum-and-ESD-pilots-added; school-specific-subject-offerings-and-assessment-circulars-should-be-checked",
+ system:"Education is universal and compulsory from ages 5 to 16. Preschool is generally for children aged 3–5, primary runs from Kindergarten to Grade 6, and secondary lasts five years (Forms 1–5). Sixth form/CAPE, college and vocational routes are available after secondary schooling.",
+ authority:"Ministry of Education; Department of Education on St. Kitts; education administration on Nevis; Curriculum Development Unit; Caribbean Examinations Council for regional examinations.",
+ language:"English is the formal language of instruction. Saint Kitts Creole and Nevisian Creole are widely spoken in daily life.",
+ instructionLanguages:"English is used for formal teaching and assessment. French and other language options may be offered as subjects depending on school programmes.",
+ calendar:"The 2026–2027 academic year commenced on 7 September 2026. The government describes the school year as extending from early September to early July and comprising approximately 39 weeks; individual school notices should be checked for term dates and closures.",
+ qualificationRequirements:"Teacher qualification and appointment requirements are governed by the Ministry of Education and applicable public-service and professional standards. Teacher development is supported through the Teacher Resource Centre and professional development initiatives. Check the Ministry's current recruitment and qualification notices for role-specific requirements.",
+ exams:[
+  {name:"Grade 6 Test of Standards",level:"End of primary education",body:"A national primary assessment used to help schools and learners prepare for transition into Form 1. The Government describes it as an input to secondary placement and transition planning.",url:"https://www.gov.kn/in-skn-system-of-education/"},
+  {name:"Caribbean Secondary Education Certificate (CSEC)",level:"Forms 4–5; normally taken in Form 5",body:"CXC regional examinations certify secondary-level achievement across general, technical and other proficiency routes. Subject entries and assessment components follow the current CXC syllabus.",url:"https://www.cxc.org/"},
+  {name:"Caribbean Advanced Proficiency Examination (CAPE)",level:"Sixth form over two years",body:"CAPE is a post-secondary regional qualification organised in Units and generally studied over two years. It supports further study and university progression.",url:"https://www.cxc.org/"},
+  {name:"Caribbean Certificate of Secondary Level Competence (CCSLC)",level:"Secondary education",body:"A regional qualification designed to certify competencies, attitudes and values for learners completing secondary education.",url:"https://www.cxc.org/"},
+  {name:"Caribbean Vocational Qualification (CVQ)",level:"Technical and vocational education",body:"A competency-based certification of occupational and vocational skills for workplace preparation.",url:"https://www.cxc.org/"}
+ ],
+ schools:[
+  {name:"Ministry of Education, Saint Kitts and Nevis",type:"National education policy and administration",url:"https://education.gov.kn/"},
+  {name:"Clarence Fitzroy Bryant College",type:"Post-secondary certificates, diplomas and associate degrees",url:"https://cfbc.edu.kn/"},
+  {name:"Advanced Vocational Education Centre",type:"Technical and vocational training",url:"https://www.gov.kn/"},
+  {name:"National Skills Training Programme",type:"Skills development and vocational training",url:"https://www.gov.kn/"}
+ ],
+ curriculumLinks:[
+  {name:"Ministry of Education — Primary Education",url:"https://education.gov.kn/primary-education/"},
+  {name:"Ministry of Education — Secondary Education",url:"https://education.gov.kn/secondary-education/"},
+  {name:"OECS Harmonized Primary Curriculum",url:"https://www.oecs.int/"},
+  {name:"Caribbean Examinations Council syllabuses",url:"https://www.cxc.org/"},
+  {name:"Ministry of Education — Curriculum Development Unit",url:"https://education.gov.kn/"}
+ ],
+ papers:[
+  {name:"CXC — CSEC syllabuses and examination resources",url:"https://www.cxc.org/"},
+  {name:"CXC — CAPE syllabuses and examination resources",url:"https://www.cxc.org/"},
+  {name:"Ministry of Education — National curriculum information",url:"https://education.gov.kn/"}
+ ],
+ teachers:[
+  {name:"Ministry of Education — Teacher Resource Centre and professional development",url:"https://education.gov.kn/"},
+  {name:"CXC — Syllabus and assessment guidance",url:"https://www.cxc.org/"},
+  {name:"OECS — Harmonized curriculum initiatives",url:"https://www.oecs.int/"}
+ ],
+ further:[
+  {name:"Clarence Fitzroy Bryant College",url:"https://cfbc.edu.kn/"},
+  {name:"University of the West Indies Open Campus",url:"https://open.uwi.edu/"},
+  {name:"Caribbean Examinations Council",url:"https://www.cxc.org/"}
+ ],
+ sources:[
+  {name:"Government — System of Education",url:"https://www.gov.kn/in-skn-system-of-education/"},
+  {name:"Ministry — Compulsory education and qualifications",url:"https://education.gov.kn/about/"},
+  {name:"Ministry — Primary education",url:"https://education.gov.kn/primary-education/"},
+  {name:"Ministry — Secondary education",url:"https://education.gov.kn/secondary-education/"},
+  {name:"Ministry — OECS curriculum pilot and teacher workshops, September 2026",url:"https://education.gov.kn/2026/09/11/curriculum-development-unit-strengthens-educators-through-targeted-workshops/"},
+  {name:"Government — Education for Sustainable Development curriculum initiative, June 2026",url:"https://skncgtoronto.gov.kn/2026/06/01/st-kitts-and-nevis-pioneers-education-for-sustainable-development-with-unesco-support-2/"},
+  {name:"Government — 2026–2027 academic year opening",url:"https://www.sknis.gov.kn/2026/09/07/learn-today-lead-tomorrow-education-minister-sets-the-tone-for-the-2026-2027-academic-year/"},
+  {name:"Education Schools Regulations — curriculum and assessment",url:"https://education.gov.kn/wp-content/uploads/2022/11/Education-Schools-Regulations.pdf"}
+ ],
+ seoFaqs:[
+  {question:"Is education compulsory in Saint Kitts and Nevis?","answer":"Yes. The Ministry of Education states that education is universal and compulsory from ages 5 to 16. Preschool is available before compulsory school age."},
+  {question:"How is the school system organised in Saint Kitts and Nevis?","answer":"The main pathway is preschool, primary education from Kindergarten to Grade 6, and five years of secondary education in Forms 1–5. Learners may continue to sixth form/CAPE, college or technical-vocational programmes."},
+  {question:"What subjects are taught in Saint Kitts primary schools?","answer":"The Education Schools Regulations list Language Arts, Mathematics, General Science, Social Studies, Health and Family Life, and Physical Education as core areas. Schools also provide technological, recreational and aesthetic learning such as Agriculture, Home Economics, Music, Information Technology and Art and Craft."},
+  {question:"What is the Grade 6 Test of Standards?","answer":"It is an assessment at the end of primary education. Government information says it is used to assist schools in planning learners' entry into Form 1; it should not be confused with CSEC, which is taken at secondary level."},
+  {question:"When do students take CSEC in Saint Kitts and Nevis?","answer":"CSEC is normally taken in Form 5, the final year of the five-year secondary cycle. Learners select subjects offered by their school and follow the current Caribbean Examinations Council syllabus and assessment requirements."},
+  {question:"What is CAPE and who takes it?","answer":"The Caribbean Advanced Proficiency Examination (CAPE) is a post-secondary programme usually taken in sixth form over two years. It is organised in Units and can support entry to universities and other further education programmes."},
+  {question:"What vocational training options are available?","answer":"Options include the Advanced Vocational Education Centre (AVEC), the National Skills Training Programme (NSTP), technical and vocational programmes at Clarence Fitzroy Bryant College and Caribbean Vocational Qualifications. Programme availability and entry requirements vary."},
+  {question:"What curriculum changes are taking place in 2026–2027?","answer":"The Ministry's Curriculum Development Unit is supporting pilot implementation of the OECS Harmonized Primary Curriculum, including teacher preparation for the enhanced Grade 3 Mathematics curriculum. The country is also piloting Education for Sustainable Development with selected Grade 3 and Grade 5 learners and integrating it into selected primary and secondary learning areas."},
+  {question:"What is the role of the Ministry of Education in Nevis?","answer":"The Ministry of Education has responsibility for the federation's education system. Policy is implemented through the Department of Education on St. Kitts and the education administration on Nevis, including the Principal Education Officer."},
+  {question:"When does the 2026–2027 school year begin in Saint Kitts and Nevis?","answer":"The 2026–2027 academic year began on 7 September 2026. Government information describes the usual school year as running from early September to early July, with approximately 39 weeks; families should check their school's published term dates."}
+ ]
+});
+
 })();
