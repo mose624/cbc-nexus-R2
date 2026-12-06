@@ -162,4 +162,91 @@ Object.assign(d["saint-kitts-and-nevis"],{
  ]
 });
 
+Object.assign(d["saint-lucia"],{
+ seoHeading:"Saint Lucia Education System, National Curriculum, CSEC, CAPE and TVET",
+ seoTitle:"Saint Lucia Education System & Curriculum: Grades, CSEC, CAPE and TVET | CBE Nexus",
+ seoDescription:"Explore Saint Lucia's education system: Kindergarten to Grade 6, secondary Forms 1–5, national curriculum, CSEC, CAPE, TVET and 2026–2027 education developments.",
+ seoKeywords:["Saint Lucia education system","Saint Lucia school curriculum","Saint Lucia primary education Kindergarten Grade 6","Saint Lucia secondary education Forms 1 to 5","Saint Lucia national curriculum 2024 regulations","Saint Lucia CSEC examinations","Saint Lucia CAPE sixth form","Saint Lucia CCSLC examinations","Saint Lucia TVET accreditation","Saint Lucia Kwéyòl English language education","Saint Lucia school year 2026 2027","Saint Lucia WISTLE education project","Saint Lucia condensed curriculum upper primary lower secondary","Saint Lucia Mathematics Science and Technology curriculum","Sir Arthur Lewis Community College education"],
+ seoIntro:"Saint Lucia's school pathway includes early childhood education, primary education from Kindergarten through Grade 6, and five forms of secondary education (Forms 1–5). The National Curriculum is directed by the Ministry of Education and is intended to develop knowledge, skills, values and competencies for school, work and life. Primary core subjects include English Language, Mathematics, Science and Technology, Social Studies, Health and Family Life Education, Physical Education and Religious Education. Secondary learners prepare for Caribbean regional qualifications including CSEC; advanced learners may continue to CAPE. The country also provides technical and vocational education and training (TVET), skills programmes and post-secondary study at institutions such as Sir Arthur Lewis Community College. English is the official language of instruction and Saint Lucian Creole (Kwéyòl) is widely spoken. In 2026, Saint Lucia advanced the Windward Islands Sector Transformation for Learning Enhancement (WISTLE) project, including work on a condensed curriculum for upper-primary and lower-secondary learning during national emergencies and capacity-building in education technology and digital skills.",
+ seoTopics:["Saint Lucia early childhood education and preschool","Saint Lucia primary education Kindergarten and Grades 1 to 6","Saint Lucia primary core subjects English Mathematics Science and Technology","Saint Lucia secondary education Forms 1 to 5","Saint Lucia National Curriculum and Education Regulations 2024","Saint Lucia CSEC and Caribbean Examinations Council subjects","Saint Lucia CAPE and post-secondary pathways","Saint Lucia CCSLC private candidate registration","Saint Lucia technical and vocational education TVET","Saint Lucia WISTLE condensed curriculum and EdTech capacity building 2026","Saint Lucia Mathematics Biology Chemistry Physics and science learning","Saint Lucia Kwéyòl language and English-medium schooling","Saint Lucia Sir Arthur Lewis Community College programmes","Saint Lucia school year calendar and 188 school days"],
+ seoOfficialSources:[
+  {name:"Ministry of Education, Youth Development, Sports and Digital Transformation",url:"https://education.govt.lc/ministries/education"},
+  {name:"Saint Lucia Education Regulations 2024",url:"https://www.govt.lc/media.govt.lc/www/resources/publications/education-regulations-2024-21november2023--1-.pdf"},
+  {name:"Curriculum and Materials Development Unit (CAMDU)",url:"https://education.govt.lc/ministries/education/curriculum-and-materials-development-unit"},
+  {name:"CAMDU curriculum guides",url:"https://camdu.edu.lc/curriculum-guides-i/language-arts-curriculum-guides/"},
+  {name:"Ministry TVET and Accreditation Unit",url:"https://www.govt.lc/ministries/education/technical-and-vocational-education-training-tvet-and-accreditation-unit"},
+  {name:"CXC — Caribbean Examinations Council",url:"https://www.cxc.org/"},
+  {name:"Sir Arthur Lewis Community College",url:"https://www.salcc.edu.lc/"},
+  {name:"Government — WISTLE condensed curriculum and EdTech capacity-building project",url:"https://www.govt.lc/consultancies/consultancy-to-develop-a-condensed-curriculum-and-edtech-capacity-building-program2"},
+  {name:"Government — Private candidate CCSLC, CSEC and CAPE registration",url:"https://www.govt.lc/services/registration-and-administration-of-ccslc-csec-and-cape-to-private-candidates"}
+ ],
+ curriculum:"Saint Lucia's mainstream school structure comprises early childhood education, primary education from Kindergarten to Grade 6 and secondary education from Form 1 to Form 5. The Ministry of Education directs the National Curriculum and oversees curriculum development, assessment, special education, school supervision and TVET accreditation. Post-secondary pathways include Sir Arthur Lewis Community College, skills training and regional or overseas higher education.",
+ curriculumDescription:"The Education Regulations 2024 specify primary core subjects: English Language, Mathematics, Science and Technology, Social Studies, Health and Family Life Education, Physical Education and Religious Education. The National Curriculum is intended to be inclusive, evidence-based and reflective of Saint Lucia's cultures, languages, histories and peoples. CAMDU publishes curriculum guides, including primary Language Arts for Kindergarten–Grade 6 and English Language syllabuses for lower secondary. At secondary level, subject offerings and CXC examination combinations vary by school. Science learning includes the foundations for Biology, Chemistry and Physics, with subject-specific syllabuses and practical work where offered.",
+ curriculumAuthority:"Ministry of Education, Youth Development, Sports and Digital Transformation; Curriculum and Materials Development Unit (CAMDU); Educational Assessment and Evaluation Unit; TVET and Accreditation Unit.",
+ curriculumLanguages:"English is the official language and formal language of instruction. Saint Lucian Creole (Kwéyòl), a French-lexifier Creole, is widely spoken and forms an important part of national cultural identity. English Language is a core school subject; schools may offer additional language study.",
+ curriculumExamination:"Schools use classroom, diagnostic, formative and summative assessment. Learners may take regional CXC qualifications including CCSLC, CSEC and CAPE. The Ministry's Educational Assessment and Evaluation Unit administers registration and arrangements for private candidates. CSEC is commonly taken in the upper forms; CAPE supports advanced post-secondary study.",
+ curriculumSource:"https://www.govt.lc/media.govt.lc/www/resources/publications/education-regulations-2024-21november2023--1-.pdf ; https://camdu.edu.lc/curriculum-guides-i/language-arts-curriculum-guides/ ; https://www.cxc.org/ ; https://www.govt.lc/consultancies/consultancy-to-develop-a-condensed-curriculum-and-edtech-capacity-building-program2",
+ curriculumAuditStatus:"Education-Regulations-2024-national-curriculum-and-primary-core-subjects-verified; CXC-qualifications-and-TVET-pathways-identified; 2026-WISTLE-curriculum-and-EdTech-project-recorded",
+ system:"Early childhood education is followed by primary school (Kindergarten and Grades 1–6) and secondary school (Forms 1–5). Post-secondary options include Sir Arthur Lewis Community College, TVET, skills programmes and further study.",
+ authority:"Ministry of Education, Youth Development, Sports and Digital Transformation; CAMDU; Educational Assessment and Evaluation Unit; TVET and Accreditation Unit.",
+ language:"English is the official language of instruction; Saint Lucian Creole (Kwéyòl) is widely spoken.",
+ instructionLanguages:"English is used for formal instruction and assessment. Kwéyòl is widely used in family and community life and is an important part of Saint Lucian culture.",
+ calendar:"Under the Education Regulations 2024, the school year must contain at least 188 school days, begin no earlier than 1 September and no later than 8 September, and end no later than 15 July. The Ministry officially opened the 2026–2027 academic year on 1 September 2026. Schools should publish local term dates and any weather-related changes.",
+ qualificationRequirements:"Teacher qualifications and appointments are governed by Ministry policy and applicable teaching-service requirements. Curriculum development and teacher support are provided through CAMDU and relevant Ministry units. Check current Ministry and Teaching Service Commission notices for role-specific qualification and recruitment rules.",
+ exams:[
+  {name:"Caribbean Certificate of Secondary Level Competence (CCSLC)",level:"Lower and general secondary competency certification",body:"A CXC qualification assessing competencies across approved subject areas. Candidates should consult the current CXC syllabus and Ministry registration arrangements.",url:"https://www.cxc.org/"},
+  {name:"Caribbean Secondary Education Certificate (CSEC)",level:"Secondary Forms 4–5, commonly taken in Form 5",body:"CSEC is a regional secondary qualification. Subject entries, coursework or school-based assessment components and examination requirements follow the current CXC syllabus.",url:"https://www.cxc.org/"},
+  {name:"Caribbean Advanced Proficiency Examination (CAPE)",level:"Advanced post-secondary study, usually over two years",body:"CAPE offers advanced subject Units and supports progression to universities and other tertiary programmes. Candidates should check current CXC subject syllabuses.",url:"https://www.cxc.org/"},
+  {name:"TVET and vocational competency assessments",level:"Programme and qualification dependent",body:"The Ministry's TVET and Accreditation Unit supports training and certification aligned with occupational skills and industry needs. Assessment requirements vary by programme and awarding body.",url:"https://www.govt.lc/ministries/education/technical-and-vocational-education-training-tvet-and-accreditation-unit"}
+ ],
+ schools:[
+  {name:"Ministry of Education",type:"National education policy, curriculum and school administration",url:"https://education.govt.lc/ministries/education"},
+  {name:"Sir Arthur Lewis Community College",type:"Post-secondary, technical, teacher education and academic programmes",url:"https://www.salcc.edu.lc/"},
+  {name:"TVET and Accreditation Unit",type:"Technical and vocational training and accreditation",url:"https://www.govt.lc/ministries/education/technical-and-vocational-education-training-tvet-and-accreditation-unit"},
+  {name:"Curriculum and Materials Development Unit",type:"National curriculum development, teaching resources and teacher support",url:"https://education.govt.lc/ministries/education/curriculum-and-materials-development-unit"}
+ ],
+ curriculumLinks:[
+  {name:"Saint Lucia Education Regulations 2024",url:"https://www.govt.lc/media.govt.lc/www/resources/publications/education-regulations-2024-21november2023--1-.pdf"},
+  {name:"CAMDU curriculum guides",url:"https://camdu.edu.lc/curriculum-guides-i/language-arts-curriculum-guides/"},
+  {name:"Ministry of Education",url:"https://education.govt.lc/ministries/education"},
+  {name:"WISTLE condensed curriculum and EdTech project",url:"https://www.govt.lc/consultancies/consultancy-to-develop-a-condensed-curriculum-and-edtech-capacity-building-program2"},
+  {name:"CXC syllabuses and qualifications",url:"https://www.cxc.org/"}
+ ],
+ papers:[
+  {name:"CXC — CSEC syllabuses and examination resources",url:"https://www.cxc.org/"},
+  {name:"CXC — CAPE syllabuses and examination resources",url:"https://www.cxc.org/"},
+  {name:"Ministry — Private candidate CCSLC, CSEC and CAPE registration",url:"https://www.govt.lc/services/registration-and-administration-of-ccslc-csec-and-cape-to-private-candidates"}
+ ],
+ teachers:[
+  {name:"CAMDU — Curriculum guides and teaching resources",url:"https://camdu.edu.lc/curriculum-guides-i/language-arts-curriculum-guides/"},
+  {name:"Ministry — Curriculum and Materials Development Unit",url:"https://education.govt.lc/ministries/education/curriculum-and-materials-development-unit"},
+  {name:"WISTLE — EdTech and teacher capacity-building project",url:"https://www.govt.lc/consultancies/consultancy-to-develop-a-condensed-curriculum-and-edtech-capacity-building-program2"}
+ ],
+ further:[
+  {name:"Sir Arthur Lewis Community College",url:"https://www.salcc.edu.lc/"},
+  {name:"University of the West Indies Open Campus",url:"https://open.uwi.edu/"},
+  {name:"Caribbean Examinations Council",url:"https://www.cxc.org/"}
+ ],
+ sources:[
+  {name:"Education Regulations 2024 — National Curriculum and school-year requirements",url:"https://www.govt.lc/media.govt.lc/www/resources/publications/education-regulations-2024-21november2023--1-.pdf"},
+  {name:"Ministry of Education — 2026–2027 academic year opening, 1 September 2026",url:"https://www.youtube.com/watch?v=pLK3ZHjp80M"},
+  {name:"Government — WISTLE condensed curriculum and EdTech capacity-building project, August 2026",url:"https://www.govt.lc/consultancies/consultancy-to-develop-a-condensed-curriculum-and-edtech-capacity-building-program2"},
+  {name:"CAMDU — Curriculum guides",url:"https://camdu.edu.lc/curriculum-guides-i/language-arts-curriculum-guides/"},
+  {name:"Ministry — TVET and Accreditation Unit",url:"https://www.govt.lc/ministries/education/technical-and-vocational-education-training-tvet-and-accreditation-unit"},
+  {name:"Government — Private candidate CCSLC, CSEC and CAPE registration",url:"https://www.govt.lc/services/registration-and-administration-of-ccslc-csec-and-cape-to-private-candidates"}
+ ],
+ seoFaqs:[
+  {question:"How is the education system structured in Saint Lucia?",answer:"The mainstream pathway includes early childhood education, primary school from Kindergarten through Grade 6, and secondary school from Form 1 through Form 5. Learners may continue to post-secondary college, TVET, skills training or further education."},
+  {question:"What subjects are taught in Saint Lucia primary schools?",answer:"The Education Regulations 2024 list English Language, Mathematics, Science and Technology, Social Studies, Health and Family Life Education, Physical Education and Religious Education as primary core subjects. Literacy and numeracy are emphasised throughout primary school."},
+  {question:"What is the National Curriculum in Saint Lucia?",answer:"The Ministry of Education directs an inclusive National Curriculum intended to reflect Saint Lucia's cultures, languages, histories and communities. It promotes essential knowledge, values, competencies and skills, and is reviewed and updated under Ministry direction."},
+  {question:"What is CAMDU in Saint Lucia education?",answer:"The Curriculum and Materials Development Unit (CAMDU) supports curriculum development and provides instructional resources and teacher support. Its published resources include primary Language Arts guides for Kindergarten to Grade 6 and English Language syllabuses for lower secondary."},
+  {question:"When do students take CSEC in Saint Lucia?",answer:"CSEC is a Caribbean Examinations Council qualification taken by secondary learners, commonly in the senior forms (Forms 4–5). The subjects and assessment requirements depend on the current CXC syllabus and the learner's school programme."},
+  {question:"What is CAPE in Saint Lucia?",answer:"The Caribbean Advanced Proficiency Examination (CAPE) is a post-secondary regional qualification organised into subject Units. It is generally studied over two years and can support entry to universities and other tertiary programmes."},
+  {question:"Can private candidates register for CSEC, CAPE or CCSLC in Saint Lucia?",answer:"Yes. The Government provides a registration and administration service through the Educational Assessment and Evaluation Unit. Applicants must follow the current registration windows, submit the required identification and documents, and pay the applicable subject fees."},
+  {question:"What technical and vocational education options are available in Saint Lucia?",answer:"The Ministry has a TVET and Accreditation Unit that supports skills training, certification and industry-relevant programmes. Sir Arthur Lewis Community College and designated technical or vocational programmes provide additional pathways; offerings and entry requirements vary."},
+  {question:"What is the WISTLE education project in Saint Lucia?",answer:"The Windward Islands Sector Transformation for Learning Enhancement (WISTLE) project supports education resilience, infrastructure, teacher development and technology integration. Saint Lucia's 2026 work includes developing a condensed curriculum and assessment framework for upper primary and lower secondary use during national emergencies, alongside EdTech and digital-skills capacity building."},
+  {question:"When does the school year begin and how long is it in Saint Lucia?",answer:"The Education Regulations 2024 require at least 188 school days. The school year must begin between 1 and 8 September and end no later than 15 July. The Ministry officially opened the 2026–2027 academic year on 1 September 2026; individual school calendars may specify term dates and closures."}
+ ]
+});
+
 })();
