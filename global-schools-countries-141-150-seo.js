@@ -4,29 +4,53 @@
 const d=window.CBE_GLOBAL_COUNTRY_DATA;if(!d)return;
 Object.assign(d,{
   "russia": {
-    "seoHeading": "Russia Education System, Federal State Standards & Unified State Exam",
-    "seoTitle": "Russia Education System, Curriculum, OGE & Unified State Exam | CBE Nexus",
-    "seoDescription": "Explore Russia's federal education standards, general education stages, OGE and Unified State Exam (EGE) pathways.",
-    "seoIntro": "Russia's general education system operates under federal education standards and includes primary general, basic general and secondary general education. Russian is the principal language of instruction, while republics and schools may provide teaching in other languages under applicable rules. The OGE is associated with completion of basic general education, while the Unified State Exam (EGE) is a key assessment at the end of secondary general education and is used in higher-education admission. Curriculum requirements and exam specifications can change; verify current guidance from the Ministry of Education and Rosobrnadzor.",
-    "seoTopics": [
-      "Russia federal state educational standards",
-      "Russia primary basic secondary general education",
-      "Russia OGE examination",
-      "Russia Unified State Exam EGE",
-      "Russia school curriculum mathematics physics chemistry biology"
+    "seoHeading":"Russia Education System, Federal State Educational Standards, OGE & Unified State Exam",
+    "seoTitle":"Russia Education System & Curriculum: Grades 1–11, OGE and EGE | CBE Nexus",
+    "seoDescription":"Understand Russia's 11-year school system, federal curriculum standards, primary and basic education, OGE, Unified State Exam (EGE) and 2027 high-school reforms.",
+    "seoKeywords":[
+      "Russia education system","Russian school system Grades 1 to 11","Russia federal state educational standards","Russia primary general education","Russia basic general education","Russia secondary general education","Russia OGE Grade 9 exam","Russia Unified State Exam EGE Grade 11","Russia 2027 high school curriculum","Russia FSES 2026 standard","Russia mathematics curriculum","Russia physics chemistry biology curriculum","Russia vocational education colleges","Russian language minority language education","Russia 2026 2027 school calendar"
     ],
-    "seoFaqs": [
-      {
-        "question": "What is the OGE?",
-        "answer": "The OGE is a state examination taken at the end of basic general education."
-      },
-      {
-        "question": "What is the main language of instruction?",
-        "answer": "Russian is the principal language, with additional language provision in some republics and schools."
-      }
+    "seoIntro":"Russia's general school education follows an 11-year pathway: primary general education (Classes 1–4), basic general education (Classes 5–9) and secondary general education (Classes 10–11). The federal state educational standards (FGOS/FSES) and federal educational programmes set national requirements, while schools and regional authorities organise delivery within those rules. After Class 9, learners may continue into Classes 10–11 or enter a secondary vocational education college or technical school. The OGE is the main state examination at the end of basic general education; the Unified State Exam (EGE) is the principal final examination for most Class 11 graduates and is used for university admission. Russian is the main language of instruction, with provisions for studying native languages in accordance with federal law and local availability. A new upper-secondary standard is scheduled to start with incoming Class 10 learners on 1 September 2027, so it is not yet the standard for all current senior students.",
+    "seoTopics":[
+      "Russia preschool and general school education",
+      "Russia primary general education Classes 1 to 4",
+      "Russia basic general education Classes 5 to 9",
+      "Russia secondary general education Classes 10 and 11",
+      "Russia Federal State Educational Standards FGOS FSES",
+      "Russia federal basic educational programmes and subject working programmes",
+      "Russia OGE Grade 9 state final attestation",
+      "Russia EGE Unified State Exam Grade 11 university admission",
+      "Russia secondary vocational education colleges and technical schools",
+      "Russia six upper-secondary learning profiles from 2027",
+      "Russia mathematics physics chemistry biology curriculum",
+      "Russia Russian language and native minority language education",
+      "Russia 2026 2027 school year calendar",
+      "Russia updated social studies curriculum Grades 9 to 11 2026"
+    ],
+    "seoOfficialSources":[
+      {"name":"Ministry of Education of the Russian Federation","url":"https://edu.gov.ru/"},
+      {"name":"Federal State Educational Standards Register","url":"https://fgosreestr.edsoo.ru/"},
+      {"name":"Federal Law No. 273-FZ on Education","url":"https://www.consultant.ru/document/cons_doc_LAW_140174/"},
+      {"name":"Rosobrnadzor – Federal Service for Supervision in Education and Science","url":"https://obrnadzor.gov.ru/"},
+      {"name":"Federal Institute for Education Quality Assessment (FIPI)","url":"https://fipi.ru/"},
+      {"name":"Ministry – 2026/27 school calendar and holiday recommendations","url":"https://edu.gov.ru/press/11820/"},
+      {"name":"Ministry – New upper-secondary FSES from September 2027","url":"https://edu.gov.ru/press/12108/"},
+      {"name":"Ministry – 2026 OGE and EGE schedule","url":"https://edu.gov.ru/press/10836/"}
+    ],
+    "seoFaqs":[
+      {"question":"How many years is school education in Russia?","answer":"The standard general school pathway lasts 11 years, usually organised as Classes 1–4 (primary), Classes 5–9 (basic general) and Classes 10–11 (secondary general)."},
+      {"question":"What are the main stages of the Russian school system?","answer":"The three general education stages are primary general education, basic general education and secondary general education. Preschool education precedes the school pathway; secondary vocational education is another route after basic general education."},
+      {"question":"What is the OGE examination in Russia?","answer":"The Основной государственный экзамен (OGE) is the state examination normally taken at the end of Class 9. It forms part of state final attestation after basic general education; required subjects and optional subjects are set by current examination regulations."},
+      {"question":"What is the Unified State Exam (EGE)?","answer":"The Единый государственный экзамен (EGE) is the main state final examination for most Class 11 graduates. Russian language and mathematics are core examination subjects, while additional subjects are selected according to current rules and intended university programmes."},
+      {"question":"Can students enter college after Class 9 in Russia?","answer":"Yes. After completing basic general education, learners can continue to Class 10 or apply to secondary vocational education programmes at colleges and technical schools. Admission requirements and programme duration vary by qualification."},
+      {"question":"What curriculum standards do Russian schools follow?","answer":"Schools follow federal state educational standards (FGOS/FSES) and federal educational programmes. These establish required learning outcomes, programme structures and conditions, with regional and school-level implementation within the national framework."},
+      {"question":"What changes to the Russian high-school standard are planned for 2027?","answer":"The updated Federal State Educational Standard for secondary general education is scheduled to begin on 1 September 2027, initially for incoming Class 10 learners. It provides six profiles: natural science, agritechnological, humanities, technological, socio-economic and universal. Existing Class 11 learners in 2027/28 continue under the previous standard."},
+      {"question":"Which subjects are included in Russia's school curriculum?","answer":"The federal curriculum includes Russian language and literature, mathematics, natural sciences and social and humanities subjects. Subject combinations and depth vary by grade and profile. The updated 2027 upper-secondary standard revises expected outcomes in mathematics, physics, chemistry, biology and informatics."},
+      {"question":"Can children study native or minority languages in Russian schools?","answer":"Russian is the principal language of education nationwide. Federal law also provides for the right to receive preschool, primary and basic general education in a native language from among the languages of the peoples of the Russian Federation, and to study native languages, subject to legal requirements and local school provision."},
+      {"question":"When does the 2026–2027 school year run in Russia?","answer":"The Ministry's recommended national calendar starts on 1 September 2026 and ends on 26 May 2027 for the general school year. Suggested holiday dates apply to schools using a quarter-based calendar, but individual schools and regions may set their own calendars using the federal recommendations."}
     ]
   },
-  "samoa": {
+"samoa": {
     "seoHeading": "Samoa Education System, National Curriculum & Pacific School Qualifications",
     "seoTitle": "Samoa Education System, Curriculum, PSSC & School Resources | CBE Nexus",
     "seoDescription": "Find information about Samoa's education system, Samoan and English learning, national curriculum and Pacific secondary qualifications.",
