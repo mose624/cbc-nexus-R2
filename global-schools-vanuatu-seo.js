@@ -1,0 +1,82 @@
+/* Vanuatu country-page curriculum, bilingual pathways and assessment enrichment. */
+(function(){
+"use strict";
+const d=window.CBE_GLOBAL_COUNTRY_DATA;
+if(!d || !d.vanuatu) return;
+Object.assign(d.vanuatu,{
+ seoHeading:"Vanuatu Education System: National Curriculum, English and French Schools, Year 10–13 Exams",
+ seoTitle:"Vanuatu Education System & National Curriculum | English and French Schools, Exams | CBE Nexus",
+ seoDescription:"Explore Vanuatu's national curriculum from preschool to Year 13, English and French school pathways, primary and secondary education, Year 10, 12 and 13 examinations, TVET and 2026 education reform.",
+ seoIntro:"Vanuatu's Ministry of Education and Training (MoET) describes a harmonised national curriculum from preschool to Year 13, serving both Anglophone and Francophone school streams. The system retains English- and French-medium pathways, while the curriculum aims to provide shared national learning outcomes. Assessment routes differ by school stream and qualification: national examinations include Year 10 and senior-secondary assessments, with Year 12 and Year 13 routes in English-stream schools and Year 13 and Year 14 routes in French-stream schools under the applicable examination arrangements. In August 2026, MoET convened a National Education Reform Forum as part of a wider consultation and review of the education system; the forum page says approved reform documents will be published as they become available.",
+ seoTopics:[
+ "Vanuatu education system explained",
+ "Vanuatu National Curriculum Statement preschool to Year 13",
+ "Vanuatu primary school Years 1 to 6",
+ "Vanuatu secondary school Years 7 to 13",
+ "Vanuatu English schools and French schools",
+ "Vanuatu Anglophone Francophone education pathways",
+ "Vanuatu Year 10 national examination",
+ "Vanuatu Year 12 Year 13 national examinations",
+ "Vanuatu South Pacific Form Seven Certificate",
+ "Vanuatu French school DAEU Year 14",
+ "Vanuatu language of instruction English French Bislama",
+ "Vanuatu Ministry of Education and Training curriculum",
+ "Vanuatu Curriculum Development Unit syllabuses",
+ "Vanuatu 2026 National Education Reform Forum",
+ "Vanuatu TVET and Vanuatu Qualifications Framework",
+ "Vanuatu Mathematics Biology Chemistry Physics learning resources"
+ ],
+ curriculum:"The Ministry of Education and Training (MoET) states that the Vanuatu National Curriculum provides a harmonised curriculum from preschool to Year 13. The curriculum is delivered through English-medium (Anglophone) and French-medium (Francophone) school streams. Primary education commonly covers Years 1–6, followed by junior secondary and senior secondary levels; exact school structures and qualification routes should be confirmed with the school and current MoET regulations. English-stream schools commonly sit national examinations at Year 10 and Year 12, with Year 13 options including the South Pacific Form Seven Certificate (SPFSC). French-stream schools commonly sit Year 10 and Year 13 national examinations, with a Year 14 Diplôme d’Accès aux Études Universitaires (DAEU) route at participating schools. These pathways are not interchangeable; confirm the school's stream and registered qualification.",
+ curriculumDescription:"The national curriculum is designed for preschool through Year 13 and is intended to harmonise learning outcomes across English- and French-medium schools. The Curriculum Development Unit publishes resources for early childhood, primary, junior secondary and senior secondary education, including separate English-school and French-school syllabuses. Subject materials and assessment requirements may differ by stream and year level. Learners should use the correct language-stream syllabus and the current examination notice for their cohort.",
+ curriculumAuthority:"The Ministry of Education and Training (MoET) is the national authority responsible for school education and the national curriculum. The Curriculum Development Unit develops curriculum materials and syllabuses. The National Curriculum and Assessment Board and the Ministry's examinations functions oversee national assessment and qualification processes. The Vanuatu Qualifications Authority supports the national qualifications framework and quality assurance across post-school education and training.",
+ curriculumLanguages:"Vanuatu's school system includes English-medium and French-medium streams. Bislama is the national language and is used in everyday communication and learning contexts; local vernacular languages also have an important role in communities. The national curriculum promotes multilingual learning and provides for curriculum materials in English and French, with some materials in Bislama where approved. A learner's language of instruction depends on the school and its registered stream.",
+ instructionLanguages:"Schools generally operate in either an Anglophone (English-medium) or Francophone (French-medium) stream. Bislama and community vernacular languages are important in the wider learning environment, and language subjects may be taught alongside the main medium. Parents should check the school's stream, language policy and availability of learning materials before enrolment.",
+ curriculumExamination:"National examinations and assessment processes are organised by year level and school stream. MoET's examination and assessment work includes Years 10, 12 and 13. The 2019 Education Regulation Amendment sets out distinct examination fee arrangements: Year 12 in English senior secondary schools, Year 13 in French senior secondary schools, Year 13 SPFSC in English schools, and Year 14 DAEU in French schools. The 2026 national examination cycle also included Years 10, 12 and 13 candidates. Students must follow the current MoET examination circular and their school's approved pathway.",
+ curriculumSource:"https://moet.gov.vu/index.php?id=curriculum ; https://cdu.schools.edu.vu/ ; https://moet.gov.vu/index.php?id=national-education-reform ; https://moet.gov.vu/index.php?id=constitution-and-acts ; https://education.gov.vu/docs/press-releases/ministry/00%2019.09.03%20Official%20Gazette%20No.%2044%20of%202019%20MoET%20Amendment%20to%20Regulation%20Order%20ENG%20%20FR_06_2020.pdf",
+ curriculumAuditStatus:"MoET confirms the national curriculum spans preschool to Year 13 and provides a bilingual English/French curriculum. The 2019 regulation distinguishes the Year 12 English, Year 13 French, Year 13 SPFSC English and Year 14 DAEU French examination routes. MoET's 2026 National Education Reform Forum was a consultation and review process; do not describe proposals as implemented policy until approved documents and commencement notices are published.",
+ system:"Vanuatu's school system is overseen by the Ministry of Education and Training. The harmonised national curriculum spans preschool to Year 13 and is delivered through English-medium and French-medium streams. Primary education commonly runs through Years 1–6, followed by junior and senior secondary education. National assessment pathways include Year 10 and senior-secondary examinations; qualification routes differ between Anglophone and Francophone schools. Technical and vocational education and training provides further skills pathways, linked to the Vanuatu Qualifications Framework.",
+ exams:[
+  {name:"Year 10 National Examination",level:"End of junior secondary / transition assessment",body:"Year 10 is a national examination level in Vanuatu. It forms part of the Ministry's national examination and assessment programme. The 2026 examination cycle included Year 10 candidates and a revised Year 10 assessment associated with curriculum rollout. Students should check current subject papers, registration and arrangements through their school and MoET.",url:"https://moet.gov.vu/index.php?id=curriculum"},
+  {name:"Year 12 National Examination",level:"English-medium senior secondary",body:"English-stream senior secondary schools commonly offer the Year 12 national examination. The Education Regulation Amendment explicitly identifies Year 12 examinations in English senior secondary schools. Confirm the current qualification and subject requirements with the school.",url:"https://education.gov.vu/docs/press-releases/ministry/00%2019.09.03%20Official%20Gazette%20No.%2044%20of%202019%20MoET%20Amendment%20to%20Regulation%20Order%20ENG%20%20FR_06_2020.pdf"},
+  {name:"South Pacific Form Seven Certificate (SPFSC)",level:"Year 13, English-medium pathway",body:"Some English-stream schools offer the South Pacific Form Seven Certificate at Year 13. The qualification is a regional pathway and should not be confused with the French-stream DAEU route. Confirm school participation, subject availability and examination administration.",url:"https://moet.gov.vu/index.php?id=curriculum"},
+  {name:"Year 13 National Examination",level:"French-medium senior secondary and relevant national pathways",body:"Year 13 is a national examination level for French-medium senior secondary schools and appears in MoET's national examination programme. The precise qualification route depends on the school's approved stream and programme.",url:"https://moet.gov.vu/index.php?id=curriculum"},
+  {name:"Diplôme d’Accès aux Études Universitaires (DAEU)",level:"Year 14, French-medium pathway",body:"The 2019 Education Regulation Amendment identifies DAEU examinations at Year 14 in French schools. This is a distinct pathway and should not be represented as the same award as the English-stream SPFSC.",url:"https://education.gov.vu/docs/press-releases/ministry/00%2019.09.03%20Official%20Gazette%20No.%2044%20of%202019%20MoET%20Amendment%20to%20Regulation%20Order%20ENG%20%20FR_06_2020.pdf"}
+ ],
+ curriculumLinks:[
+  {name:"Vanuatu Ministry of Education and Training — National Curriculum",url:"https://moet.gov.vu/index.php?id=curriculum"},
+  {name:"Curriculum Development Unit — syllabuses and learning resources",url:"https://cdu.schools.edu.vu/"},
+  {name:"MoET — National Education Reform Forum 2026",url:"https://moet.gov.vu/index.php?id=national-education-reform"},
+  {name:"MoET — Constitution and Acts, including Education Act",url:"https://moet.gov.vu/index.php?id=constitution-and-acts"},
+  {name:"Vanuatu Qualifications Authority",url:"https://vqa.edu.vu/"},
+  {name:"Vanuatu TVET Sector",url:"https://www.vanuatutvet.org.vu/"}
+ ],
+ papers:[
+  {name:"Vanuatu National Curriculum — official curriculum portal",url:"https://moet.gov.vu/index.php?id=curriculum"},
+  {name:"Curriculum Development Unit — primary and secondary syllabuses",url:"https://cdu.schools.edu.vu/"},
+  {name:"Education Regulation Amendment — examination routes and fees",url:"https://education.gov.vu/docs/press-releases/ministry/00%2019.09.03%20Official%20Gazette%20No.%2044%20of%202019%20MoET%20Amendment%20to%20Regulation%20Order%20ENG%20%20FR_06_2020.pdf"},
+  {name:"MoET National Education Reform Forum 2026",url:"https://moet.gov.vu/index.php?id=national-education-reform"}
+ ],
+ sources:[
+  {name:"Ministry of Education and Training — National Curriculum",url:"https://moet.gov.vu/index.php?id=curriculum"},
+  {name:"Curriculum Development Unit — English and French school syllabuses",url:"https://cdu.schools.edu.vu/"},
+  {name:"Ministry of Education and Training — National Education Reform Forum 2026",url:"https://moet.gov.vu/index.php?id=national-education-reform"},
+  {name:"MoET — Education Act and related legislation",url:"https://moet.gov.vu/index.php?id=constitution-and-acts"},
+  {name:"Education Regulation Amendment — Year 12, Year 13 SPFSC, Year 13 French and Year 14 DAEU examination routes",url:"https://education.gov.vu/docs/press-releases/ministry/00%2019.09.03%20Official%20Gazette%20No.%2044%20of%202019%20MoET%20Amendment%20to%20Regulation%20Order%20ENG%20%20FR_06_2020.pdf"},
+  {name:"Vanuatu Qualifications Authority — national qualifications framework",url:"https://vqa.edu.vu/"},
+  {name:"UNESCO — Vanuatu education inclusion and multilingual curriculum profile",url:"https://gem-report-education-profiles.unesco.org/oceania/vanuatu/_inclusion.html"},
+  {name:"VBTC — 2026 national examination update",url:"https://vbtc.vu/vanuatu-2026-national-exam-results-new-year/"}
+ ],
+ seoFaqs:[
+  {question:"What is the education system in Vanuatu?",answer:"Vanuatu's Ministry of Education and Training oversees a national curriculum from preschool to Year 13. Schools generally operate through English-medium (Anglophone) or French-medium (Francophone) streams. Primary education commonly covers Years 1–6, followed by junior and senior secondary education. National examination and qualification routes vary by school stream."},
+  {question:"What curriculum is used in Vanuatu schools?",answer:"Vanuatu uses the Vanuatu National Curriculum, which MoET describes as a harmonised curriculum from preschool to Year 13. The Curriculum Development Unit provides syllabuses and teaching and learning resources for early childhood, primary, junior secondary and senior secondary levels, with separate English-school and French-school materials."},
+  {question:"Do Vanuatu schools teach in English or French?",answer:"Both. Vanuatu has Anglophone schools where English is the main language of instruction and Francophone schools where French is the main language of instruction. Bislama and local vernacular languages also have important roles in communication and learning. Confirm the language stream with the individual school."},
+  {question:"How many years is primary school in Vanuatu?",answer:"Primary education commonly covers Years 1–6. The national curriculum begins at preschool and continues through Year 13, but the exact school structure and year-level placement should be confirmed with the relevant school and current Ministry guidance."},
+  {question:"What examinations do students take in Vanuatu?",answer:"National examinations include Year 10 and senior-secondary levels. MoET's examination work covers Years 10, 12 and 13. The English and French streams have different senior qualification routes, so learners should follow the current examination circular for their school and cohort."},
+  {question:"What is the difference between Year 12 and Year 13 examinations in Vanuatu?",answer:"The examination pathway depends on the school's language stream. The 2019 Education Regulation Amendment identifies Year 12 examinations in English senior-secondary schools, Year 13 examinations in French senior-secondary schools, and Year 13 South Pacific Form Seven Certificate examinations in English schools. Do not assume these are interchangeable awards."},
+  {question:"What is the South Pacific Form Seven Certificate in Vanuatu?",answer:"The South Pacific Form Seven Certificate (SPFSC) is a regional senior-secondary qualification offered by participating English-stream schools at Year 13. It is distinct from the French-stream DAEU route. Students should confirm whether their school offers the certificate and which subjects are available."},
+  {question:"What is the DAEU examination in Vanuatu?",answer:"The Diplôme d’Accès aux Études Universitaires (DAEU) is identified in Vanuatu's Education Regulation Amendment as a Year 14 examination route in French schools. It is separate from the English-stream South Pacific Form Seven Certificate."},
+  {question:"What is the Vanuatu National Education Reform in 2026?",answer:"MoET held a National Education Reform Forum from 3–6 August 2026 as part of a comprehensive consultation and review of the education system. The Ministry says the process is intended to examine future learning, skills, values, employment, technology and climate resilience. The official forum page says approved documents will be published as they become available, so proposals should not be mistaken for implemented policy."},
+  {question:"Where can I find Vanuatu school syllabuses and examination resources?",answer:"Use the Ministry of Education and Training curriculum page at https://moet.gov.vu/index.php?id=curriculum and the Curriculum Development Unit portal at https://cdu.schools.edu.vu/. Check the correct English or French school stream and year level. CBE Nexus study notes and practice questions can supplement learning but do not replace official MoET syllabuses, school guidance or national examination papers."}
+ ]
+});
+})();
