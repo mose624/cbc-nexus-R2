@@ -8,7 +8,7 @@
   "use strict";
   const countries = Array.isArray(window.CBE_GLOBAL_COUNTRIES) ? window.CBE_GLOBAL_COUNTRIES : [];
   const data = window.CBE_GLOBAL_COUNTRY_DATA || {};
-  const clean = value => String(value == null ? "" : value).replace(/\\s+/g, " ").trim();
+  const clean = value => String(value == null ? "" : value).replace(/\s+/g, " ").trim();
   const listNames = (items, key) => (Array.isArray(items) ? items : [])
     .map(item => clean(typeof item === "string" ? item : item && item[key]))
     .filter(Boolean);
