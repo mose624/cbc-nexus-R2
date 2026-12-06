@@ -1,0 +1,47 @@
+(()=>{"use strict";const d=window.CBE_GLOBAL_COUNTRY_DATA||(window.CBE_GLOBAL_COUNTRY_DATA={});d.gabon=Object.assign(d.gabon||{},{
+authority:"Ministère de l’Éducation nationale et de l’Instruction civique; Institut pédagogique national (IPN); official examination information is published through the Ministry and exam portal.",
+educationStages:"Pré-primaire (commonly ages 3–5); five years of primary education (CP through CM2); four years of collège (sixième to troisième); three years of general or technical lycée (seconde, première, terminale); vocational training and higher education.",
+curriculum:"Gabon’s school system follows a francophone structure. Primary education covers French, mathematics and éveil/knowledge of the environment, with broader learning areas including civic education, arts and physical education. At collège and lycée, subjects become more specialised and may include French, mathematics, English, history-geography, life and earth sciences (SVT), physics-chemistry, technology and languages. The national education policy promotes French, local languages, English, sciences, technology, ICT, citizenship and sport. The competency-based approach (Approche par les compétences, APC) is being expanded; check current grade-specific syllabuses and implementation notices.",
+language:"French is the principal language of instruction. Local Gabonese languages are part of the national cultural and language context. English is being introduced from grande section of pre-primary and first year of primary in the 2026–2027 school year; rollout and teacher preparation should be checked with the Ministry.",
+system:"The commonly described structure is five years of primary, four years of lower-secondary collège and three years of upper-secondary lycée. Primary completion is assessed through the Certificat d’études primaires (CEP/CEPE terminology appears in sources). The BEPC is the lower-secondary qualification and the Baccalauréat concludes general or technical upper-secondary education. Technical and vocational routes offer additional certificates and diplomas.",
+exams:"Key national examination milestones include the Certificat d’études primaires (CEP), the Brevet d’études du premier cycle (BEPC), and the Baccalauréat général, technologique or professionnel. The BEPC is undergoing competency-based assessment reform: APC was extended to troisième in 2026–2027 and a revised BEPC applies from the 2027 session. Always consult the current official examination calendar and notices.",
+examsDetail:[
+{name:"Certificat d’études primaires (CEP)",level:"End of primary education",body:"Primary completion examination. The exact official naming may appear as CEP or CEPE in older references; use the current Ministry notice for the examination session.",url:"https://education-nationale.gouv.ga/"},
+{name:"Brevet d’études du premier cycle (BEPC)",level:"End of collège — troisième",body:"Lower-secondary national examination. Gabon is expanding the competency-based approach; the revised BEPC is scheduled to apply from the 2027 session. Consult the current examination regulations and subject requirements.",url:"https://www.examensgabon.com/"},
+{name:"Baccalauréat général, technologique and professionnel",level:"End of lycée / upper-secondary",body:"Upper-secondary qualifications that provide progression routes to higher education, technical study or employment. Examination dates and subject combinations are set for each academic year.",url:"https://www.examensgabon.com/"}
+],
+schools:[
+{name:"Ministry of National Education and Civic Instruction",type:"National education policy, school programmes, official notices and results",url:"https://education-nationale.gouv.ga/"},
+{name:"Gabon national examinations portal",type:"Examination notices, results and examination information",url:"https://www.examensgabon.com/"},
+{name:"Institut pédagogique national (IPN)",type:"Teacher development and curriculum implementation; consult Ministry channels for current materials",url:"https://education-nationale.gouv.ga/"}
+],
+papers:[
+{name:"Ministry of National Education",type:"Official curriculum, notices and school-year information",url:"https://education-nationale.gouv.ga/"},
+{name:"Gabon examinations portal",type:"National examination announcements and results",url:"https://www.examensgabon.com/"},
+{name:"Education system country profile — France Éducation international",type:"Reference overview of Gabon’s school structure and qualifications",url:"https://www.france-education-international.fr/system/files/medias/fichiers/2025/04/fiche-pays-enic-naric_Gabon.pdf"}
+],
+sources:[
+{label:"Gabon Ministry of National Education",url:"https://education-nationale.gouv.ga/"},
+{label:"Official Gabon examinations portal",url:"https://www.examensgabon.com/"},
+{label:"2026–2027 national examination calendar (Ministry decision)",url:"https://www.examensgabon.com/media/3/cal2027.pdf"},
+{label:"France Éducation international — Gabon education system",url:"https://www.france-education-international.fr/system/files/medias/fichiers/2025/04/fiche-pays-enic-naric_Gabon.pdf"}
+],
+seoTitle:"Gabon Education System, Curriculum & National Examinations | CBE Nexus",
+seoDescription:"Explore Gabon’s five-year primary, four-year collège and three-year lycée system, French-language curriculum, 2026–2027 reforms, CEP, BEPC and Baccalauréat.",
+seoHeading:"Gabon Education System, National Curriculum and School Examinations",
+seoIntro:"Discover how education in Gabon is organised, from pre-primary and five years of primary school to collège, lycée and technical or vocational pathways. Learn about French-language instruction, school subjects, the competency-based approach, English introduced at early primary level in 2026–2027, and the CEP, BEPC and Baccalauréat examinations.",
+seoTopics:["Gabon education system","Gabon national curriculum","Gabon school system primary collège lycée","Gabon primary education five years","Gabon collège sixième troisième","Gabon lycée seconde première terminale","Gabon CEP primary examination","Gabon BEPC 2027 reform","Gabon Baccalauréat general technical professional","Gabon competency based approach APC","Gabon English primary curriculum 2026 2027","Gabon French mathematics biology physics chemistry syllabus"],
+seoFaqs:[
+{question:"How does the education system work in Gabon?",answer:"Gabon’s commonly described school structure includes pre-primary, five years of primary education, four years of collège and three years of lycée, followed by vocational or higher education."},
+{question:"How many years is primary school in Gabon?",answer:"Primary education generally lasts five years, from the first year (CP) through CM2. The current Ministry curriculum and school placement rules should be checked for the relevant cohort."},
+{question:"What language is used in Gabonese schools?",answer:"French is the principal language of instruction. English is being introduced in grande section of pre-primary and first-year primary from the 2026–2027 school year, with rollout supported by teacher training and new materials."},
+{question:"What subjects are taught in Gabon primary schools?",answer:"Core learning includes French, mathematics and éveil or environmental studies. Wider learning areas include civic education, arts and physical education; English is being introduced at early primary level in 2026–2027."},
+{question:"What is the CEP examination in Gabon?",answer:"The Certificat d’études primaires (CEP) is the primary completion examination. Older or alternative references may use CEPE; learners should confirm the current session’s official title with the Ministry."},
+{question:"What is the BEPC in Gabon?",answer:"The Brevet d’études du premier cycle (BEPC) is the national qualification at the end of collège, normally after troisième. Gabon is revising its assessment approach through competency-based education."},
+{question:"What changes are being made to the BEPC in 2027?",answer:"The competency-based approach is being extended to troisième in the 2026–2027 school year, and a revised BEPC is scheduled for the 2027 session. Consult Ministry and examination-body notices for the exact papers and assessment rules."},
+{question:"What is the Baccalauréat in Gabon?",answer:"The Baccalauréat is an upper-secondary qualification taken at the end of lycée. Gabon offers general and technical or vocational pathways, with subject combinations and assessment depending on the route."},
+{question:"Is English compulsory in Gabon primary schools?",answer:"English is being introduced from grande section of pre-primary and first-year primary in the 2026–2027 school year. Implementation depends on the Ministry’s rollout, teacher preparation and approved curriculum materials."},
+{question:"Where can I find official Gabon curriculum and examination information?",answer:"Start with the Ministry of National Education at education-nationale.gouv.ga and the national examinations portal at examensgabon.com. Check the latest academic-year calendar and examination notices rather than relying on old dates."}
+],
+curriculumAuditStatus:"Updated 6 December 2026 using Gabon Ministry sources, the 2026–2027 examination calendar and current reporting on reforms. Session dates and BEPC implementation details must be checked against official notices."
+});})();
