@@ -49,7 +49,7 @@ async function applyMobileStylesheetToAllPages(directory = root) {
     if (!entry.isFile() || !/\.html?$/i.test(entry.name)) continue;
     let html = await fs.readFile(fullPath, "utf8");
     if (/mobile-responsive\.css(?:\?|["'])/i.test(html) || !/<\/head>/i.test(html)) continue;
-    html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/mobile-responsive.css?v=20261202-mobile1">' + String.fromCharCode(10) + '</head>');
+    html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/mobile-responsive.css?v=20261206-mobile2">' + String.fromCharCode(10) + '</head>');
     await fs.writeFile(fullPath, html, "utf8");
   }
 }
