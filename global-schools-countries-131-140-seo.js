@@ -104,32 +104,46 @@ Object.assign(d,{
    ]
  },
  "papua-new-guinea":{
-   "seoHeading": "Papua New Guinea Education System, National Curriculum & Grade 12 Examinations",
-   "seoTitle": "Papua New Guinea Education System, Curriculum, Grade 10 & 12 Exams | CBE Nexus",
-   "seoDescription": "Explore Papua New Guinea's national education structure, elementary and secondary curriculum, English and Tok Pisin language context and national examinations.",
-   "seoIntro": "Papua New Guinea's education system is overseen by the Department of Education and includes elementary, primary and secondary pathways, alongside technical and vocational education. English is used in formal instruction, while Tok Pisin, Hiri Motu and many community languages are important in daily life and early learning contexts. National examinations and selection processes operate at key transition points, including Grade 8, Grade 10 and Grade 12, with arrangements subject to current national policy. School resources should match the grade, subject, syllabus and examination level; check current Department of Education guidance for assessment dates and requirements.",
-   "seoTopics": [
-     "Papua New Guinea national curriculum",
-     "PNG elementary primary secondary education",
-     "PNG Grade 8 examinations",
-     "PNG Grade 10 national examinations",
-     "PNG Grade 12 examinations",
-     "PNG English Tok Pisin language education",
-     "PNG mathematics science syllabus resources"
+   "seoHeading":"Papua New Guinea Education System, 1-6-6 Reform, Curriculum & National Exams",
+   "seoTitle":"Papua New Guinea Education System: Curriculum, Grade 8, 10 & 12 Exams | CBE Nexus",
+   "seoDescription":"Understand PNG's elementary, primary and secondary pathways, Standard Based Curriculum, Grade 8/10/12 national examinations and 2026–2035 education reforms.",
+   "seoIntro":"Papua New Guinea's Department of Education publishes curriculum and assessment materials for elementary/preparatory, primary and secondary schooling. The currently published school pathway includes preparatory learning, primary education and secondary Grades 9–12, with Grade 8, Grade 10 and Grade 12 national examinations. The Government is trialling a 1-6-6 structure in six provinces and says national expansion will begin from 2027; this transition means school structures and cohort arrangements should be checked locally. English is the language of formal curriculum materials, while Tok Pisin, Hiri Motu and many community languages are important across the country.",
+   "seoTopics":[
+     "Papua New Guinea national education system",
+     "PNG 1-6-6 education reform 2027",
+     "PNG elementary preparatory curriculum",
+     "PNG primary Grades 3 to 8 curriculum",
+     "PNG secondary Grades 9 to 12",
+     "PNG Grade 8 Certificate of Basic Education examination",
+     "PNG Grade 10 Lower Secondary School Certificate",
+     "PNG Grade 12 Upper Secondary School Certificate",
+     "PNG Standard Based Curriculum syllabus and teacher guides",
+     "PNG 2026 school calendar and national examinations",
+     "PNG Government Free Education Policy 2026",
+     "PNG Mathematics Biology Chemistry Physics curriculum"
    ],
-   "seoFaqs": [
-     {
-       "question": "Which authority oversees education in Papua New Guinea?",
-       "answer": "The Department of Education is the national authority for general school education and curriculum policy."
-     },
-     {
-       "question": "Which grades have important national examinations in PNG?",
-       "answer": "National assessment and selection arrangements include key transition points such as Grade 8, Grade 10 and Grade 12. Confirm current examination rules with the Department."
-     },
-     {
-       "question": "What language is used in Papua New Guinea schools?",
-       "answer": "English is used for formal instruction, while Tok Pisin, Hiri Motu and local languages are important in community life and some early-learning contexts."
-     }
+   "seoFaqs":[
+     {"question":"Which authority oversees education in Papua New Guinea?","answer":"The national Department of Education oversees general school education, curriculum policy, syllabuses, teacher guides and national examination arrangements. Provincial education authorities and schools support implementation and administration."},
+     {"question":"What is the current school structure in Papua New Guinea?","answer":"The Department's published curriculum pages describe preparatory/elementary education, primary education and secondary education. Its primary page identifies Grades 3–8, while its secondary page identifies Grades 9–12. Government policy is transitioning toward a 1-6-6 structure, so the grade placement of a particular cohort depends on the school's approved rollout stage."},
+     {"question":"What is the 1-6-6 education structure in PNG?","answer":"The 1-6-6 model is a reform pathway comprising one preparatory year, six primary years and six secondary years. In February 2026 the Government said it was being trialled in six provinces and that national expansion would begin from 2027. The stated aim is to improve progression and reduce exclusion at the Grade 8-to-Grade 9 transition. Confirm local implementation with the provincial education authority."},
+     {"question":"Which grades have national examinations in Papua New Guinea?","answer":"The national examination calendar includes the Certificate of Basic Education examination at Grade 8, the Lower Secondary School Certificate examination at Grade 10 and the Upper Secondary School Certificate examination at Grade 12. The Department publishes the dates and instructions for each academic year."},
+     {"question":"What are the Grade 10 and Grade 12 certificates in PNG?","answer":"Successful completion of the external examination at the end of Grade 10 leads to the Lower Secondary School Certificate, commonly called the School Certificate. Successful completion of the Grade 12 external examination leads to the Upper Secondary School Certificate, commonly called the Higher School Certificate."},
+     {"question":"What curriculum is used in Papua New Guinea schools?","answer":"The Department publishes Standard Based Curriculum (SBC) syllabuses and teacher guides for primary and secondary subjects. Its secondary curriculum pages list English, Mathematics, Science, Biology, Chemistry, Physics, Agriculture, Arts, Business Studies, Social Science, Technology and Industrial Arts, among other learning areas. Some Grade 11–12 subjects remain under Outcome Based Curriculum syllabuses while the transition to stand-alone subjects is completed."},
+     {"question":"Which subjects do PNG students study in primary school?","answer":"The Department's primary curriculum materials include English, Mathematics, Arts, Health and Physical Education and other learning areas across junior and senior primary. Subject names and guides are published by grade. Teachers should select the syllabus for the correct grade and curriculum version."},
+     {"question":"What language is used in Papua New Guinea schools?","answer":"English is used in the Department's formal curriculum and secondary subject syllabuses. Tok Pisin, Hiri Motu and hundreds of local languages are widely used in community life and may be relevant in early learning and local education contexts. Actual language practices vary by school, province and programme."},
+     {"question":"Is education free in Papua New Guinea in 2026?","answer":"The Government Free Education Policy for 2026 states that the government covers tuition and project fees for students enrolled in registered schools across the national education system, subject to the policy's eligibility and administrative requirements. Parents should check with the school and education authority about any permitted charges not covered by the policy."},
+     {"question":"When does the 2026 school year start in Papua New Guinea?","answer":"The national 2026 education calendar states that teachers resume on 19 January 2026 and students resume classes on 26 January 2026. It also lists the Grade 8, Grade 10 and Grade 12 examination dates. Schools should consult the official calendar for term details and any authorised local adjustments."}
+   ],
+   "seoKeywords":"Papua New Guinea education system, PNG education system, PNG curriculum, Papua New Guinea 1-6-6 reform, PNG education reform 2027, PNG elementary curriculum, PNG primary curriculum, PNG secondary curriculum, PNG Standard Based Curriculum, PNG Grade 8 exam, Certificate of Basic Education PNG, Grade 10 School Certificate PNG, Grade 12 Higher School Certificate PNG, PNG national examination dates 2026, PNG free education policy 2026, PNG Mathematics syllabus, PNG Biology syllabus, PNG Chemistry syllabus, PNG Physics syllabus, PNG teacher guides",
+   "seoOfficialSources":[
+     {"name":"Papua New Guinea Department of Education","url":"https://www.education.gov.pg/"},
+     {"name":"Department of Education — Prep and Elementary Curriculum","url":"https://www.education.gov.pg/elementary"},
+     {"name":"Department of Education — Primary Curriculum","url":"https://www.education.gov.pg/primary"},
+     {"name":"Department of Education — Secondary Curriculum and Certificates","url":"https://www.education.gov.pg/secondary"},
+     {"name":"Department of Education — 2026 Education Calendar and National Examination Dates","url":"https://www.education.gov.pg/admin/images/products/2026_Education_Calendar.pdf"},
+     {"name":"Ministry of Education — Government Free Education Policy 2026","url":"https://education.gov.pg/admin/images/products/03_02_26%20_N_MPS_on%20GFEP_202695.pdf"},
+     {"name":"Prime Minister and National Executive Council — 2026–2035 education reform and 1-6-6 rollout","url":"https://www.pmnec.gov.pg/government-approves-major-education-reform-and-long-term-funding-framework-to-2035/"},
+     {"name":"Department of Education — Education Sector Development Plan 2023–2027","url":"https://www.education.gov.pg/admin/images/products/Education-Sector-Development-Plan-2025-20272961.pdf"}
    ]
  },
  "paraguay":{
