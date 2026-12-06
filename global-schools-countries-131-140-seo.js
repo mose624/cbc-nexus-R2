@@ -189,32 +189,47 @@ Object.assign(d,{
    ]
  },
  "peru":{
-   "seoHeading": "Peru Education System, Currículo Nacional & Educación Básica",
-   "seoTitle": "Peru Education System, National Curriculum, EBR & School Resources | CBE Nexus",
-   "seoDescription": "Explore Peru's Currículo Nacional de la Educación Básica, initial, primary and secondary education, intercultural bilingual learning and assessments.",
-   "seoIntro": "Peru's Ministry of Education (MINEDU) sets national policy and the Currículo Nacional de la Educación Básica (CNEB). Basic education includes initial, primary and secondary levels, with learning organised around national competencies and performance expectations. Spanish is widely used, while intercultural bilingual education supports learners whose first language is Quechua, Aymara or another indigenous language. National assessments and school evaluation arrangements may change, so check current MINEDU guidance. Match notes, activities and practice questions to the CNEB competency, grade, subject area and language of delivery.",
-   "seoTopics": [
-     "Peru Currículo Nacional CNEB",
-     "Peru educación básica regular EBR",
-     "Peru initial primary secondary education",
-     "Peru MINEDU curriculum competencies",
-     "Peru intercultural bilingual education",
-     "Peru national student assessments",
-     "Peru mathematics communication science resources"
+   "seoHeading":"Peru Education System, CNEB Curriculum, EBR Cycles & School Assessments",
+   "seoTitle":"Peru Education System: CNEB, EBR Grades, EBA & EIB | CBE Nexus",
+   "seoDescription":"Explore Peru's MINEDU curriculum: Inicial, Primary Grades 1–6, Secondary Years 1–5, CNEB competencies, bilingual Quechua and Aymara education, EBA and 2026 school calendar.",
+   "seoIntro":"Peru's Ministry of Education (MINEDU) oversees national policy and the Currículo Nacional de la Educación Básica (CNEB), a competency-based framework for basic education. Educación Básica Regular (EBR) includes Inicial, Primaria and Secundaria, organised across seven learning cycles. The wider system also provides Educación Básica Alternativa (EBA) for young people and adults and Educación Básica Especial (EBE). Intercultural Bilingual Education (EIB) supports learning in indigenous and other origin languages alongside Spanish. The 2026 national calendar sets 36 teaching weeks and eight management weeks, with regional authorities and schools able to adapt scheduling for local conditions. Assessment developments must be checked carefully: the originally announced ENLA 2026 primary/secondary evaluation was later revoked by RM 550-2026-MINEDU.",
+   "seoTopics":[
+     "Peru Currículo Nacional de la Educación Básica CNEB",
+     "MINEDU Peru national curriculum and competencies",
+     "Educación Básica Regular EBR Peru",
+     "Educación Inicial Peru cycles I and II",
+     "Educación Primaria Peru Grades 1 to 6 cycles III IV V",
+     "Educación Secundaria Peru Years 1 to 5 cycles VI VII",
+     "Educación Básica Alternativa EBA CEBA",
+     "Educación Básica Especial EBE Peru",
+     "Educación Intercultural Bilingüe EIB Peru",
+     "Quechua Aymara Awajún Asháninka Shipibo-Konibo school resources",
+     "Peru 2026 school calendar 36 teaching weeks",
+     "Peru formative assessment and learning standards",
+     "Peru Mathematics Communication Science and Technology curriculum"
    ],
-   "seoFaqs": [
-     {
-       "question": "What is the CNEB in Peru?",
-       "answer": "The Currículo Nacional de la Educación Básica is Peru's national framework describing competencies, learning progressions and expectations for basic education."
-     },
-     {
-       "question": "What are the stages of basic education in Peru?",
-       "answer": "Basic education includes initial, primary and secondary levels. The exact organisation of learning materials should follow the relevant grade and programme."
-     },
-     {
-       "question": "Does Peru provide bilingual education?",
-       "answer": "Yes. Intercultural bilingual education supports learners in indigenous-language contexts, including Quechua and Aymara communities."
-     }
+   "seoFaqs":[
+     {"question":"What is the CNEB in Peru?","answer":"The Currículo Nacional de la Educación Básica (CNEB) is Peru's national basic education curriculum framework. It sets the national graduate profile, competencies, capacities, learning standards and expected performance across educational levels and modalities. It guides curriculum planning, teaching and formative assessment."},
+     {"question":"How is Educación Básica Regular (EBR) organised in Peru?","answer":"EBR has three levels: Educación Inicial, Educación Primaria and Educación Secundaria. These levels are organised into seven cycles: I–II for Inicial, III–V for Primaria and VI–VII for Secundaria. This cycle structure supports progression of competencies rather than treating each grade as an isolated programme."},
+     {"question":"How many grades are there in Peruvian primary and secondary school?","answer":"Educación Primaria has six grades (1.º–6.º), organised in cycles III (Grades 1–2), IV (Grades 3–4) and V (Grades 5–6). Educación Secundaria has five years (1.º–5.º), organised in cycles VI (Years 1–2) and VII (Years 3–5)."},
+     {"question":"What ages does Educación Inicial serve in Peru?","answer":"The national EBR framework describes Cycle I for children aged 0–2 and Cycle II for children aged 3–5. Provision includes different early-childhood services, and families should confirm the appropriate service and enrolment arrangements with the local education authority or institution."},
+     {"question":"What subjects and learning areas are included in Peru's CNEB?","answer":"The curriculum includes areas such as Communication, Mathematics, Personal Social, Social Sciences, Science and Technology, Physical Education, Art and Culture, English as a Foreign Language, and Religious Education, with organisation varying by level. Science and Technology integrates scientific inquiry and understanding of the natural world; use the relevant grade programme for exact competencies and performance expectations."},
+     {"question":"Does Peru offer bilingual education in Quechua and Aymara?","answer":"Yes. Educación Intercultural Bilingüe (EIB) supports learners whose first language is an indigenous or origin language, developing literacy and learning in that language and in Spanish as appropriate. MINEDU provides learning materials in origin languages and Spanish, including resources for Quechua, Aymara, Awajún, Asháninka and Shipibo-Konibo communities. The language model should match the school's recognised EIB form of service and local language context."},
+     {"question":"What is Educación Básica Alternativa (EBA) and who can enrol?","answer":"EBA is an officially recognised basic education modality for adolescents, young people and adults who did not enter or complete regular primary or secondary education. MINEDU describes provision for people aged 14 and over, with flexible schedules and face-to-face, blended or distance options. CEBA centres offer programmes including PEBAJA, with initial, intermediate and advanced cycles."},
+     {"question":"What is Educación Básica Especial (EBE) in Peru?","answer":"EBE is the basic education modality designed to support learners with disabilities or specific educational support needs through appropriate services and reasonable adjustments. MINEDU lists specialised provision including PRITE and CEBE services, alongside inclusive support across the wider education system. Families should consult the regional education authority for available services and placement guidance."},
+     {"question":"What is the official school calendar for Peru in 2026?","answer":"MINEDU's RM 501-2025-MINEDU sets 36 teaching weeks and eight management weeks for the 2026 basic education year. The national schedule includes teaching blocks from 16 March to 15 May, 25 May to 24 July, 10 August to 9 October, and 19 October to 18 December, separated by management weeks. Regional education directorates and schools may set adjusted calendars for local conditions, so families should confirm the dates published by their DRE, UGEL and school."},
+     {"question":"Is ENLA 2026 taking place in Peru?","answer":"The Ministry initially approved the sample-based Evaluación Nacional de Logros de Aprendizaje (ENLA 2026) for selected primary and secondary grades through RM 285-2026-MINEDU. However, RM 550-2026-MINEDU, published on 13 September 2026, revoked Article 1 of that resolution and its ENLA 2026 annex. Therefore, do not rely on the original ENLA 2026 dates or describe that planned assessment as proceeding under the revoked authorisation; check later MINEDU and UMC notices for any replacement measurement."}
+   ],
+   "seoKeywords":"Peru education system, MINEDU Peru curriculum, Currículo Nacional de la Educación Básica, CNEB Peru, Educación Básica Regular EBR, Educación Inicial Peru, Educación Primaria Grades 1-6, Educación Secundaria 1-5, Peru school cycles I II III IV V VI VII, Educación Básica Alternativa EBA, CEBA Peru, Educación Básica Especial EBE, Educación Intercultural Bilingüe EIB, Quechua school resources, Aymara education, Awajún, Asháninka, Shipibo-Konibo, Peru school calendar 2026, RM 501-2025-MINEDU, ENLA 2026 revoked RM 550-2026-MINEDU, Peru formative assessment, Peru Mathematics curriculum, Peru Science and Technology curriculum",
+   "seoOfficialSources":[
+     {"name":"MINEDU — Currículo Nacional de la Educación Básica","url":"https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"},
+     {"name":"MINEDU — EBR curriculum programmes for Inicial, Primaria and Secundaria","url":"https://www.gob.pe/es/90158-ministerio-de-educacion-programas-curriculares-de-la-educacion-basica-regular"},
+     {"name":"MINEDU — Educación Básica Alternativa (EBA)","url":"https://www.gob.pe/institucion/minedu/pages/21720-educacion-basica-alternativa-eba-para-adolescentes-jovenes-y-adultos"},
+     {"name":"MINEDU — EBA programmes PEBAJA and literacy","url":"https://www.gob.pe/35522-educacionbasicaalternativa-eba-para-adolescentes-jovenes-y-adultos-programas-de-laeba"},
+     {"name":"MINEDU — Intercultural Bilingual Education learning materials","url":"https://www.gob.pe/39449-educacion-intercultural-bilingue-eib-materiales-educativos-en-educacion-intercultural-bilingue"},
+     {"name":"MINEDU — 2026 School Year Technical Standard, RM 501-2025-MINEDU","url":"https://www.gob.pe/institucion/minedu/normas-legales/7380466-501-2025-minedu/"},
+     {"name":"Official Gazette — RM 550-2026-MINEDU revoking ENLA 2026 primary/secondary authorisation","url":"https://busquedas.elperuano.pe/dispositivo/NL/2554048-1"},
+     {"name":"MINEDU — Ministry portal and education services","url":"https://www.gob.pe/minedu"}
    ]
  },
  "poland":{
