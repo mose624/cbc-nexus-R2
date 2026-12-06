@@ -354,34 +354,36 @@ Object.assign(d,{
    ]
  },
 "romania":{
-   "seoHeading": "Romania Education System, National Curriculum & Bacalaureat",
-   "seoTitle": "Romania Education System, Curriculum, Evaluarea Națională & Bacalaureat | CBE Nexus",
-   "seoDescription": "Explore Romania's national curriculum, primary and lower-secondary pathways, Evaluarea Națională and upper-secondary Bacalaureat examination.",
-   "seoIntro": "Romania's education system is overseen by the Ministry of Education and follows national curriculum frameworks across early childhood, primary, lower-secondary and upper-secondary stages. Romanian is the principal language of instruction, with minority-language education available in recognised communities and schools. The Evaluarea Națională is an important assessment at the end of lower-secondary education and informs admission to upper-secondary schools. The Bacalaureat examination is taken at the end of relevant upper-secondary programmes. Curriculum documents and examination specifications are updated periodically; check current Ministry and National Centre for Policy and Evaluation in Education information.",
-   "seoTopics": [
-     "Romania national curriculum",
-     "Romania primary lower secondary education",
-     "Romania Evaluarea Națională grade 8",
-     "Romania upper secondary Bacalaureat",
-     "Romania Ministry of Education examinations",
-     "Romania minority language education",
-     "Romania mathematics biology chemistry physics resources"
+   "seoHeading":"Romania Education System, National Curriculum, Evaluarea Națională & Bacalaureat",
+   "seoTitle":"Romania Education System & Curriculum: Grades, National Exams and School Resources | CBE Nexus",
+   "seoDescription":"Explore Romania's preschool, primary, gymnasium and high-school education, 2026 curriculum changes, national assessment standards, Evaluarea Națională and Bacalaureat.",
+   "seoKeywords":["Romania education system","Romania school system","Romanian national curriculum","Romania primary education","Romania gymnasium Classes V VIII","Romania high school Classes IX XII","Romania Evaluarea Națională 2027","Romania Bacalaureat 2027","Romania national assessment standards 2026","Romania new high school curriculum 2026","Romania Mathematics curriculum","Romania Biology Chemistry Physics notes","Romanian minority language education","Romania 2026 2027 school calendar","Romania vocational education"],
+   "seoIntro":"Romania's pre-university system includes early childhood education, primary education, lower-secondary (gimnaziu) and upper-secondary (liceu) pathways. Primary education includes the preparatory class and Classes I–IV; gymnasium covers Classes V–VIII; high school generally covers Classes IX–XII, with some evening or reduced-attendance programmes extending to Class XIII. Learners may continue through theoretical, technological or vocational routes. The national curriculum is set by the Ministry of Education and Research, with subject programmes and national assessment standards. Romanian is the principal language of instruction, while education in recognised national-minority languages and bilingual provision are available under national rules. The new high-school subject programmes begin with Class IX in 2026–2027, while national assessment standards for Classes I–VIII also apply from that school year. Choose resources by class, profile, subject and language.",
+   "seoTopics":["Romania preschool and early childhood education","Romania preparatory class and primary Grades I to IV","Romania gymnasium lower secondary Classes V to VIII","Romania high school Classes IX to XII and XIII","Romania theoretical technological and vocational pathways","Romania national curriculum and subject syllabuses","Romania new high school curriculum Class IX 2026 2027","Romania national assessment standards Classes I to VIII","Romania Evaluarea Națională Grade VIII Romanian Mathematics mother tongue","Romania Bacalaureat national examination and university admission","Romania Mathematics Biology Chemistry Physics and Natural Sciences","Romania minority language and bilingual education","Romania 2026 2027 school calendar 36 weeks","Romania technological and post-secondary vocational education"],
+   "seoOfficialSources":[
+     {"name":"Ministry of Education and Research – National Education","url":"https://www.edu.ro/"},
+     {"name":"Pre-university Education Law No. 198/2023","url":"https://legislatie.just.ro/Public/DetaliiDocument/271896"},
+     {"name":"Ministry – 2026–2027 school year structure","url":"https://www.edu.ro/press_rel_10_2026"},
+     {"name":"Ministry – New high-school curriculum support materials for Class IX","url":"https://www.edu.ro/repere_metodologice_curriculum_liceal_2026"},
+     {"name":"Ministry – National assessment (Evaluarea Națională)","url":"https://www.edu.ro/evaluare_nationala_ENVIII"},
+     {"name":"Ministry – National Bacalaureat examination","url":"https://www.edu.ro/bacalaureat"},
+     {"name":"Ministry – 2027 National Evaluation calendar document","url":"https://edu.ro/sites/default/files/2026-08/Calendar_ENVIII_2027.pdf"},
+     {"name":"National Centre for Curriculum and Evaluation","url":"https://www.rocnee.eu/"}
    ],
-   "seoFaqs": [
-     {
-       "question": "What is the Evaluarea Națională in Romania?",
-       "answer": "It is a national assessment at the end of lower-secondary education and is important in admission to upper-secondary schools."
-     },
-     {
-       "question": "What is the Bacalaureat in Romania?",
-       "answer": "The Bacalaureat is the upper-secondary leaving examination for relevant programmes and is commonly required for university admission."
-     },
-     {
-       "question": "Are minority-language schools available in Romania?",
-       "answer": "Yes. Education in recognised minority languages is available in certain communities and schools, subject to national rules and local provision."
-     }
+   "seoFaqs":[
+     {"question":"How is the Romanian school system organised?","answer":"The main pathway includes early childhood education, primary education, gymnasium (lower secondary) and high school. Primary includes the preparatory class and Classes I–IV, gymnasium Classes V–VIII, and high school generally Classes IX–XII."},
+     {"question":"What is the preparatory class in Romania?","answer":"The preparatory class (clasa pregătitoare) is the entry year of primary education. It develops foundational language, numeracy, social and learning skills before Class I."},
+     {"question":"What grades are included in Romanian primary and lower-secondary education?","answer":"Primary education includes the preparatory class and Classes I–IV. Gymnasium, the lower-secondary stage, includes Classes V–VIII."},
+     {"question":"What are the main high-school pathways in Romania?","answer":"High-school education includes theoretical, technological and vocational routes. Theoretical programmes include real and humanist profiles; technological and vocational routes provide different subject combinations and practical preparation."},
+     {"question":"What is the Evaluarea Națională in Romania?","answer":"Evaluarea Națională is the national assessment taken by learners completing Class VIII. It includes Romanian language and literature and Mathematics, with a mother-tongue examination for eligible learners; results are used in high-school admission."},
+     {"question":"What is the Bacalaureat examination?","answer":"The Bacalaureat is the national upper-secondary examination for eligible high-school graduates. It includes competency assessments and written examinations determined by the candidate's profile and applicable regulations; it is an important qualification for higher-education admission."},
+     {"question":"What changed in Romania's high-school curriculum in 2026–2027?","answer":"The new high-school subject programmes approved under Ministerial Order 6,930/2025 begin with Class IX in the 2026–2027 school year. The transition is phased by cohort, so learners in higher classes continue under the applicable earlier programmes."},
+     {"question":"What are Romania's national assessment standards for Classes I–VIII?","answer":"Ministerial Order 4,615/2026 introduced national performance standards for primary and lower-secondary learners from 2026–2027. The standards describe expected performance levels by subject and are intended to support consistent classroom assessment and national evaluation."},
+     {"question":"Are lessons available in minority languages in Romania?","answer":"Romanian is the principal language of instruction, but learners belonging to recognised national minorities may study in their mother tongue in schools or classes where provision is available. Romanian language learning remains part of the curriculum."},
+     {"question":"When does the 2026–2027 school year run in Romania?","answer":"The national school year starts on 7 September 2026 and generally ends on 18 June 2027, with 36 teaching weeks. Class VIII ends on 11 June 2027 and final-year day high-school classes end on 4 June 2027. Technological and vocational programmes may have a longer calendar; county authorities set the flexible winter or February break week."}
    ]
  }
+
 });
 window.CBE_COUNTRY_SEO_131_140=true;
 })();
