@@ -50,55 +50,7 @@ Object.assign(d,{
       {"question":"When does the 2026–2027 school year run in Russia?","answer":"The Ministry's recommended national calendar starts on 1 September 2026 and ends on 26 May 2027 for the general school year. Suggested holiday dates apply to schools using a quarter-based calendar, but individual schools and regions may set their own calendars using the federal recommendations."}
     ]
   },
-  "rwanda": {
-    "seoHeading":"Rwanda Education System, Competence-Based Curriculum, PLE, O-Level & A-Level",
-    "seoTitle":"Rwanda Education System & CBC Curriculum: PLE, O-Level, A-Level and TVET | CBE Nexus",
-    "seoDescription":"Explore Rwanda's 6-3-3 education structure, Competence-Based Curriculum, primary and secondary subjects, national examinations, new A-Level pathways and TVET.",
-    "seoKeywords":[
-      "Rwanda education system","Rwanda Competence Based Curriculum CBC","Rwanda primary school curriculum","Rwanda P6 Primary Leaving Examination","Rwanda O Level S3 national examination","Rwanda A Level S6 national examination","Rwanda 2026 2027 academic calendar","Rwanda new A Level pathways 2026","Rwanda Mathematics Biology Chemistry Physics syllabus","Rwanda REB curriculum books","Rwanda NESA national examinations","Rwanda TVET TSS VTC curriculum","Rwanda teacher training colleges","Rwanda Kinyarwanda English French Kiswahili education","Rwanda school term dates 2027"
-    ],
-    "seoIntro":"Rwanda's formal school pathway includes three years of pre-primary, six years of primary, three years of lower secondary (Ordinary Level) and three years of upper secondary (Advanced Level). Primary 6 (P6), Senior 3 (S3) and Senior 6 (S6) are key national examination classes. Rwanda's Competence-Based Curriculum (CBC) emphasises learner competencies, application of knowledge, problem-solving, communication and practical learning. After S3, learners may continue into general upper secondary, professional programmes or Technical and Vocational Education and Training (TVET). In 2026, the Ministry of Education announced a reorganisation of general A-Level learning into Mathematics and Sciences, Arts and Humanities, and Languages pathways; Mathematics, English, ICT and Entrepreneurship are to remain common subjects. Check current Ministry, REB and NESA guidance for implementation and examination details. Kinyarwanda, English, French and Kiswahili have roles in the country's multilingual education environment, with the language of instruction and subject language varying by level and school policy.",
-    "seoTopics":[
-      "Rwanda early childhood development and pre-primary N1 N2 N3",
-      "Rwanda primary education P1 to P6",
-      "Rwanda lower secondary S1 S2 S3 Ordinary Level",
-      "Rwanda upper secondary S4 S5 S6 Advanced Level",
-      "Rwanda Competence-Based Curriculum CBC learning outcomes",
-      "Rwanda REB curriculum syllabuses and teaching learning resources",
-      "Rwanda P6 Primary Leaving Examination PLE",
-      "Rwanda S3 O-Level national examinations",
-      "Rwanda S6 A-Level national examinations and subject pathways",
-      "Rwanda Mathematics and Sciences Arts and Humanities Languages pathways",
-      "Rwanda TVET Technical Secondary Schools TSS levels 3 to 5",
-      "Rwanda Vocational Training Centres and Colleges of Technology",
-      "Rwanda teacher training colleges five-year programme from 2026",
-      "Rwanda 2026 2027 school calendar national examination dates",
-      "Rwanda inclusive education multilingual learning and Kinyarwanda"
-    ],
-    "seoOfficialSources":[
-      {"name":"Rwanda Ministry of Education (MINEDUC)","url":"https://www.mineduc.gov.rw/"},
-      {"name":"Rwanda Basic Education Board (REB) – Curriculum and learning resources","url":"https://www.reb.gov.rw/"},
-      {"name":"National Examination and School Inspection Authority (NESA)","url":"https://www.nesa.gov.rw/"},
-      {"name":"MINEDUC – Rwanda introduces new A-Level learning pathways","url":"https://www.mineduc.gov.rw/news-detail/rwanda-introduces-new-a-level-learning-pathways-in-general-education"},
-      {"name":"MINEDUC – Education Law No. 010/2021","url":"https://www.mineduc.gov.rw/fileadmin/user_upload/Mineduc/Publications/LAWS/01_LAW_DETERMINING_THE_ORGANIZATION_OF_EDUCATION.pdf"},
-      {"name":"MINEDUC – Standards, Curriculum and Rwanda Qualifications Framework","url":"https://www.mineduc.gov.rw/fileadmin/user_upload/Mineduc/Publications/MINISTERIAL_ORDERS/Ministerial_Order_on_Standards__Curriculum___RQF.pdf"},
-      {"name":"NESA – About the examination and school inspection authority","url":"https://www.nesa.gov.rw/1/about-nesa"},
-      {"name":"REB – Curriculum, Teaching and Learning Resources Department","url":"https://www.reb.gov.rw/curriculum-teaching-learning-resources-department"}
-    ],
-    "seoFaqs":[
-      {"question":"How is the education system structured in Rwanda?","answer":"The main pathway comprises three years of pre-primary, six years of primary (P1–P6), three years of lower secondary (S1–S3/Ordinary Level) and three years of upper secondary (S4–S6/Advanced Level). TVET and professional programmes provide additional pathways."},
-      {"question":"What is the Competence-Based Curriculum (CBC) in Rwanda?","answer":"Rwanda's CBC focuses on what learners can understand and do with their knowledge. It promotes competencies such as critical thinking, problem-solving, communication, collaboration, creativity and practical application rather than relying only on memorisation."},
-      {"question":"What is the PLE in Rwanda?","answer":"The Primary Leaving Examination (PLE) is the national examination at the end of Primary 6. It assesses learning at the end of primary education and supports progression to secondary school. NESA administers national examinations and publishes results."},
-      {"question":"What is the O-Level examination in Rwanda?","answer":"The Ordinary Level national examination is taken at the end of Senior 3 (S3), after the three-year lower-secondary cycle. Results help determine progression to upper-secondary general, professional or technical and vocational pathways."},
-      {"question":"What is the A-Level examination in Rwanda?","answer":"The Advanced Level national examination is taken at the end of Senior 6 (S6) in general upper-secondary education. Learners study subjects within their programme or pathway, and successful completion supports progression to higher education or employment."},
-      {"question":"What are Rwanda's new A-Level learning pathways?","answer":"The Ministry of Education announced three broad general-education pathways: Mathematics and Sciences, Arts and Humanities, and Languages. Mathematics, English, ICT and Entrepreneurship are identified as common subjects. Schools and learners should consult current MINEDUC and REB implementation guidance for subject combinations and transition arrangements."},
-      {"question":"Which subjects are studied in Rwanda's schools?","answer":"The CBC includes language, mathematics, science and technology, social studies and other learning areas. Subject offerings expand and become more specialised in secondary school. Upper-secondary learners select subjects according to their pathway; Mathematics and Sciences programmes include subjects such as Mathematics, Physics, Chemistry and Biology."},
-      {"question":"What is the role of REB and NESA in Rwanda?","answer":"The Rwanda Basic Education Board (REB) develops curriculum, teaching materials and teacher support for basic education. The National Examination and School Inspection Authority (NESA) oversees school inspection and quality standards and prepares, administers and marks national examinations."},
-      {"question":"What options are available after Senior 3 in Rwanda?","answer":"After S3, learners may enter general upper secondary education, professional programmes such as teacher training or nursing, or TVET programmes. Technical Secondary Schools, Vocational Training Centres and Colleges of Technology provide skills-based routes; entry requirements depend on the programme."},
-      {"question":"When does Rwanda's 2026–2027 school year run?","answer":"The published 2026–2027 calendar sets Term 1 from 7 September to 17 December 2026, Term 2 from 14 January to 2 April 2027, and Term 3 from 19 April to 2 July 2027. The 2027 PLE is scheduled for 6–8 July, while written secondary national examinations are scheduled for 14–23 July 2027. Candidates should confirm final notices with NESA."}
-    ]
-  },
-"samoa": {
+  "samoa": {
     "seoHeading": "Samoa Education System, National Curriculum & Pacific School Qualifications",
     "seoTitle": "Samoa Education System, Curriculum, PSSC & School Resources | CBE Nexus",
     "seoDescription": "Find information about Samoa's education system, Samoan and English learning, national curriculum and Pacific secondary qualifications.",
