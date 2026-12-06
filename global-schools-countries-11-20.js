@@ -1291,4 +1291,45 @@ Object.assign(d.botswana,{
   ],
   curriculumAuditStatus:"ministry-and-bec-official-sources-verified; grade-by-grade-subject-sequence-and-current-bsse-textbook-editions-still-require-audit"
 });
+
+/* Namibia 2026 curriculum and syllabus refresh — official NIED/DNEA references. */
+Object.assign(d.namibia,{
+ researchStatus:"Profile refreshed against the Ministry's NIED and DNEA portals, including 2026 NSSCO syllabuses and 2026 textbook catalogues. Grade-by-grade subject availability should still be checked against the current school and NIED syllabus.",
+ authority:"Ministry of Education, Arts and Culture; National Institute for Educational Development (NIED); Directorate of National Examinations and Assessment (DNEA).",
+ system:"Namibia's basic education pathway runs from pre-primary through Grade 12: Junior Primary (Pre-Primary and Grades 1–3), Senior Primary (Grades 4–7), Junior Secondary (Grades 8–9) and Senior Secondary (Grades 10–12). NIED's 2026 textbook catalogues distinguish junior primary, senior primary, junior secondary, NSSCO Grades 10–11 and NSSCAS Grade 12 resources.",
+ educationStages:"Pre-Primary; Junior Primary Grades 1–3; Senior Primary Grades 4–7; Junior Secondary Grades 8–9; Senior Secondary Grades 10–11 (NSSCO) and Grade 12 (NSSCAS); then TVET and higher education.",
+ curriculum:"The National Institute for Educational Development (NIED), a directorate of the Ministry, leads basic-education curriculum design and development, syllabus revision, teacher guides and learning materials. NIED publishes phase-specific syllabuses and 2026 textbook catalogues for Grades 1–3, 4–7, 8–9, NSSCO Grades 10–11 and NSSCAS Grade 12. Use the syllabus and approved textbook catalogue matching the learner's grade and year.",
+ instructionLanguages:"Namibia's curriculum provides for home-language or predominant local-language learning in Junior Primary (Grades 1–3), with Grade 4 as the transition to English-medium instruction in the mainstream state-school pathway. English is the main medium from Grade 4. The curriculum recognises multiple Namibian languages; approved school arrangements and learner needs should be checked in current Ministry policy.",
+ exams:[
+ {name:"Namibia Senior Secondary Certificate Ordinary Level (NSSCO)",body:"DNEA administers NSSCO examinations and certification. NIED publishes 2026 NSSCO syllabuses, including updated Biology and Mathematics syllabuses; use the correct subject and examination-year document.",level:"Senior Secondary — Grades 10–11",url:"https://www.moe.gov.na/index.php/dep/dep-sfe/directorate-of-national-examinations-and-assessment-dnea"},
+ {name:"Namibia Senior Secondary Certificate Advanced Subsidiary Level (NSSCAS)",body:"DNEA administers NSSCAS examinations and certification. NIED publishes NSSCAS syllabuses including Biology, Chemistry, Physics and Mathematics.",level:"Senior Secondary — Grade 12",url:"https://www.moe.gov.na/index.php/dep/dep-sfe/directorate-of-national-examinations-and-assessment-dnea"}
+ ],
+ sources:[
+ {label:"Ministry — Directorate of National Examinations and Assessment (DNEA)",url:"https://www.moe.gov.na/index.php/dep/dep-sfe/directorate-of-national-examinations-and-assessment-dnea"},
+ {label:"Ministry — National Institute for Educational Development (NIED)",url:"https://moe.gov.na/index.php/dep/dep-sfe/directorate-of-national-institute-for-educational-development-nied"},
+ {label:"NIED — phase syllabuses and learning materials",url:"https://www.nied.edu.na/documents/syllabuses/"},
+ {label:"NIED — 2026 NSSCO syllabuses",url:"https://www.nied.edu.na/documents/syllabuses/seniorsecondary/Syllabuses/"},
+ {label:"NIED — NSSCAS syllabuses",url:"https://nied.edu.na/documents/syllabuses/seniorsecondary/NSSCAS/"},
+ {label:"NIED — 2026 textbook catalogues",url:"https://www.nied.edu.na/documents/syllabuses/others/Textbookcatalogue/"},
+ {label:"National Curriculum for Basic Education (2016)",url:"https://www.nied.edu.na/assets/documents/05Policies/NationalCurriculumGuide/National_Curriculum_Basic_Education_2016.pdf"}
+ ],
+ seoHeading:"Namibia Education System, Curriculum, NSSCO & NSSCAS",
+ seoTitle:"Namibia Education System & Curriculum: NSSCO, NSSCAS | CBE Nexus",
+ seoDescription:"Explore Namibia's Pre-Primary to Grade 12 education system, NIED curriculum, 2026 NSSCO syllabuses, NSSCAS subjects, DNEA examinations and approved learning resources.",
+ seoIntro:"Namibia's basic education pathway runs from Pre-Primary through Grade 12, across Junior Primary, Senior Primary, Junior Secondary and Senior Secondary phases. NIED develops curricula and syllabuses, while DNEA administers NSSCO and NSSCAS examinations. Find current 2026 subject syllabuses, textbook catalogues and official examination guidance.",
+ seoTopics:["Namibia education system","Namibia school curriculum","Namibia Pre-Primary education","Namibia Junior Primary Grades 1 to 3","Namibia Senior Primary Grades 4 to 7","Namibia Junior Secondary Grades 8 to 9","Namibia Senior Secondary Grades 10 to 12","Namibia NIED curriculum and syllabuses","Namibia 2026 NSSCO syllabus","Namibia NSSCAS Grade 12","Namibia Biology syllabus","Namibia Chemistry syllabus","Namibia Physics syllabus","Namibia Mathematics syllabus","Namibia DNEA examination papers","Namibia approved textbook catalogue"],
+ seoFaqs:[
+ {question:"How is the school system structured in Namibia?",answer:"Namibia's basic education pathway runs from Pre-Primary to Grade 12: Junior Primary (Pre-Primary and Grades 1–3), Senior Primary (Grades 4–7), Junior Secondary (Grades 8–9) and Senior Secondary (Grades 10–12)."},
+ {question:"What curriculum is used in Namibia schools?",answer:"State schools follow the national curriculum for basic education. NIED develops and revises curriculum documents, syllabuses, teacher guides and learning materials. Check the current NIED syllabus for each grade and subject."},
+ {question:"What is NIED in Namibia?",answer:"The National Institute for Educational Development is a Ministry directorate responsible for curriculum research and development, syllabus revision, teaching and learning materials, and educator professional development."},
+ {question:"What is the difference between NSSCO and NSSCAS?",answer:"NSSCO is Namibia's Senior Secondary Certificate Ordinary Level, with NIED's 2026 catalogue listing Grades 10–11 resources. NSSCAS is the Advanced Subsidiary Level qualification, with Grade 12 syllabuses and materials. DNEA administers both examination and certification processes."},
+ {question:"Which examinations does DNEA administer in Namibia?",answer:"The Directorate of National Examinations and Assessment administers the Namibia Senior Secondary Certificate Ordinary Level (NSSCO) and Advanced Subsidiary Level (NSSCAS), and provides registration, examination, past-paper and certification information."},
+ {question:"Where can I find the 2026 Namibia NSSCO syllabus?",answer:"NIED publishes 2026 NSSCO syllabuses on its official website. The current listings include subjects such as Biology, Mathematics, Accounting and Agricultural Science. Always select the syllabus for the learner's subject and examination year."},
+ {question:"Which science subjects are available for NSSCAS in Namibia?",answer:"NIED's NSSCAS syllabus portal lists Biology, Chemistry and Physics, as well as Mathematics and other subjects. Confirm the current subject combination and availability with the school and DNEA."},
+ {question:"What is the language of instruction in Namibian schools?",answer:"The national curriculum provides for home-language or predominant local-language learning in Junior Primary Grades 1–3, with Grade 4 as the transition to English-medium instruction in the mainstream state-school pathway. Consult current Ministry policy for approved arrangements."},
+ {question:"Where can parents find approved textbooks and learning materials in Namibia?",answer:"NIED publishes textbook catalogues, including 2026 catalogues for Junior Primary Grades 1–3, Senior Primary Grades 4–7, Junior Secondary Grades 8–9, NSSCO Grades 10–11 and NSSCAS Grade 12."},
+ {question:"Are CBE Nexus Namibia notes official NIED textbooks or DNEA examination papers?",answer:"CBE Nexus notes and practice questions are supplementary learning resources. They are not official NIED textbooks or DNEA examination papers unless explicitly identified and linked to an official publication. Use NIED and DNEA documents as the authoritative curriculum and assessment references."}
+ ],
+ curriculumAuditStatus:"nied-and-dnea-official-portals-checked-2026; verify-grade-specific-subject-combinations-and-school-implementation-before-publishing-individual-topic-sequences"
+});
 })();
