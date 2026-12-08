@@ -3589,9 +3589,9 @@ async function serveStatic(req,res,url){
         const description=subjectLabel
           ? "Find "+pageLabel+" learning resources, published notes, revision questions, assessments and available downloads. Preview each item and check its access conditions."
           : "Browse "+gradeLabel+" CBC and CBE subjects, published notes, revision questions, assessments and available learning resource downloads.";
-        pageHtml=pageHtml.replace(/<title>[\\s\\S]*?<\\/title>/i,"<title>"+pageTitle+"</title>");
-        pageHtml=pageHtml.replace(/<meta\\s+name=["']description["'][^>]*>/i,'<meta name="description" content="'+description+'">');
-        pageHtml=pageHtml.replace(/<link\\s+rel=["']canonical["'][^>]*>/i,'<link rel="canonical" href="https://cbenexus.com'+url.pathname+'">');
+        pageHtml=pageHtml.replace(/<title>[\s\S]*?<\/title>/i,"<title>"+pageTitle+"</title>");
+        pageHtml=pageHtml.replace(/<meta\s+name=["']description["'][^>]*>/i,'<meta name="description" content="'+description+'">');
+        pageHtml=pageHtml.replace(/<link\s+rel=["']canonical["'][^>]*>/i,'<link rel="canonical" href="https://cbenexus.com'+url.pathname+'">');
       }
       data=Buffer.from(pageHtml);
     }
