@@ -2294,7 +2294,7 @@ async function handleApi(req,res,url){
       let lastError=null;
       for(let attempt=0;attempt<3;attempt++){
         try{
-          let query=supabase.from("resources").select("*").eq("status","approved").order("created_at",{ascending:false});
+          let query=supabase.from("resources").select("*").in("status",["approved","published","active","live","available"]).order("created_at",{ascending:false});
           if(requestedInternational)query=query.eq("grade",requestedInternational);
           else query=query.not("grade","in","(IGCSE,IB,O Level,A Level,Pearson)");
           const {data,error}=await query;
@@ -2319,6 +2319,7 @@ async function handleApi(req,res,url){
       return true;
     }
     let local=await readJsonStore("resources.json");
+    local=local.filter(r=>["approved","published","active","live","available"].includes(String(r.status||"approved").trim().toLowerCase()));
     if(requestedInternational)local=local.filter(r=>String(r.grade||"").trim()===requestedInternational);
     else local=local.filter(r=>!internationalCurricula.includes(String(r.grade||"").trim()));
     sendJson(res,200,{ok:true,resources:local,curriculum,storage:"local"});
