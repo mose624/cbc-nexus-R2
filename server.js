@@ -3633,6 +3633,7 @@ if((isSecondaryDomain||isWwwPrimaryDomain)&&(req.method==="GET"||req.method==="H
   res.end();
   return;
 }
+if(req.method==="GET"||req.method==="HEAD"){const resourcePath=url.pathname.match(/^\/resource\/([A-Za-z0-9_-]{1,160})\/?$/);if(resourcePath){const params=new URLSearchParams(url.searchParams);params.set("resource",resourcePath[1]);res.writeHead(301,{"Location":"/resource-category.html?"+params.toString(),"Cache-Control":"public, max-age=3600"});res.end();return;}}
 if(url.pathname==="/kenya-universities-colleges.html"&&(req.method==="GET"||req.method==="HEAD")){
   res.writeHead(301,{"Location":"/university-resources.html"+url.search,"Cache-Control":"public, max-age=3600"});
   res.end();
