@@ -70,7 +70,7 @@ grade.addEventListener("change",()=>{renderLimit=60;fillSubjects();updateContext
 subject.addEventListener("change",()=>{renderLimit=60;updateContext();updateUrl();render();});search.addEventListener("input",()=>{clearTimeout(searchTimer);renderLimit=60;searchTimer=setTimeout(render,120);});sortBy?.addEventListener("change",()=>{renderLimit=60;updateUrl();render();});
 function updateUrl(){const p=new URLSearchParams();if(countryFilter)p.set("country",countryFilter);if(typeSelect.value!=="All Materials")p.set("type",typeSelect.value);if(grade.value!=="All Grades")p.set("grade",grade.value);if(subject.value!=="All Subjects")p.set("subject",subject.value);if(sortBy&&sortBy.value!=="price-low")p.set("sort",sortBy.value);history.replaceState(null,"","resource-category.html"+(p.toString()?"?"+p.toString():""));}
 const RESOURCE_CACHE_KEY="cbeNexusPublicResourcesV1",RESOURCE_CACHE_TTL=60000;
-const APPROVED_STATUSES=new Set(["approved","published","active"]);
+const APPROVED_STATUSES=new Set(["approved","published","active","live","available"]);
 function filterApproved(list){return Array.isArray(list)?list.map(normalizeResource).filter(r=>APPROVED_STATUSES.has(r.status)):[];}
 function readResourceCache(){
   try{
