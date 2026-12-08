@@ -14,7 +14,8 @@ const gradeSubjects={
 "Grade 11":["Agriculture","Aviation","Biology","Building and Construction","Business Studies","Chemistry","CRE","Community Service Learning","Computer Studies","Core Mathematics","Electricity","English","Essential Mathematics","Fasihi ya Kiswahili","Fine Arts","General Science","Geography","History & Citizenship","Home Science","ICT","Indigenous Languages","IRE","Kiswahili","Literature in English","Marine & Fisheries","Media Technology","Metal Work","Music & Dance","Physics","Power Mechanics","Sports & Recreation","Theatre & Film","Woodwork","Arabic","French","German","HRE","Mandarin Chinese"],
 "Grade 12":["Agriculture","Aviation","Biology","Building and Construction","Business Studies","Chemistry","CRE","Community Service Learning","Computer Studies","Core Mathematics","Electricity","English","Essential Mathematics","Fasihi ya Kiswahili","Fine Arts","General Science","Geography","History & Citizenship","Home Science","ICT","Indigenous Languages","IRE","Kiswahili","Literature in English","Marine & Fisheries","Media Technology","Metal Work","Music & Dance","Physics","Power Mechanics","Sports & Recreation","Theatre & Film","Woodwork","Arabic","French","German","HRE","Mandarin Chinese"]};
 const params=new URLSearchParams(location.search),typeSelect=document.getElementById("type"),grade=document.getElementById("grade"),subject=document.getElementById("subject"),search=document.getElementById("search"),sortBy=document.getElementById("sortBy"),results=document.getElementById("results"),filterContext=document.getElementById("filterContext");
-const countryFilter=String(params.get("country")||"").trim();
+const countryFilter=String(params.get("country")||"").trim(),resourceDeepLinkId=String(params.get("resource")||"").trim();
+let resourceDeepLinkOpened=false;
 let renderLimit=60,searchTimer=null;
 const resourceTypes=["Notes","Schemes of Work","Lesson Plan","Records of Work","Assessment Test","Topical Questions","Holiday Workbooks","Past Papers","Marking Schemes","Quizzes","Study Guides","Projects","KNEC Rubrics","Assignments","Bookshop"];
 /* The HTML already contains the All Resources option; add each real material type only once. */
@@ -53,6 +54,7 @@ function updateLandingMetadata(){
   if(canonical){
     const p=new URLSearchParams();
     if(countryFilter)p.set("country",countryFilter);
+    if(resourceDeepLinkId)p.set("resource",resourceDeepLinkId);
     if(g)p.set("grade",g);
     if(s)p.set("subject",s);
     if(typeSelect.value!=="All Materials")p.set("type",typeSelect.value);
@@ -117,6 +119,7 @@ async function refreshResourcesInBackground(){
     const nextSignature=normalized.map(r=>String(r.id||r._id||r.key||"")+"|"+r.updatedAt+"|"+r.status).join("\n");
     try{sessionStorage.setItem(RESOURCE_CACHE_KEY,JSON.stringify({time:Date.now(),resources:normalized}));}catch{}
     if(previousSignature!==nextSignature){resources=normalized;rebuildGradeOptionsFromResources();rebuildTypeOptionsFromResources();render();}
+    openDeepLinkedResource();
     return normalized;
   }catch(error){
     console.warn("CBE Nexus Resource Centre API unavailable:",error);
@@ -137,7 +140,7 @@ function render(){
   updateContext();
   results.setAttribute("aria-busy","true");
   const g=grade.value,s=subject.value,t=typeSelect.value,q=search.value.trim().toLowerCase();
-  const list=resources.filter(r=>(!countryFilter||([r.country,r.curriculum].filter(Boolean).some(v=>v.toLowerCase().includes(countryFilter.toLowerCase()))||(countryFilter.toLowerCase()==="kenya"&&/cbc|cbe|kicd/i.test(r.curriculum||""))))&&(g==="All Grades"||String(r.grade||"").trim()===g)&&(s==="All Subjects"||norm(r.subject)===s)&&(t==="All Materials"||String(r.type||"").trim()===t)&&(!q||[r.title,r.description,r.grade,r.subject,r.type].join(" ").toLowerCase().includes(q))).sort((a,b)=>{const price=r=>Number(r.price||0)>0&&Number(r.discount)>0&&Number(r.discount)<Number(r.price)?Number(r.discount):Number(r.price||0);const mode=sortBy?.value||"price-low";if(mode==="newest")return new Date(b.createdAt||0)-new Date(a.createdAt||0);return mode==="price-high"?price(b)-price(a):price(a)-price(b);});
+  const list=resources.filter(r=>(!resourceDeepLinkId||String(r.id||r._id||r.key||"")===resourceDeepLinkId)&&(!countryFilter||([r.country,r.curriculum].filter(Boolean).some(v=>v.toLowerCase().includes(countryFilter.toLowerCase()))||(countryFilter.toLowerCase()==="kenya"&&/cbc|cbe|kicd/i.test(r.curriculum||""))))&&(g==="All Grades"||String(r.grade||"").trim()===g)&&(s==="All Subjects"||norm(r.subject)===s)&&(t==="All Materials"||String(r.type||"").trim()===t)&&(!q||[r.title,r.description,r.grade,r.subject,r.type].join(" ").toLowerCase().includes(q))).sort((a,b)=>{const price=r=>Number(r.price||0)>0&&Number(r.discount)>0&&Number(r.discount)<Number(r.price)?Number(r.discount):Number(r.price||0);const mode=sortBy?.value||"price-low";if(mode==="newest")return new Date(b.createdAt||0)-new Date(a.createdAt||0);return mode==="price-high"?price(b)-price(a):price(a)-price(b);});
   const visible=list.slice(0,renderLimit);
   results.innerHTML=visible.length?visible.map(r=>`<article class="card" data-resource-id="${esc(r.id||r._id||r.key||"")}"><div class="tags"><span class="tag grade-tag">${r.grade||""}</span><span class="tag subject-tag">${displaySubject(r.subject)}</span><span class="tag">${r.type||""}</span></div><h2><a href="/resource/${encodeURIComponent(String(r.id||r._id||r.key||""))}" style="color:inherit;text-decoration:underline;text-decoration-color:#b8c7d8;text-underline-offset:3px">${esc(r.title||"Untitled resource")}</a></h2><div class="price-box">${Number(r.price||0)<=0?`<span class="sale-price">FREE</span>`:Number(r.discount)>0&&Number(r.discount)<Number(r.price)?`<span class="old-price">${esc(r.currency||"KES")} ${Number(r.price).toLocaleString()}</span><span class="sale-price">${esc(r.currency||"KES")} ${Number(r.discount).toLocaleString()}</span><span class="discount-label">DISCOUNT</span>`:`<span class="sale-price">${esc(r.currency||"KES")} ${Number(r.price||0).toLocaleString()}</span>`}</div><p>${esc(publicResourceDescription(r.description)||"Approved CBE Nexus resource.")}</p><div class="actions"><a class="btn preview" href="#" data-resource-view title="Open resource">View</a><button type="button" class="btn download-resource" data-download-resource="${esc(r.id||r._id||r.key||"")}" title="${Number(r.price||0)===0?"Download this free resource":"Download this resource"}">⬇ Download</button><a class="btn whatsapp" target="_blank" rel="noopener" href="https://wa.me/254798462815?text=${encodeURIComponent("CBE NEXUS RESOURCE PURCHASE\\n\\nResource: "+(r.title||"Untitled resource")+"\\nGrade: "+(r.grade||"Not specified")+"\\nSubject: "+(r.subject||"Not specified")+"\\nType: "+(r.type||"Not specified")+"\\nPrice: "+(r.currency||"KES")+" "+((Number(r.discount)>0?Number(r.discount):Number(r.price)||0).toLocaleString())+"\\n\\nI would like to buy this resource. Please send me the payment instructions and access details.")}">Buy with WhatsApp</a></div></article>`).join(""):`<div class="empty">${countryFilter?`No approved resources are currently tagged for ${esc(countryFilter)} with these filters. Materials from other national curricula are not mixed into this country library.`:"No approved resources match Grade, Subject and Resource Type yet."}</div>`;
   if(list.length>renderLimit)results.innerHTML+=`<div class="empty" style="padding:14px"><button type="button" class="btn preview" data-load-more aria-label="Load more resources">Load more resources (${list.length-renderLimit} remaining)</button></div>`;
@@ -227,6 +230,13 @@ function closeViewer(){if(!viewerModal)return;viewerModal.classList.remove("open
 viewerClose?.addEventListener("click",closeViewer);
 viewerModal?.addEventListener("click",event=>{if(event.target===viewerModal)closeViewer();});
 document.addEventListener("keydown",event=>{if(event.key==="Escape")closeViewer();});
+function openDeepLinkedResource(){
+  if(!resourceDeepLinkId||resourceDeepLinkOpened)return;
+  const resource=resources.find(r=>String(r.id||r._id||r.key||"")===resourceDeepLinkId);
+  if(!resource)return;
+  resourceDeepLinkOpened=true;
+  openResourceViewer(resource);
+}
 async function openResourceViewer(resource){
   if(!resource||!resource.id){return;}
   if(!viewerModal||!viewerFrame)return;
