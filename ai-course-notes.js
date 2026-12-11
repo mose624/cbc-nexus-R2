@@ -32,6 +32,11 @@ function init(){
    localStorage.setItem("cbe-ai-"+slug+"-module-"+num,""+pct);
    result.textContent="You scored "+score+" / "+qs.length+" ("+pct+"%). "+(pct>=70?"Module passed. Continue to the next module.":"Module not yet passed. Review the lesson, repeat the applied challenge and retry.");
    result.className="quiz-result "+(pct>=70?"pass":"retry");
+   let review=document.getElementById("quizReview");
+   if(!review){review=document.createElement("section");review.id="quizReview";review.className="quiz-answer-review";review.setAttribute("aria-live","polite");document.getElementById("quiz").appendChild(review);}
+   review.innerHTML='<h3>Assessment answer review</h3><p>Review the correct answers and explanations below, then revisit any topic you missed.</p>'+qs.map(function(x,i){const picked=form.querySelector('input[name="q'+i+'"]:checked');const correct=!!picked&&picked.value===x.a;return '<article class="quiz-answer-review-item"><strong>Question '+(i+1)+' · '+(correct?'Correct':'Review this answer')+'</strong><p>'+esc(x.q)+'</p><p><b>Correct answer and explanation:</b> '+esc(x.a)+'</p>'+(picked&&!correct?'<p><b>Your answer:</b> '+esc(picked.value)+'</p>':'')+'</article>';}).join("");
+   let reviewStyle=document.getElementById("quiz-answer-review-style");
+   if(!reviewStyle){reviewStyle=document.createElement("style");reviewStyle.id="quiz-answer-review-style";reviewStyle.textContent=".quiz-answer-review{margin:22px 0;padding:18px;background:#f5f8fc;border:1px solid #d9e4ef;border-radius:14px;color:#17324b}.quiz-answer-review h3{margin:0 0 8px}.quiz-answer-review-item{padding:13px 0;border-top:1px solid #d9e4ef}.quiz-answer-review-item p{margin:7px 0;line-height:1.65;overflow-wrap:anywhere}.quiz-answer-review-item strong{color:#075f9a}.quiz-answer-review-item b{color:#203d5b}";document.head.appendChild(reviewStyle);}
    window.scrollTo({top:document.getElementById("quiz").offsetTop-80,behavior:"smooth"});
  });
  }catch(error){console.error("AI lesson page failed to render:",error);if(root)root.innerHTML='<section class="notes-paper"><h1>Lesson notes are temporarily unavailable</h1><p>The lesson page encountered a loading error. Please reload this page. The issue has been logged for diagnosis.</p><a class="ai-btn primary" href="ai-training.html">Return to AI Academy</a></section>';}
