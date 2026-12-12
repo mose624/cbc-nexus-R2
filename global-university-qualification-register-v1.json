@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 10,
-    "verifiedRecords": 5,
+    "recordsIncluded": 12,
+    "verifiedRecords": 7,
     "provisionalRecords": 5,
-    "remaining": 186
+    "remaining": 184
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -82,6 +82,69 @@
       "contentGuidance": "The NCQF has ten levels and three sub-frameworks: General Education, TVET and Higher Education. The award-level map includes Diploma Level 6, Bachelor's Level 7, Honours/Postgraduate Diploma Level 8, Master's Level 9 and Doctoral Level 10. Confirm individual qualification registration and credits with BQA.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from BQA's statutory NCQF Regulations, 2016 and official qualification-level table."
+    },
+    {
+      "country": "Eswatini",
+      "isoAlpha2": "SZ",
+      "isoAlpha3": "SWZ",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Eswatini Higher Education Council (ESHEC)",
+        "url": "https://eshec.org.sz/"
+      },
+      "qualificationFramework": {
+        "name": "Eswatini Qualifications Framework (ESQF)",
+        "source": "https://eshec.org.sz/wp-content/uploads/2025/09/Eswatini-Qualifications-Framework-ESQF.pdf"
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "5",
+          "notes": "The framework includes Diploma at Level 5; advanced/higher and postgraduate diploma titles may occupy other levels and must be checked by exact award."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor Honours",
+            "Postgraduate Diploma",
+            "Postgraduate Certificate",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours/PGD/PGC are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree / PhD"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Eswatini Qualifications Framework (ESQF)",
+          "url": "https://eshec.org.sz/wp-content/uploads/2025/09/Eswatini-Qualifications-Framework-ESQF.pdf"
+        },
+        {
+          "label": "Eswatini Higher Education Council",
+          "url": "https://eshec.org.sz/"
+        }
+      ],
+      "contentGuidance": "The ESQF has ten levels, with Levels 1–7 covering undergraduate and earlier qualifications and Levels 8–10 postgraduate awards. The official framework diagram lists Diploma Level 5, Bachelor's Level 7, Honours/PGD/PGC Level 8, Master's Level 9 and Doctoral Level 10. Verify the specific award registration with ESHEC.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from the official ESHEC-hosted ESQF document; confirm award-specific registration and exact diploma designator."
     },
     {
       "country": "Ghana",
@@ -234,6 +297,73 @@
       "contentGuidance": "For Kenya pages, distinguish university academic awards from TVET awards. A Higher National Diploma may be aligned at KNQF Level 7 in the TVET pathway; direct Master's admission is subject to university/CUE requirements and must not be promised.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Official KNQF framework and 2025 regulations located; use the NQD to verify individual awarding bodies and qualifications."
+    },
+    {
+      "country": "Lesotho",
+      "isoAlpha2": "LS",
+      "isoAlpha3": "LSO",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Council on Higher Education (CHE), Lesotho",
+        "url": "https://www.che.ac.ls/"
+      },
+      "qualificationFramework": {
+        "name": "Lesotho Qualifications Framework (LQF)",
+        "source": "https://www.che.ac.ls/wp-content/uploads/2020/02/LQF-Final_Cabinet-Approved-Signed-1.pdf"
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "6",
+          "notes": "The LQF permits diploma qualifications across Levels 6–8; Level 6 is the standard Diploma row in the framework table. Verify postgraduate and specialist diplomas by exact award."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Honours Bachelor",
+            "Postgraduate Certificate",
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours Bachelor, PGC and PGD are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Revised Lesotho Qualifications Framework — Cabinet-approved document",
+          "url": "https://www.che.ac.ls/wp-content/uploads/2020/02/LQF-Final_Cabinet-Approved-Signed-1.pdf"
+        },
+        {
+          "label": "CHE Lesotho LQF portal",
+          "url": "https://www.che.ac.ls/lqf/"
+        },
+        {
+          "label": "Lesotho Qualifications Management Information System",
+          "url": "https://lqmis.che.ac.ls/"
+        }
+      ],
+      "contentGuidance": "The revised LQF is a ten-level integrated framework. Academic/professional degrees occupy Levels 7–10 and diplomas Levels 6–8; the exact level depends on the registered award. Use CHE's LQF portal and LQMIS to verify individual qualifications and accredited programmes.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from CHE's Cabinet-approved Revised Lesotho Qualifications Framework and official LQF portal."
     },
     {
       "country": "Namibia",
