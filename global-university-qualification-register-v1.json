@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "CBE Nexus Global University Qualification Register",
+  "purpose": "Evidence-led country reference for university Diploma, Degree, Master's and Doctoral study pathways. This is not an international equivalence decision.",
+  "reviewedAt": "2026-12-12",
+  "coverage": {
+    "targetCountries": 196,
+    "recordsIncluded": 3,
+    "verifiedRecords": 2,
+    "provisionalRecords": 1,
+    "remaining": 193
+  },
+  "rules": [
+    "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
+    "Distinguish university academic awards from TVET, professional and industry qualifications.",
+    "Do not state admission eligibility, duration, credit volume or recognition unless supported by a current official source.",
+    "Country records marked provisional must not be used to generate definitive qualification equivalence or admissions claims.",
+    "Every subject notes page must be labelled as independent learning material unless formally approved by an awarding institution.",
+    "Recheck authority links, regulations and framework revisions before publication."
+  ],
+  "countries": [
+    {
+      "country": "Kenya",
+      "isoAlpha2": "KE",
+      "isoAlpha3": "KEN",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Kenya National Qualifications Authority (KNQA)",
+        "url": "https://knqa.go.ke/qualifications-framework/"
+      },
+      "verificationAuthority": {
+        "name": "Commission for University Education (CUE)",
+        "url": "https://www.cue.or.ke/"
+      },
+      "qualificationFramework": {
+        "name": "Kenya National Qualifications Framework (KNQF)",
+        "source": "https://knqa.go.ke/wp-content/uploads/2024/07/FINAL_THE-KENYA-NATIONAL-QUALIFICATIONS-FRAMEWORK-GENERAL-REGULATIONS-2025-FINAL-1.pdf"
+      },
+      "languageOfInstruction": [
+        "English",
+        "Kiswahili"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "National Diploma"
+          ],
+          "frameworkLevel": "6",
+          "notes": "KNQF also lists TVET and professional awards at multiple levels; do not treat all diplomas as identical."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "notes": "Professional bachelor's qualifications may be placed differently; verify the specific award."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Postgraduate diploma and master's are distinct levels."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate Degree / PhD"
+          ],
+          "frameworkLevel": "10",
+          "typicalEntry": "Master's degree"
+        }
+      },
+      "qualificationDatabase": {
+        "name": "Kenya National Qualifications Database",
+        "url": "https://nqd.knqa.go.ke/"
+      },
+      "officialSources": [
+        {
+          "label": "KNQA Qualifications Framework",
+          "url": "https://knqa.go.ke/qualifications-framework/"
+        },
+        {
+          "label": "KNQF General Regulations 2025",
+          "url": "https://knqa.go.ke/wp-content/uploads/2024/07/FINAL_THE-KENYA-NATIONAL-QUALIFICATIONS-FRAMEWORK-GENERAL-REGULATIONS-2025-FINAL-1.pdf"
+        },
+        {
+          "label": "National Qualifications Database",
+          "url": "https://nqd.knqa.go.ke/"
+        }
+      ],
+      "contentGuidance": "For Kenya pages, distinguish university academic awards from TVET awards. A Higher National Diploma may be aligned at KNQF Level 7 in the TVET pathway; direct Master's admission is subject to university/CUE requirements and must not be promised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Official KNQF framework and 2025 regulations located; use the NQD to verify individual awarding bodies and qualifications."
+    },
+    {
+      "country": "Tanzania",
+      "isoAlpha2": "TZ",
+      "isoAlpha3": "TZA",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Tanzania Commission for Universities (TCU)",
+        "url": "https://www.tcu.go.tz/"
+      },
+      "qualificationFramework": {
+        "name": "University Qualifications Framework (UQF)",
+        "source": "https://www.tcu.go.tz/sites/default/files/file_uploads/2024-01/No.%2001%28b%29%20-%20UNIVERSITY%20QUALIFICATIONS%20FRAMEWORKB%28UQF%29.pdf"
+      },
+      "languageOfInstruction": [
+        "Kiswahili",
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Ordinary Diploma"
+          ],
+          "frameworkLevel": "6",
+          "minimumVolume": "Four semesters; 240 credits (UQF framework reference)"
+        },
+        "higherDiploma": {
+          "officialAwards": [
+            "Higher Diploma"
+          ],
+          "frameworkLevel": "7",
+          "minimumVolume": "Four semesters; 240 credits (UQF framework reference)"
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor Degree"
+          ],
+          "frameworkLevel": "8",
+          "minimumVolume": "At least six semesters; 360 credits (UQF framework reference)"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Certificate",
+            "Postgraduate Diploma",
+            "Academic Master's Degree",
+            "Technical or Professional Master's Degree"
+          ],
+          "frameworkLevel": "9"
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Academic Doctorate Degree",
+            "Technical or Professional Doctorate Degree"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "TCU University Qualifications Framework",
+          "url": "https://www.tcu.go.tz/sites/default/files/file_uploads/2024-01/No.%2001%28b%29%20-%20UNIVERSITY%20QUALIFICATIONS%20FRAMEWORKB%28UQF%29.pdf"
+        },
+        {
+          "label": "Universities General Regulations",
+          "url": "https://www.tcu.go.tz/sites/default/files/file_uploads/documents/2024-02/GN%20226%20-%20UNIVERSITIES%20GENERAL%20REGULATIONS.pdf"
+        }
+      ],
+      "contentGuidance": "Use UQF award names and levels. Verify the current programme accreditation and admission requirements with TCU and the awarding university. Do not map Ordinary Diploma to a foreign qualification solely by duration.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Official TCU UQF and Universities General Regulations located."
+    },
+    {
+      "country": "Uganda",
+      "isoAlpha2": "UG",
+      "isoAlpha3": "UGA",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "National Council for Higher Education (NCHE)",
+        "url": "https://unche.or.ug/"
+      },
+      "qualificationFramework": {
+        "name": "Uganda Higher Education Qualifications Framework",
+        "source": "https://unche.or.ug/the-uganda-higher-education-qualifications-framework/",
+        "publicationDate": "2026-06-24",
+        "status": "Official framework publication identified; detailed award-level extraction pending."
+      },
+      "languageOfInstruction": [
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Ordinary Diploma",
+            "Advanced/Higher Diploma"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree / PhD"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "NCHE Uganda Higher Education Qualifications Framework (2026)",
+          "url": "https://unche.or.ug/the-uganda-higher-education-qualifications-framework/"
+        },
+        {
+          "label": "NCHE publications",
+          "url": "https://unche.or.ug/publications-2-2/"
+        },
+        {
+          "label": "NCHE Recognition and Equating of Qualifications",
+          "url": "https://unche.or.ug/recognition-and-equation/"
+        }
+      ],
+      "contentGuidance": "NCHE published a new higher education qualifications framework in June 2026. Earlier NCHE quality-assurance material describes award types and entry rules, but these should not be treated as definitive current level mappings until the new framework PDF is extracted and checked.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Official 2026 framework landing page located; detailed PDF and award-level table still require review."
+    }
+  ]
+}
