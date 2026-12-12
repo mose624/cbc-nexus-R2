@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 19,
+    "recordsIncluded": 20,
     "verifiedRecords": 13,
-    "provisionalRecords": 6,
-    "remaining": 177
+    "provisionalRecords": 7,
+    "remaining": 176
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -505,6 +505,78 @@
       "contentGuidance": "The revised LQF is a ten-level integrated framework. Academic/professional degrees occupy Levels 7–10 and diplomas Levels 6–8; the exact level depends on the registered award. Use CHE's LQF portal and LQMIS to verify individual qualifications and accredited programmes.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from CHE's Cabinet-approved Revised Lesotho Qualifications Framework and official LQF portal."
+    },
+    {
+      "country": "Madagascar",
+      "isoAlpha2": "MG",
+      "isoAlpha3": "MDG",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESupReS), Madagascar",
+        "url": "https://www.mesupres.gov.mg/"
+      },
+      "qualificationFramework": {
+        "name": "Licence–Master–Doctorat (LMD) higher education degree structure",
+        "source": "https://textes.lexxika.com/lois-malagasy/arrete-n4149-2010-du-24-mars-2010-relatif-aux-grades-titres-et-diplomes-nationaux-dans-le-systeme-lmd/",
+        "status": "National LMD degree structure identified; UNESCO-UNEVOC country profile reports no implemented national qualifications framework. Do not describe the LMD degree cycle as a ten-level NQF."
+      },
+      "languageOfInstruction": [
+        "Malagasy",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diplôme universitaire / institution-specific diploma",
+            "Diplôme de Technicien Supérieur (DTS)"
+          ],
+          "frameworkLevelStatus": "No national qualifications-framework level assigned. The LMD decree distinguishes short-course and institution-specific diplomas from the national Licence, Master and Doctorat grades. Check the exact award and authorised programme."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence"
+          ],
+          "frameworkLevelStatus": "National LMD first-cycle degree; no national NQF level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master"
+          ],
+          "frameworkLevelStatus": "National LMD second-cycle degree; no national NQF level assigned."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "National LMD third-cycle degree; no national NQF level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESupReS official ministry portal and HAE accreditation/equivalence platform",
+          "url": "https://qualite.mesupres.mg/"
+        },
+        {
+          "label": "MESupReS official website",
+          "url": "https://www.mesupres.gov.mg/"
+        },
+        {
+          "label": "Order No. 4149/2010 — national degrees and diplomas under the LMD system",
+          "url": "https://textes.lexxika.com/lois-malagasy/arrete-n4149-2010-du-24-mars-2010-relatif-aux-grades-titres-et-diplomes-nationaux-dans-le-systeme-lmd/"
+        },
+        {
+          "label": "Law No. 2022-018 — general orientation of the education system",
+          "url": "https://cnlegis.gov.mg/uploads/A6279-2022-VF.pdf"
+        },
+        {
+          "label": "UNESCO-UNEVOC Madagascar country profile — qualifications framework status",
+          "url": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DMDG"
+        }
+      ],
+      "contentGuidance": "Describe Madagascar's university system through its Licence–Master–Doctorat (LMD) structure, not an assumed ten-level national qualifications framework. UNESCO-UNEVOC's country profile reports that Madagascar does not have an implemented national qualifications framework. The LMD regulation identifies Licence, Master and Doctorat as national academic grades; short and institution-specific courses may issue diplomas or attestations and must be checked individually. MESupReS operates the HAE platform for institutional authorisation, programme accreditation and academic equivalence. The 2026 decree on distance higher education applies to online and hybrid delivery within the LMD system; verify current habilitation/accreditation before describing any provider or programme as recognised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Official ministry and LMD sources establish degree-cycle terminology and programme quality-assurance process; UNESCO-UNEVOC reports no implemented national NQF. Individual diploma categories and current regulatory amendments require programme-specific confirmation."
     },
     {
       "country": "Malawi",
