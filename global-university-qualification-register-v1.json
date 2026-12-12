@@ -449,7 +449,8 @@
       },
       "qualificationFramework": {
         "name": "National qualifications framework / NUC qualification framework functions",
-        "status": "No current official university-level award-to-national-level table verified in this pass."
+        "status": "No current official university-level award-to-national-level table verified in this pass.",
+        "source": "https://www.nuc.edu.ng/project/academic-standards-department/"
       },
       "languageOfInstruction": [
         "English"
