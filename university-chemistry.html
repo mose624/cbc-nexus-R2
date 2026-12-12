@@ -21,7 +21,7 @@
   const params=new URLSearchParams(window.location.search);
   const country=params.get('country');
   if(!country)return;
-  const label=country.replace(/[-_]+/g,' ').replace(/\\b\\w/g,c=>c.toUpperCase());
+  const label=country.replace(/[-_]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
   const main=document.querySelector('main');
   if(!main||document.getElementById('urCountryStudyContext'))return;
   const box=document.createElement('aside');
