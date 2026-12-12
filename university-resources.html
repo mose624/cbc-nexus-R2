@@ -55,7 +55,7 @@
   const country=params.get('country');
   const countryContext=document.getElementById('urCountryContext');
   if(country && countryContext){
-    const cleanCountry=country.replace(/[-_]+/g,' ').replace(/\\b\\w/g,letter=>letter.toUpperCase());
+    const cleanCountry=country.replace(/[-_]+/g,' ').replace(/(^|\s)\S/g,letter=>letter.toUpperCase());
     document.getElementById('urCountryHeading').textContent='University notes for '+cleanCountry;
     document.getElementById('urCountryDescription').textContent='Browse diploma, degree and PhD learning resources from this country dashboard. These are independent study materials; confirm course requirements and accreditation with the relevant institution.';
     countryContext.hidden=false;
