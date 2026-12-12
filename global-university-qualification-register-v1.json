@@ -1,0 +1,1924 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "CBE Nexus Global University Qualification Register",
+  "purpose": "Evidence-led country reference for university Diploma, Degree, Master's and Doctoral study pathways. This is not an international equivalence decision.",
+  "reviewedAt": "2026-12-12",
+  "coverage": {
+    "targetCountries": 196,
+    "recordsIncluded": 26,
+    "verifiedRecords": 14,
+    "provisionalRecords": 12,
+    "remaining": 170
+  },
+  "rules": [
+    "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
+    "Distinguish university academic awards from TVET, professional and industry qualifications.",
+    "Do not state admission eligibility, duration, credit volume or recognition unless supported by a current official source.",
+    "Country records marked provisional must not be used to generate definitive qualification equivalence or admissions claims.",
+    "Every subject notes page must be labelled as independent learning material unless formally approved by an awarding institution.",
+    "Recheck authority links, regulations and framework revisions before publication."
+  ],
+  "countries": [
+    {
+      "country": "Algeria",
+      "isoAlpha2": "DZ",
+      "isoAlpha3": "DZA",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESRS), Algeria",
+        "url": "https://www.mesrs.dz/"
+      },
+      "qualificationFramework": {
+        "name": "Cadre National de Certification et de Qualification (CNC) / Algerian National Certification and Qualification Framework",
+        "source": "https://cnc.mesrs.dz/fr/desc-qualification",
+        "adoption": "UNESCO-UNEVOC records the Algerian framework as adopted in 2025.",
+        "status": "The MESRS CNC portal is labelled beta. The published descriptor page specifies higher-education award mappings for Levels 6–8; confirm current programme accreditation and any later framework revisions."
+      },
+      "languageOfInstruction": [
+        "Arabic",
+        "Tamazight",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma and short-cycle awards (exact award title and awarding sector must be checked)"
+          ],
+          "frameworkLevelStatus": "The published MESRS higher-education descriptor page does not establish a generic university Diploma level. Do not assign one without an exact award entry."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence (LMD)",
+            "Licence professionnelle",
+            "Master (LMD)",
+            "Ingénieur d'État",
+            "Architecte"
+          ],
+          "frameworkLevels": [
+            "6",
+            "7"
+          ],
+          "notes": "The MESRS CNC descriptor maps Licence to Level 6 and Master, State Engineer and Architect awards to Level 7. Other long-cycle professional degrees have separate entries; check the exact title."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master (LMD)",
+            "Specialist medical qualifications (award-specific)"
+          ],
+          "frameworkLevel": "7",
+          "notes": "The CNC descriptor lists Master LMD/integrated/professional at Level 7. Do not confuse specialist medical qualifications with a general postgraduate diploma."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat",
+            "Doctorat en sciences",
+            "Doctorat en milieu professionnel",
+            "Diplôme d'Études Médicales Spécialisées (DEMS) and specified medical specialist doctorates"
+          ],
+          "frameworkLevel": "8",
+          "notes": "The MESRS CNC descriptor lists doctoral and specified specialist medical awards at Level 8. The doctorate is the third LMD cycle."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESRS — CNC qualification descriptors (beta)",
+          "url": "https://cnc.mesrs.dz/fr/desc-qualification"
+        },
+        {
+          "label": "MESRS — official diploma specimens and CNC levels",
+          "url": "https://cnc.mesrs.dz/fr/specimens-diplomes"
+        },
+        {
+          "label": "Executive Decree No. 22-208 of 5 June 2022 — higher education study and diploma system",
+          "url": "https://estin.dz/decret-executif-n-22-208-du-5-dhou-el-kaada-1443-correspondant-au-5-juin-2022-fixant-le-regime-des-etudes-et-de-la-formation-en-vue-de-lobtention-des-diplomes-de-lenseignement-superieur/"
+        },
+        {
+          "label": "UNESCO-UNEVOC — National Qualifications Frameworks (Algeria entry)",
+          "url": "https://connect.unevoc.unesco.org/home/National%20Qualifications%20Frameworks"
+        }
+      ],
+      "contentGuidance": "Present Algeria's national higher-education route through Licence–Master–Doctorat (LMD), while noting the continuing existence of certain legacy awards and distinct professional/medical routes. The MESRS CNC beta descriptors map Licence to Level 6, Master and State Engineer/Architect awards to Level 7, and Doctorat plus specified specialist medical awards to Level 8. The ministry's public descriptor page lists only the relevant higher-education award groups; do not infer a generic university Diploma level or assume every programme follows the same route. Check the institution's authorisation, programme habilitation and exact diploma title before publication.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Framework adoption recorded by UNESCO-UNEVOC in 2025; current MESRS CNC beta portal provides official higher-education award descriptors for Levels 6–8 and official diploma specimens. Diploma-level assignment and full framework implementation details require further confirmation."
+    },
+    {
+      "country": "Angola",
+      "isoAlpha2": "AO",
+      "isoAlpha3": "AGO",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Instituto Nacional de Qualificações (INQ), Angola",
+        "url": "https://inq.gov.ao/en/services/national-qualifications-framework"
+      },
+      "qualificationFramework": {
+        "name": "Quadro Nacional de Qualificações (QNQ) / National Qualifications Framework",
+        "source": "https://angolex.com/paginas/decreto-presidencial/regime-juridico-do-sistema-nacional-de-qualificacoes-210a-22a.html",
+        "legalInstrument": "Presidential Decree 210/22 of 23 July 2022"
+      },
+      "languageOfInstruction": [
+        "Portuguese"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Short-course diplomas and specialised higher-education diplomas (award-specific)"
+          ],
+          "frameworkLevelStatus": "Do not assign a generic university Diploma level: the QNQ annex places Levels 1–6 in non-tertiary qualifications; check the exact award and register entry."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bacharelato",
+            "Licenciatura"
+          ],
+          "frameworkLevels": [
+            "7",
+            "8"
+          ],
+          "notes": "The QNQ annex maps Bacharelato to Level 7 and Licenciatura to Level 8."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Mestrado"
+          ],
+          "frameworkLevel": "9",
+          "notes": "The QNQ annex maps Master's to Level 9. Professional specialisation is a distinct postgraduate route; verify its registered level."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doutoramento"
+          ],
+          "frameworkLevel": "10",
+          "notes": "The QNQ annex maps Doctorate to Level 10."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "National Qualifications Institute — National Qualifications Framework",
+          "url": "https://p23.juizi.com/inq.gov.ao/en/services/national-qualifications-framework"
+        },
+        {
+          "label": "Presidential Decree 210/22 — National Qualifications System and QNQ",
+          "url": "https://angolex.com/paginas/decreto-presidencial/regime-juridico-do-sistema-nacional-de-qualificacoes-210a-22a.html"
+        },
+        {
+          "label": "Presidential Decree 257/25 — Academic degrees and titles in higher education",
+          "url": "https://www.angolex.com/paginas/decreto-presidencial/regulamento-de-atribuicao-de-graus-e-titulos-academicos-no-ensino-superior-257a-25a.html"
+        }
+      ],
+      "contentGuidance": "Angola's ten-level QNQ has non-tertiary Levels 1–6 and higher-education Levels 7–10. Its annex maps Bacharelato to Level 7, Licenciatura to Level 8, Mestrado to Level 9 and Doutoramento to Level 10. Do not present a generic university Diploma as a Level 6 award: confirm the exact short-course or specialised diploma in the applicable register and regulations. Higher-education award rules were further regulated by Presidential Decree 257/25; verify current programme approval and institution status.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified framework structure and academic award-level mapping from the National Qualifications Institute's official framework page and Presidential Decree 210/22; 2025 academic-degree regulation also identified. Exact diploma titles and registrations require award-level verification."
+    },
+    {
+      "country": "Botswana",
+      "isoAlpha2": "BW",
+      "isoAlpha3": "BWA",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Botswana Qualifications Authority (BQA)",
+        "url": "https://www.bqa.org.bw/"
+      },
+      "qualificationFramework": {
+        "name": "National Credit and Qualifications Framework (NCQF)",
+        "source": "https://www.bqa.org.bw/sites/default/files/2025-03/6.%20BOTSWANA%20QUALIFICATIONS%20AUTHORITY%20%28NATIONAL%20CREDIT%20AND%20QUALIFICATIONS%20FRAMEWORK%29%20REGULATIONS%2C%202016.pdf"
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "6",
+          "minimumCredits": 240,
+          "notes": "The NCQF table distinguishes the higher education and TVET sub-frameworks."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor's Degree Honours",
+            "Postgraduate Diploma",
+            "Postgraduate Certificate",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours and postgraduate diploma/certificate are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "BQA National Credit and Qualifications Framework Regulations, 2016",
+          "url": "https://www.bqa.org.bw/sites/default/files/2025-03/6.%20BOTSWANA%20QUALIFICATIONS%20AUTHORITY%20%28NATIONAL%20CREDIT%20AND%20QUALIFICATIONS%20FRAMEWORK%29%20REGULATIONS%2C%202016.pdf"
+        },
+        {
+          "label": "BQA official website",
+          "url": "https://www.bqa.org.bw/"
+        }
+      ],
+      "contentGuidance": "The NCQF has ten levels and three sub-frameworks: General Education, TVET and Higher Education. The award-level map includes Diploma Level 6, Bachelor's Level 7, Honours/Postgraduate Diploma Level 8, Master's Level 9 and Doctoral Level 10. Confirm individual qualification registration and credits with BQA.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from BQA's statutory NCQF Regulations, 2016 and official qualification-level table."
+    },
+    {
+      "country": "Burkina Faso",
+      "isoAlpha2": "BF",
+      "isoAlpha3": "BFA",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education, Research and Innovation (MESRI), Burkina Faso",
+        "url": "https://www.mesrsi.gov.bf/"
+      },
+      "qualificationFramework": {
+        "name": "Licence–Master–Doctorat (LMD) higher-education degree structure; no confirmed operational comprehensive national qualifications framework mapping in the reviewed sources",
+        "source": "https://www.mesrsi.gov.bf/ressources/documents?cHash=80227297318f0ced4d2e406229f34604&tx_news_pi1%5BoverwriteDemand%5D%5Bcategories%5D=12",
+        "status": "The official ministry publishes national study regulations for Licence and Master (Orders 2025-244 and 2025-245, effective from the 2025–2026 academic year). UNESCO IESALC's higher-education policy observatory identifies the national ministry and higher-education legislation but does not identify a national external quality-assurance agency. No verified comprehensive national qualification-level mapping for LMD awards was established from the sources reviewed; do not assign numeric NQF levels."
+      },
+      "languageOfInstruction": [
+        "French",
+        "National languages in selected teaching contexts",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS) and other technical/professional diplomas where authorised"
+          ],
+          "frameworkLevelStatus": "No verified national higher-education framework level assigned. Confirm the exact award, awarding institution and current authorisation; do not present every technical diploma as a university degree."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence"
+          ],
+          "frameworkLevelStatus": "First LMD grade; six semesters and 180 credits under the national Licence study regulation. No numeric national NQF level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel / Master de recherche (where authorised under the applicable programme)"
+          ],
+          "frameworkLevelStatus": "Second LMD grade. The ministry issued a revised general Master study regulation in Order No. 2025-245; confirm programme-specific duration, credit requirements and authorisation from the official regulation and institution."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "Third LMD cycle. Doctoral affiliation and school requirements are regulated separately; no verified national NQF level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESRI — official documents and current legal texts, including Orders 2025-244 and 2025-245",
+          "url": "https://www.mesrsi.gov.bf/ressources/documents?cHash=80227297318f0ced4d2e406229f34604&tx_news_pi1%5BoverwriteDemand%5D%5Bcategories%5D=12"
+        },
+        {
+          "label": "MESRI — May 2026 clarification on implementation of Licence and Master study regulations",
+          "url": "https://www.mesrsi.gov.bf/informations/actualites/details?cHash=68dd97956ff525b47ebaf13bb87dfa94&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1551"
+        },
+        {
+          "label": "MESRI — 2019 Licence study regulation (180 credits, six semesters)",
+          "url": "https://www.mesrsi.gov.bf/fileadmin/user_upload/storage/images/Arrete_n__2019-073_MESRSI_SG_DGESup_portant_regime_general_des_etudes_du_diplome_de_Licence_dans_les_Instituts_prives_et_publiques.pdf"
+        },
+        {
+          "label": "UNESCO IESALC — Higher Education Policy Observatory: Burkina Faso",
+          "url": "https://hepo.iesalc.unesco.org/pc/policy/countrygraph/cp/BFA/"
+        },
+        {
+          "label": "MESRI — 2026 warning on unauthorised institutions issuing academic titles",
+          "url": "https://www.mesrsi.gov.bf/"
+        }
+      ],
+      "contentGuidance": "Describe Burkina Faso's university route through the LMD system. The official Licence regulation specifies six semesters of 30 credits, totalling 180 credits. The ministry's 2025 Orders 2025-244 and 2025-245 establish updated general study regimes for Licence and Master in public and private higher-education institutions, effective from the 2025–2026 academic year; a May 2026 ministry notice clarifies a limited moratorium on selected curriculum requirements. The Doctorat is a separate third-cycle award with doctoral-school affiliation rules. Do not invent national framework levels or treat UNESCO ISCED categories as national qualification levels. UNESCO IESALC's policy observatory does not identify a national higher-education QA agency in the reviewed profile. Verify MESRI authorisation of the institution and exact programme before describing a provider or qualification as officially recognised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Current MESRI legal texts confirm the LMD Licence and Master regulatory regimes and official Licence credit structure. No verified comprehensive national qualification-level mapping was identified. External QA agency status requires ongoing confirmation; ministry authorisation is central to recognition."
+    },
+    {
+      "country": "Côte d’Ivoire",
+      "isoAlpha2": "CI",
+      "isoAlpha3": "CIV",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESRS); Ministry of Technical Education, Vocational Training and Apprenticeship (METFPA); ANAQ-ESR",
+        "url": "https://enseignement.gouv.ci/"
+      },
+      "qualificationFramework": {
+        "name": "Cadre National des Certifications et Qualifications (CNCQ) — under development; separate LMD higher-education degree structure",
+        "source": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DCIV%26lang%3Dfr",
+        "status": "UNESCO-UNEVOC reports that Côte d’Ivoire does not yet have an operational comprehensive national qualifications framework. Law No. 2022-795 provides for development of the CNCQ, led by METFPA. Higher education already uses the LMD degree structure; do not assign national CNCQ levels to LMD awards before formal adoption and publication of an official mapping."
+      },
+      "languageOfInstruction": [
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS)",
+            "Diplôme Universitaire de Technologie (DUT)",
+            "Diplôme Universitaire de Technologie / Diplôme de Technicien Supérieur (award title depends on institution and programme)",
+            "Other authorised short-cycle and professional diplomas"
+          ],
+          "frameworkLevelStatus": "No confirmed national CNCQ level. BTS and other short-cycle awards are distinct from LMD Licence, Master and Doctorat. Check current homologation and official recognition register."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence",
+            "Licence professionnelle"
+          ],
+          "frameworkLevelStatus": "First LMD cycle; normally Bac+3 and 180 CECT. No national CNCQ level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel",
+            "Master de recherche"
+          ],
+          "frameworkLevelStatus": "Second LMD cycle; normally Bac+5 and 300 cumulative CECT. No national CNCQ level assigned."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "Third LMD cycle; normally Bac+8 and 480 cumulative CECT. No national CNCQ level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESRS — current higher education and diploma recognition portal",
+          "url": "https://enseignement.gouv.ci/"
+        },
+        {
+          "label": "MESRS — procedure for recognition of diplomas and official homologation requirements",
+          "url": "https://enseignement.gouv.ci/index.php/dossier/procedure-pour-la-reconnaissance-des-diplomes-17"
+        },
+        {
+          "label": "Law No. 2023-429 of 22 May 2023 on Higher Education, Research and Innovation",
+          "url": "https://esatic.ci/wp-content/uploads/2026/02/Loi-relative-a-lenseinment-superieur-a-la-recherche-et-linnovation.pdf"
+        },
+        {
+          "label": "Decree No. 2009-164 — LMD system implementation; ACQF country mapping report",
+          "url": "https://acqf.africa/resources/mapping-study/cote-divoire-country-report-fr/%40%40display-file/file/Co%CC%82te%20d%27Ivoire%20FR_ACQF%20Mapping%20Study_WEB.pdf"
+        },
+        {
+          "label": "UNESCO-UNEVOC — Côte d’Ivoire national qualifications framework status",
+          "url": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DCIV%26lang%3Dfr"
+        },
+        {
+          "label": "MESRS / ANAQ-ESR — official higher education quality and recognition portal",
+          "url": "https://inscription.mesrs-ci.net/"
+        }
+      ],
+      "contentGuidance": "Present Ivorian university awards through the LMD system: Licence, Master and Doctorat. The 2023 higher-education law states that LMD comprises three cycles and that semesters correspond to 30 CECT; the ACQF country report describes the standard cumulative architecture as 180 credits for Licence, 300 for Master and 480 for Doctorat. Do not confuse UNESCO ISCED levels 6–8 with national CNCQ levels. UNESCO-UNEVOC reports that the comprehensive CNCQ is still being developed under the 2022 TVET orientation law; therefore do not invent numeric national framework levels. BTS and other technical diplomas are separate pathways; verify current homologation, institution authorisation and programme accreditation using MESRS and ANAQ-ESR records before listing a provider as recognised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Current 2023 higher-education law confirms the LMD structure and MESRS recognition process; UNESCO-UNEVOC reports the comprehensive CNCQ remains under development. No national CNCQ award-level mapping is assigned. BTS and short-cycle recognition must be checked against the current official register."
+    },
+    {
+      "country": "Eswatini",
+      "isoAlpha2": "SZ",
+      "isoAlpha3": "SWZ",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Eswatini Higher Education Council (ESHEC)",
+        "url": "https://eshec.org.sz/"
+      },
+      "qualificationFramework": {
+        "name": "Eswatini Qualifications Framework (ESQF)",
+        "source": "https://eshec.org.sz/wp-content/uploads/2025/09/Eswatini-Qualifications-Framework-ESQF.pdf"
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "5",
+          "notes": "The framework includes Diploma at Level 5; advanced/higher and postgraduate diploma titles may occupy other levels and must be checked by exact award."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor Honours",
+            "Postgraduate Diploma",
+            "Postgraduate Certificate",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours/PGD/PGC are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree / PhD"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Eswatini Qualifications Framework (ESQF)",
+          "url": "https://eshec.org.sz/wp-content/uploads/2025/09/Eswatini-Qualifications-Framework-ESQF.pdf"
+        },
+        {
+          "label": "Eswatini Higher Education Council",
+          "url": "https://eshec.org.sz/"
+        }
+      ],
+      "contentGuidance": "The ESQF has ten levels, with Levels 1–7 covering undergraduate and earlier qualifications and Levels 8–10 postgraduate awards. The official framework diagram lists Diploma Level 5, Bachelor's Level 7, Honours/PGD/PGC Level 8, Master's Level 9 and Doctoral Level 10. Verify the specific award registration with ESHEC.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from the official ESHEC-hosted ESQF document; confirm award-specific registration and exact diploma designator."
+    },
+    {
+      "country": "Ethiopia",
+      "isoAlpha2": "ET",
+      "isoAlpha3": "ETH",
+      "status": "framework-level-extraction-pending",
+      "authority": {
+        "name": "Education and Training Authority (ETA), Ethiopia",
+        "url": "https://neta.gov.et/"
+      },
+      "qualificationFramework": {
+        "name": "Ethiopian Education and Training Qualifications Framework (EETQF / ENQF)",
+        "source": "https://justice.gov.et/en/law/council-of-ministers-regulation-number-561-2024-of-the-ethiopian-education-and-training-qualifications-framework/",
+        "relatedCurrentRegulation": "https://justice.gov.et/en/law/regulation-no-561-2025-council-of-ministers-regulation-on-the-ethiopian-qualifications-framework-for-education-and/"
+      },
+      "languageOfInstruction": [
+        "Amharic",
+        "English",
+        "Other languages according to institution and programme"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "Advanced Diploma"
+          ],
+          "frameworkLevelStatus": "Do not assign a definitive current level until the annex of the latest in-force regulation is checked. The 2024 framework text shows Diploma and Advanced Diploma in separate levels; confirm current mapping."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor of Arts Degree",
+            "Bachelor of Science Degree",
+            "Bachelor of Law and related awards",
+            "Doctor of Medicine / Doctor of Veterinary Medicine"
+          ],
+          "frameworkLevelStatus": "Historical/2024 framework table maps listed Bachelor's and professional degrees to Level 6; verify against the current 2025 regulation before publication as a definitive level."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master of Arts / Master of Science and related awards",
+            "MPhil"
+          ],
+          "frameworkLevelStatus": "Historical/2024 framework table maps Master's and related awards to Level 7; current regulation annex verification pending."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctor of Philosophy (PhD) and related doctoral awards"
+          ],
+          "frameworkLevelStatus": "Historical/2024 framework table maps PhD to Level 8; current regulation annex verification pending."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Ministry of Justice — Council of Ministers Regulation No. 561/2024",
+          "url": "https://justice.gov.et/en/law/council-of-ministers-regulation-number-561-2024-of-the-ethiopian-education-and-training-qualifications-framework/"
+        },
+        {
+          "label": "Ministry of Justice — related Regulation No. 561/2025",
+          "url": "https://justice.gov.et/en/law/regulation-no-561-2025-council-of-ministers-regulation-on-the-ethiopian-qualifications-framework-for-education-and/"
+        },
+        {
+          "label": "Federal Negarit Gazette — framework qualification-level table",
+          "url": "https://laws.moj.gov.et/registries/view/2929/am#page=1"
+        },
+        {
+          "label": "Education and Training Authority — accreditation and qualification authentication",
+          "url": "https://neta.gov.et/"
+        }
+      ],
+      "contentGuidance": "Ethiopia's framework links general education, TVET and higher education. The Ministry of Justice lists Regulation No. 561/2024 and a related in-force Regulation No. 561/2025. The Gazette text available for the 2024 framework shows a qualification map including Diploma, Advanced Diploma, Bachelor's/professional degrees, Master's/MPhil and PhD, but the current 2025 regulation's annex must be extracted and reconciled before definitive level labels are published. Distinguish university awards from TVET awards and confirm institutional/programme recognition with the Education and Training Authority.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Official Ministry of Justice framework regulations and Gazette text located, but a subsequent in-force 2025 regulation is listed; current award-to-level mapping requires annex extraction and legal reconciliation."
+    },
+    {
+      "country": "Ghana",
+      "isoAlpha2": "GH",
+      "isoAlpha3": "GHA",
+      "status": "framework-map-secondary-evidence",
+      "authority": {
+        "name": "Ghana Tertiary Education Commission (GTEC)",
+        "url": "https://gtec.edu.gh/"
+      },
+      "accreditation": {
+        "name": "GTEC accredited institutions and programmes",
+        "url": "https://www.gtec.edu.gh/download/file/GHANA%20TERTIARY%20EDUCATION%20COMMISSION%20CURRENT%20INSTITUTIONS%20.pdf"
+      },
+      "qualificationFramework": {
+        "name": "Ghana Qualifications Framework (GhNQF)",
+        "source": "https://acqf.africa/capacity-development-programme/webinars/ghana-develops-ecosystem-comprehensive-nqf-rpl-cats/ppt_for-ghana-higher-education-conference_6nov-2024_ecosystem-nqf-rpl-cats_acqf-ghana-tertiary-educ-conf-2024_day-1_eduarda-castel-branco.pdf",
+        "evidenceType": "ACQF presentation describing the GTEC-linked GhNQF qualification map; confirm final national framework instrument before legal equivalence claims."
+      },
+      "languageOfInstruction": [
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Tertiary Diploma"
+          ],
+          "frameworkLevel": "6"
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree",
+            "Bachelor of Technology"
+          ],
+          "frameworkLevel": "7"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master's Degree",
+            "Master of Technology"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ]
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate Degree"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "GTEC official website",
+          "url": "https://gtec.edu.gh/"
+        },
+        {
+          "label": "GTEC active accreditation institutions list",
+          "url": "https://www.gtec.edu.gh/download/file/GHANA%20TERTIARY%20EDUCATION%20COMMISSION%20CURRENT%20INSTITUTIONS%20.pdf"
+        },
+        {
+          "label": "GTEC Credential Evaluation Service",
+          "url": "https://cems.gtec.edu.gh/"
+        },
+        {
+          "label": "ACQF presentation showing GhNQF map",
+          "url": "https://acqf.africa/capacity-development-programme/webinars/ghana-develops-ecosystem-comprehensive-nqf-rpl-cats/ppt_for-ghana-higher-education-conference_6nov-2024_ecosystem-nqf-rpl-cats_acqf-ghana-tertiary-educ-conf-2024_day-1_eduarda-castel-branco.pdf"
+        }
+      ],
+      "contentGuidance": "GTEC is the tertiary regulator and evaluates local and foreign credentials. The published GhNQF map identifies diploma at level 6, bachelor's at level 7, postgraduate diploma at level 8, master's at level 9 and doctorate at level 10. Because the level map located is an ACQF conference presentation, use it as supporting evidence and avoid definitive legal equivalence language until the final national instrument is confirmed.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional-to-strong: official regulator and accreditation records located; level mapping sourced from ACQF-hosted presentation, final legal framework instrument to be confirmed."
+    },
+    {
+      "country": "Kenya",
+      "isoAlpha2": "KE",
+      "isoAlpha3": "KEN",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Kenya National Qualifications Authority (KNQA)",
+        "url": "https://knqa.go.ke/qualifications-framework/"
+      },
+      "verificationAuthority": {
+        "name": "Commission for University Education (CUE)",
+        "url": "https://www.cue.or.ke/"
+      },
+      "qualificationFramework": {
+        "name": "Kenya National Qualifications Framework (KNQF)",
+        "source": "https://knqa.go.ke/wp-content/uploads/2024/07/FINAL_THE-KENYA-NATIONAL-QUALIFICATIONS-FRAMEWORK-GENERAL-REGULATIONS-2025-FINAL-1.pdf"
+      },
+      "languageOfInstruction": [
+        "English",
+        "Kiswahili"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "National Diploma"
+          ],
+          "frameworkLevel": "6",
+          "notes": "KNQF also lists TVET and professional awards at multiple levels; do not treat all diplomas as identical."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "notes": "Professional bachelor's qualifications may be placed differently; verify the specific award."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Postgraduate diploma and master's are distinct levels."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate Degree / PhD"
+          ],
+          "frameworkLevel": "10",
+          "typicalEntry": "Master's degree"
+        }
+      },
+      "qualificationDatabase": {
+        "name": "Kenya National Qualifications Database",
+        "url": "https://nqd.knqa.go.ke/"
+      },
+      "officialSources": [
+        {
+          "label": "KNQA Qualifications Framework",
+          "url": "https://knqa.go.ke/qualifications-framework/"
+        },
+        {
+          "label": "KNQF General Regulations 2025",
+          "url": "https://knqa.go.ke/wp-content/uploads/2024/07/FINAL_THE-KENYA-NATIONAL-QUALIFICATIONS-FRAMEWORK-GENERAL-REGULATIONS-2025-FINAL-1.pdf"
+        },
+        {
+          "label": "National Qualifications Database",
+          "url": "https://nqd.knqa.go.ke/"
+        }
+      ],
+      "contentGuidance": "For Kenya pages, distinguish university academic awards from TVET awards. A Higher National Diploma may be aligned at KNQF Level 7 in the TVET pathway; direct Master's admission is subject to university/CUE requirements and must not be promised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Official KNQF framework and 2025 regulations located; use the NQD to verify individual awarding bodies and qualifications."
+    },
+    {
+      "country": "Lesotho",
+      "isoAlpha2": "LS",
+      "isoAlpha3": "LSO",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Council on Higher Education (CHE), Lesotho",
+        "url": "https://www.che.ac.ls/"
+      },
+      "qualificationFramework": {
+        "name": "Lesotho Qualifications Framework (LQF)",
+        "source": "https://www.che.ac.ls/wp-content/uploads/2020/02/LQF-Final_Cabinet-Approved-Signed-1.pdf"
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "6",
+          "notes": "The LQF permits diploma qualifications across Levels 6–8; Level 6 is the standard Diploma row in the framework table. Verify postgraduate and specialist diplomas by exact award."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Honours Bachelor",
+            "Postgraduate Certificate",
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours Bachelor, PGC and PGD are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Revised Lesotho Qualifications Framework — Cabinet-approved document",
+          "url": "https://www.che.ac.ls/wp-content/uploads/2020/02/LQF-Final_Cabinet-Approved-Signed-1.pdf"
+        },
+        {
+          "label": "CHE Lesotho LQF portal",
+          "url": "https://www.che.ac.ls/lqf/"
+        },
+        {
+          "label": "Lesotho Qualifications Management Information System",
+          "url": "https://lqmis.che.ac.ls/"
+        }
+      ],
+      "contentGuidance": "The revised LQF is a ten-level integrated framework. Academic/professional degrees occupy Levels 7–10 and diplomas Levels 6–8; the exact level depends on the registered award. Use CHE's LQF portal and LQMIS to verify individual qualifications and accredited programmes.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from CHE's Cabinet-approved Revised Lesotho Qualifications Framework and official LQF portal."
+    },
+    {
+      "country": "Madagascar",
+      "isoAlpha2": "MG",
+      "isoAlpha3": "MDG",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESupReS), Madagascar",
+        "url": "https://www.mesupres.gov.mg/"
+      },
+      "qualificationFramework": {
+        "name": "Licence–Master–Doctorat (LMD) higher education degree structure",
+        "source": "https://textes.lexxika.com/lois-malagasy/arrete-n4149-2010-du-24-mars-2010-relatif-aux-grades-titres-et-diplomes-nationaux-dans-le-systeme-lmd/",
+        "status": "National LMD degree structure identified; UNESCO-UNEVOC country profile reports no implemented national qualifications framework. Do not describe the LMD degree cycle as a ten-level NQF."
+      },
+      "languageOfInstruction": [
+        "Malagasy",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diplôme universitaire / institution-specific diploma",
+            "Diplôme de Technicien Supérieur (DTS)"
+          ],
+          "frameworkLevelStatus": "No national qualifications-framework level assigned. The LMD decree distinguishes short-course and institution-specific diplomas from the national Licence, Master and Doctorat grades. Check the exact award and authorised programme."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence"
+          ],
+          "frameworkLevelStatus": "National LMD first-cycle degree; no national NQF level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master"
+          ],
+          "frameworkLevelStatus": "National LMD second-cycle degree; no national NQF level assigned."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "National LMD third-cycle degree; no national NQF level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESupReS official ministry portal and HAE accreditation/equivalence platform",
+          "url": "https://qualite.mesupres.mg/"
+        },
+        {
+          "label": "MESupReS official website",
+          "url": "https://www.mesupres.gov.mg/"
+        },
+        {
+          "label": "Order No. 4149/2010 — national degrees and diplomas under the LMD system",
+          "url": "https://textes.lexxika.com/lois-malagasy/arrete-n4149-2010-du-24-mars-2010-relatif-aux-grades-titres-et-diplomes-nationaux-dans-le-systeme-lmd/"
+        },
+        {
+          "label": "Law No. 2022-018 — general orientation of the education system",
+          "url": "https://cnlegis.gov.mg/uploads/A6279-2022-VF.pdf"
+        },
+        {
+          "label": "UNESCO-UNEVOC Madagascar country profile — qualifications framework status",
+          "url": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DMDG"
+        }
+      ],
+      "contentGuidance": "Describe Madagascar's university system through its Licence–Master–Doctorat (LMD) structure, not an assumed ten-level national qualifications framework. UNESCO-UNEVOC's country profile reports that Madagascar does not have an implemented national qualifications framework. The LMD regulation identifies Licence, Master and Doctorat as national academic grades; short and institution-specific courses may issue diplomas or attestations and must be checked individually. MESupReS operates the HAE platform for institutional authorisation, programme accreditation and academic equivalence. The 2026 decree on distance higher education applies to online and hybrid delivery within the LMD system; verify current habilitation/accreditation before describing any provider or programme as recognised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Official ministry and LMD sources establish degree-cycle terminology and programme quality-assurance process; UNESCO-UNEVOC reports no implemented national NQF. Individual diploma categories and current regulatory amendments require programme-specific confirmation."
+    },
+    {
+      "country": "Malawi",
+      "isoAlpha2": "MW",
+      "isoAlpha3": "MWI",
+      "status": "verified-framework",
+      "authority": {
+        "name": "National Council for Higher Education (NCHE)",
+        "url": "https://www.nche.ac.mw/"
+      },
+      "qualificationFramework": {
+        "name": "Malawi Higher Education Qualifications Framework (HEQF)",
+        "source": "https://www.nche.ac.mw/images/ACCREDITATION/FRAMEWORKS/HIGHER_EDUCATION_QUALIFICATIONS_FRAMEWORK.pdf",
+        "regulations": "https://www.nche.ac.mw/rg"
+      },
+      "languageOfInstruction": [
+        "English",
+        "Chichewa and other languages according to institution and programme"
+      ],
+      "pathways": {
+        "certificate": {
+          "officialAwards": [
+            "Certificate"
+          ],
+          "frameworkLevel": "5",
+          "minimumCredits": 120
+        },
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "6",
+          "minimumCredits": 240
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 480
+        },
+        "honours": {
+          "officialAwards": [
+            "Bachelor Honours Degree"
+          ],
+          "frameworkLevel": "8",
+          "minimumCredits": 600
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Certificate",
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevel": "9",
+          "notes": "Postgraduate Certificate, Postgraduate Diploma and Master's are shown at Level 9 in the HEQF."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "PhD"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "NCHE Higher Education Qualifications Framework",
+          "url": "https://www.nche.ac.mw/images/ACCREDITATION/FRAMEWORKS/HIGHER_EDUCATION_QUALIFICATIONS_FRAMEWORK.pdf"
+        },
+        {
+          "label": "NCHE regulations — HE Qualifications Framework Regulations 2023",
+          "url": "https://www.nche.ac.mw/rg"
+        },
+        {
+          "label": "NCHE qualification verification and recognition",
+          "url": "https://www.nche.ac.mw/services/qualifications-verification"
+        }
+      ],
+      "contentGuidance": "Use Malawi's sector-specific Higher Education Qualifications Framework, which covers Levels 5–10. The framework lists Certificate L5, Diploma L6, Bachelor's L7, Honours L8, Postgraduate Certificate/Postgraduate Diploma/Master's L9 and PhD L10. Do not describe this sector framework as a fully integrated national framework for all education sectors; NCHE verifies whether awards are registered and offered by registered/accredited institutions.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from NCHE's official HEQF document and 2023 regulations. This record describes the higher education framework, not a claim that an integrated all-sector NQF is fully implemented."
+    },
+    {
+      "country": "Mauritius",
+      "isoAlpha2": "MU",
+      "isoAlpha3": "MUS",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Mauritius Qualifications Authority (MQA)",
+        "url": "https://mqa.govmu.org/mqa/?page_id=1460"
+      },
+      "qualificationFramework": {
+        "name": "Mauritius National Qualifications Framework (NQF)",
+        "source": "https://mqa.govmu.org/mqa/wp-content/uploads/2022/11/Guidelines-for-Development-of-National-Qualifications.pdf",
+        "levelsSource": "https://mqa.govmu.org/mqa/?page_id=3291"
+      },
+      "languageOfInstruction": [
+        "English",
+        "French",
+        "Other languages according to institution and programme"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "6",
+          "notes": "This is the tertiary education Diploma pathway. National Diploma Level 6 is separately identified under TVET."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor (Ordinary Degree)"
+          ],
+          "frameworkLevel": "7"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor Degree with Honours",
+            "Master's Degree",
+            "Post-Graduate Diploma",
+            "Post-Graduate Certificate"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Bachelor with Honours is Level 8; Master's and postgraduate certificates/diplomas are Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MQA Guidelines for Development of National Qualifications — Annex I framework map",
+          "url": "https://mqa.govmu.org/mqa/wp-content/uploads/2022/11/Guidelines-for-Development-of-National-Qualifications.pdf"
+        },
+        {
+          "label": "MQA National Qualifications Framework level descriptors",
+          "url": "https://mqa.govmu.org/mqa/?page_id=3291"
+        },
+        {
+          "label": "Mauritius Qualifications Authority — mandate and role",
+          "url": "https://mqa.govmu.org/mqa/?page_id=1460"
+        }
+      ],
+      "contentGuidance": "The MQA's ten-level NQF separates tertiary education from TVET/workplace and primary/secondary pathways. The published tertiary map places Diploma at Level 6, ordinary Bachelor's at Level 7, Honours Bachelor's at Level 8, Master's/PGD/PGC at Level 9 and Doctorate at Level 10. Distinguish the TVET National Diploma from the tertiary Diploma, and verify individual qualifications and provider registration with MQA.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from MQA-published National Qualifications Framework map and MQA's official mandate and level-descriptor resources; confirm the registration of each individual award."
+    },
+    {
+      "country": "Morocco",
+      "isoAlpha2": "MA",
+      "isoAlpha3": "MAR",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education, Scientific Research and Innovation (MESRSI), Morocco",
+        "url": "https://www.enssup.gov.ma/"
+      },
+      "qualificationFramework": {
+        "name": "Cadre National de Certifications (CNC) / Moroccan National Qualifications Framework",
+        "source": "https://acqf.africa/resources/nqf-inventory/countries/morocco",
+        "legalBasis": "Framework Law No. 51.17 on the education, training and scientific research system (2019); draft NQF reference document politically validated.",
+        "implementationStatus": "The draft CNC has eight levels and a published higher-education award map, but ETF 2025 and UNESCO-UNEVOC report that the framework is still in the adoption phase and has not yet been enacted as an autonomous legal framework. Treat the levels as reference/draft mappings, not an operational national register or automatic equivalence."
+      },
+      "languageOfInstruction": [
+        "Arabic",
+        "Amazigh",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "DEUG (Diplôme d'Études Universitaires Générales)",
+            "DEUP (Diplôme des Études Universitaires Professionnelles)",
+            "DUT (Diplôme Universitaire de Technologie)",
+            "BTS (Brevet de Technicien Supérieur; technical/vocational route)"
+          ],
+          "frameworkLevel": "5 (draft CNC mapping)",
+          "notes": "The draft reference maps DEUG, DEUP and DUT to Level 5. BTS is also listed at Level 5 but belongs to the general/technical vocational track, not the university LMD degree cycle. Confirm the exact award and provider."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence d'Études Fondamentales (LF)",
+            "Licence Professionnelle (LP)"
+          ],
+          "frameworkLevel": "6 (draft CNC mapping)",
+          "notes": "The draft reference maps fundamental and professional Licence awards to Level 6. The post-2003 LMD structure generally uses a three-year first cycle; check programme-specific accreditation."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master (M)",
+            "Master Spécialisé (MS)",
+            "Master Sciences et Techniques (MST)",
+            "Diplôme d'Ingénieur (DI) and specified professional school awards"
+          ],
+          "frameworkLevel": "7 (draft CNC mapping)",
+          "notes": "The draft framework places Master's variants, engineering and specified professional school awards at Level 7. Some professional programmes have distinct duration and entry requirements; do not assume every award is a conventional two-year Master's."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat (D)"
+          ],
+          "frameworkLevel": "8 (draft CNC mapping)",
+          "notes": "The draft CNC maps the Doctorat to Level 8. The LMD third cycle is commonly entered after a research Master's, subject to doctoral school and programme admission rules."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "African Continental Qualifications Framework — Morocco NQF inventory and draft award map",
+          "url": "https://acqf.africa/resources/nqf-inventory/countries/morocco"
+        },
+        {
+          "label": "European Training Foundation — National Qualifications Framework: Morocco (2025)",
+          "url": "https://www.etf.europa.eu/ga/publications-and-resources/resources/national-qualifications-framework-morocco"
+        },
+        {
+          "label": "UNESCO-UNEVOC — Morocco country profile and NQF adoption status",
+          "url": "https://connect.unevoc.unesco.org/home/Dynamic%2BTVET%2BCountry%2BProfiles/country%3DMAR"
+        },
+        {
+          "label": "Framework Law No. 51.17 — education, training and scientific research system",
+          "url": "https://maloi.ma/fr/law/loi-cadre-education/article/2"
+        },
+        {
+          "label": "Alberta International Qualifications Assessment Service — Morocco education guide and LMD overview",
+          "url": "https://www.alberta.ca/iqas-education-guide-morocco"
+        }
+      ],
+      "contentGuidance": "Describe Morocco's university system through the LMD cycle: Licence, Master and Doctorat, while retaining distinct professional and engineering awards. The draft eight-level Moroccan CNC reference maps DEUG/DEUP/DUT to Level 5, Licence to Level 6, Master's variants and specified engineering/professional awards to Level 7, and Doctorat to Level 8. These are draft/reference mappings: ETF's 2025 case study and UNESCO-UNEVOC state that the CNC remains in the adoption phase and has not yet been enacted as an autonomous national framework. Do not market these levels as fully operational, use them for automatic foreign equivalence, or merge BTS/TVET awards with university LMD degrees. Verify current institutional recognition and programme accreditation with the competent Moroccan authorities.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Eight-level framework architecture and higher-education award map are documented in ACQF inventory/reference materials; ETF 2025 and UNESCO-UNEVOC identify the CNC as still in adoption phase and not fully enacted. LMD pathway corroborated by current higher-education system guide."
+    },
+    {
+      "country": "Mozambique",
+      "isoAlpha2": "MZ",
+      "isoAlpha3": "MOZ",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Conselho Nacional de Avaliação da Qualidade do Ensino Superior (CNAQ)",
+        "url": "https://cnaq.ac.mz/"
+      },
+      "coordinationAuthority": {
+        "name": "Ministry of Education and Culture — Directorate for Higher Education",
+        "url": "https://www.mined.gov.mz/dnesup.php"
+      },
+      "qualificationFramework": {
+        "name": "Quadro Nacional de Qualificações (QNQ) — National Qualifications Framework",
+        "source": "https://ispq.ac.mz/images/regulamentos/Decreto%2061%202022%20Cria%20o%20Quadro%20Nacional%20de%20Qualificacoes%20QNQ.pdf"
+      },
+      "languageOfInstruction": [
+        "Portuguese",
+        "Other languages according to institution and programme"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Certificado Superior 1"
+          ],
+          "frameworkLevel": "6",
+          "notes": "The QNQ higher education sub-framework lists Certificado Superior 1 at Level 6; it does not identify a generic university Diploma at this level. Keep vocational certificates in their separate sub-framework."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licenciatura Académica"
+          ],
+          "frameworkLevel": "7",
+          "notes": "The decree identifies the four-year academic Licenciatura at Level 7."
+        },
+        "extendedDegree": {
+          "officialAwards": [
+            "Licenciatura in specified fields exceeding four years and including professional practice",
+            "Diploma de Pós-Graduação"
+          ],
+          "frameworkLevel": "8"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Mestrado Académico",
+            "Mestrado Profissional",
+            "Especialista"
+          ],
+          "frameworkLevel": "9"
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doutoramento Académico",
+            "Doutoramento Profissional"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Decree No. 61/2022 establishing Mozambique's National Qualifications Framework (QNQ)",
+          "url": "https://ispq.ac.mz/images/regulamentos/Decreto%2061%202022%20Cria%20o%20Quadro%20Nacional%20de%20Qualificacoes%20QNQ.pdf"
+        },
+        {
+          "label": "CNAQ — National Qualifications Framework design manual and regulations",
+          "url": "https://mail.cnaq.ac.mz/index.php/estudante/manuais-e-regulamentos"
+        },
+        {
+          "label": "Ministry — Directorate for Higher Education",
+          "url": "https://www.mined.gov.mz/dnesup.php"
+        }
+      ],
+      "contentGuidance": "Decree 61/2022 establishes a ten-level integrated QNQ with general education, professional education and higher education sub-frameworks. In the higher education route, academic Licenciatura is Level 7; specified longer professional Licenciatura and postgraduate diploma are Level 8; academic/professional Master's and Specialist are Level 9; academic/professional Doctorate is Level 10. Do not relabel vocational certificates as university diplomas. The higher education qualification framework is also undergoing implementation/review activity; check current CNAQ programme accreditation and institutional status.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from the 2022 national decree and CNAQ's current official qualification-design resources; individual programmes and provider accreditation still require checking."
+    },
+    {
+      "country": "Namibia",
+      "isoAlpha2": "NA",
+      "isoAlpha3": "NAM",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Namibia Qualifications Authority (NQA)",
+        "url": "https://www.namqa.org/"
+      },
+      "qualificationFramework": {
+        "name": "Namibia National Qualifications Framework (NQF)",
+        "source": "https://namqa.org/wp-content/uploads/2024/07/Qualification-Types.pdf",
+        "levelRegulations": "https://namqa.org/wp-content/uploads/2024/01/REGULATIONS-NATIONAL-QUALIFICATIONS-FRAMEWORK.pdf"
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "Postgraduate Diploma"
+          ],
+          "frameworkLevels": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "notes": "Diplomas may be registered across NQF Levels 5 to 8; do not assign a single level without checking the exact qualification."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor Honours Degree",
+            "Professional Bachelor Degree",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Bachelor Honours and Professional Bachelor are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree",
+            "Professional Doctorate"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "NQA Definitions of Qualification Types on the NQF",
+          "url": "https://namqa.org/wp-content/uploads/2024/07/Qualification-Types.pdf"
+        },
+        {
+          "label": "NQA National Qualifications Framework Regulations",
+          "url": "https://namqa.org/wp-content/uploads/2024/01/REGULATIONS-NATIONAL-QUALIFICATIONS-FRAMEWORK.pdf"
+        },
+        {
+          "label": "Namibia Qualifications Authority",
+          "url": "https://www.namqa.org/"
+        }
+      ],
+      "contentGuidance": "Namibia's NQF has ten levels. Diploma awards can occur at Levels 5–8, while Bachelor's is Level 7, Honours/Professional Bachelor's Level 8, Master's Level 9 and Doctoral Level 10. Always verify the level and registration of the individual award with NQA.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from NQA's official qualification-type definitions and NQF regulations."
+    },
+    {
+      "country": "Nigeria",
+      "isoAlpha2": "NG",
+      "isoAlpha3": "NGA",
+      "status": "award-pathway-identified-levels-pending",
+      "authority": {
+        "name": "National Universities Commission (NUC)",
+        "url": "https://www.nuc.edu.ng/"
+      },
+      "qualificationFramework": {
+        "name": "National qualifications framework / NUC qualification framework functions",
+        "status": "No current official university-level award-to-national-level table verified in this pass.",
+        "source": "https://www.nuc.edu.ng/project/academic-standards-department/"
+      },
+      "languageOfInstruction": [
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "National Diploma (ND)",
+            "Higher National Diploma (HND)"
+          ],
+          "frameworkLevelStatus": "Awarding sector and institution type must be recorded; do not assume ND/HND are university academic awards."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevelStatus": "Verify programme accreditation and awarding institution with NUC."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma (PGD)",
+            "Master's Degree"
+          ],
+          "frameworkLevelStatus": "NUC coordinates postgraduate curriculum benchmarks; programme-specific rules apply."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctor of Philosophy (PhD)"
+          ],
+          "frameworkLevelStatus": "Verify programme approval and university-specific doctoral regulations."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "NUC Academic Standards and Qualification Framework Division",
+          "url": "https://www.nuc.edu.ng/project/academic-standards-department/"
+        },
+        {
+          "label": "NUC Programme Accreditation",
+          "url": "https://www.nuc.edu.ng/project/accreditation/"
+        }
+      ],
+      "supportingSources": [
+        {
+          "label": "NUC General Regulations for Postgraduate Programmes (hosted by Veritas University)",
+          "url": "https://www.veritas.edu.ng/PG/NUC%20GENERAL%20REGULATIONS%20FOR%20PG%20PROGRAMS%20Updated.pdf"
+        }
+      ],
+      "contentGuidance": "NUC sets minimum academic standards and accredits university degree programmes. Distinguish university awards from polytechnic/TVET awards such as ND and HND. Postgraduate Diploma, Master's and PhD are established university pathways, but do not assign national framework levels until a current official level table is located.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Partial. Official NUC regulator and accreditation functions confirmed; precise national qualification-level mapping remains unverified."
+    },
+    {
+      "country": "Rwanda",
+      "isoAlpha2": "RW",
+      "isoAlpha3": "RWA",
+      "status": "framework-level-extraction-pending",
+      "authority": {
+        "name": "Higher Education Council (HEC)",
+        "url": "https://www.hec.gov.rw/"
+      },
+      "qualificationFramework": {
+        "name": "Rwanda Qualifications Framework for Higher Education",
+        "source": "https://www.hec.gov.rw/fileadmin/user_upload/HEC/Publications/Laws/Ministerial_Order_N___003-MINEDUC-2021_of_20-10-2021determining_Rwanda_qualifications_framework.pdf",
+        "status": "The official Ministerial Order is listed by HEC; award-to-level details need direct extraction and validation before level claims."
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Higher education diploma award titles to be checked against the Order"
+          ],
+          "frameworkLevelStatus": "Pending extraction from official framework order."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevelStatus": "Pending extraction from official framework order."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate awards and Master's Degree"
+          ],
+          "frameworkLevelStatus": "Pending extraction from official framework order."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree / PhD"
+          ],
+          "frameworkLevelStatus": "Pending extraction from official framework order."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "HEC laws and Ministerial Order determining Rwanda Qualifications Framework",
+          "url": "https://www.hec.gov.rw/publications/laws"
+        },
+        {
+          "label": "HEC quality guidelines",
+          "url": "https://www.hec.gov.rw/quality-guidelines"
+        },
+        {
+          "label": "HEC accredited institutions",
+          "url": "https://www.hec.gov.rw/"
+        }
+      ],
+      "contentGuidance": "HEC lists a Ministerial Order determining the Rwanda Qualifications Framework for Higher Education. Keep award-level fields explicitly pending until the official Order is extracted and checked. Confirm current institutional accreditation and programme approval with HEC.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Official HEC framework order identified; detailed award and level mapping not yet extracted."
+    },
+    {
+      "country": "Senegal",
+      "isoAlpha2": "SN",
+      "isoAlpha3": "SEN",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education, Research and Innovation (MESRI), Senegal; National Authority for Quality Assurance in Higher Education (ANAQ-Sup)",
+        "url": "https://www.mesr.gouv.sn/"
+      },
+      "qualificationFramework": {
+        "name": "Higher education Licence–Master–Doctorat (LMD) degree structure; unified national qualifications framework under development",
+        "source": "https://www.dri.gouv.sn/sites/default/files/an-documents/Loi%20n%C2%B0201105%20du%2030%20mars%202011.pdf",
+        "status": "Law No. 2011-05 establishes the LMD higher-education structure. UNESCO-UNEVOC lists the unified Cadre National des Qualifications du Sénégal as planned/design, not an operational comprehensive national framework. A separate vocational qualifications framework exists; do not conflate it with the LMD degree cycle."
+      },
+      "languageOfInstruction": [
+        "French",
+        "English (programme and institution dependent)",
+        "National languages in selected teaching and support contexts"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS)",
+            "Diplôme Universitaire de Technologie (DUT)",
+            "Other institution- and sector-specific higher-education diplomas"
+          ],
+          "frameworkLevelStatus": "No unified national-framework level assigned. BTS and DUT are distinct short-cycle/technical awards; confirm awarding institution, programme authorisation and current recognition individually."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence générale",
+            "Licence professionnelle"
+          ],
+          "frameworkLevelStatus": "First LMD cycle: 180 credits over six semesters, normally three years after the Baccalauréat. No national NQF level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel",
+            "Master de recherche"
+          ],
+          "frameworkLevelStatus": "Second LMD cycle: 120 credits over four semesters after the Licence; normally two additional years. No national NQF level assigned."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "Third LMD cycle: 180 credits after the Master; normally three years under the statutory LMD architecture. No national NQF level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Senegal Law No. 2011-05 — official government publication establishing the LMD system",
+          "url": "https://www.dri.gouv.sn/sites/default/files/an-documents/Loi%20n%C2%B0201105%20du%2030%20mars%202011.pdf"
+        },
+        {
+          "label": "Senegal Official Journal — Decree No. 2026-1320 on recognition, classification and equivalence of higher-education diplomas",
+          "url": "https://www.vie-publique.sn/docs/24c16756-9aa0-4988-adea-e05be6691567/JO-7933-du-19-septembre-2026.pdf"
+        },
+        {
+          "label": "ANAQ-Sup — Licence diploma regulatory document",
+          "url": "https://anaqsup.sn/wp-content/uploads/2023/11/Decret-relatif-au-diplome-de-Licence.pdf"
+        },
+        {
+          "label": "UNESCO-UNEVOC — National Qualifications Frameworks (Senegal entry)",
+          "url": "https://connect.unevoc.unesco.org/home/National%2BQualifications%2BFrameworks"
+        },
+        {
+          "label": "African Continental Qualifications Framework — Senegal national report",
+          "url": "https://acqf.africa/resources/mapping-study/senegal-national-report/%40%40display-file/file/Senegal%20EN_ACQF%20Country%20Report_WEB.pdf"
+        }
+      ],
+      "contentGuidance": "Present Senegalese university education through the legally established LMD architecture: Licence (180 credits), Master (120 additional credits) and Doctorat (180 credits after the Master). Do not assign these awards numeric national framework levels: UNESCO-UNEVOC lists the comprehensive national qualifications framework as planned/design. BTS and DUT are distinct technical/short-cycle awards, not generic LMD university Diplomas. For recognition, verify both institutional authorisation/habilitation and programme accreditation by ANAQ-Sup or recognition through CAMES, as reflected in the September 2026 Official Journal decree. Check the exact award title and current status before publication.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. The 2011 law and official ANAQ-Sup/ministry materials establish the LMD pathways and recognition controls. UNESCO-UNEVOC identifies the comprehensive national framework as planned/design; no national numeric level mapping is assigned to LMD awards. Confirm current institutional and programme recognition."
+    },
+    {
+      "country": "Seychelles",
+      "isoAlpha2": "SC",
+      "isoAlpha3": "SYC",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Seychelles Qualifications Authority (SQA)",
+        "url": "https://www.sqa.sc/"
+      },
+      "qualificationFramework": {
+        "name": "Seychelles National Qualifications Framework (SNQF)",
+        "source": "https://sqa.sc/images/Seychelles%20National%20Qualifications%20Framework_Final_Digital.pdf",
+        "revision": "May 2024"
+      },
+      "languageOfInstruction": [
+        "English",
+        "French",
+        "Seychellois Creole (provider/programme dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "TVET Diploma"
+          ],
+          "frameworkLevel": "5",
+          "minimumCredits": 360,
+          "notes": "The SNQF map places Diploma and TVET Diploma at Level 5; do not conflate the separate TVET and academic routes."
+        },
+        "advancedDiploma": {
+          "officialAwards": [
+            "Advanced Diploma",
+            "TVET Advanced Diploma"
+          ],
+          "frameworkLevel": "6",
+          "minimumCredits": 120
+        },
+        "degree": {
+          "officialAwards": [
+            "Ordinary Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor's Degree Honours",
+            "Post-Graduate Diploma",
+            "Post-Graduate Certificate",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours, Post-Graduate Diploma and Post-Graduate Certificate are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "SQA Seychelles National Qualifications Framework, revised May 2024",
+          "url": "https://sqa.sc/images/Seychelles%20National%20Qualifications%20Framework_Final_Digital.pdf"
+        },
+        {
+          "label": "SQA National Qualifications Framework Regulations 2025",
+          "url": "https://sqa.sc/images/2025/National_Qualifications_Framework_Regulations_2025.pdf"
+        },
+        {
+          "label": "Seychelles Qualifications Authority — SNQF overview",
+          "url": "https://sqa.sc/national-qualifications-framework"
+        }
+      ],
+      "contentGuidance": "The revised SNQF has ten levels and distinct general education, TVET and tertiary education routes. The official 2024 map places Diploma at Level 5, Advanced Diploma at Level 6, Ordinary Bachelor's at Level 7, Honours/PGD/PGC at Level 8, Master's at Level 9 and Doctoral Degree at Level 10. Confirm each provider and programme's current SQA registration/accreditation; a framework level alone does not establish foreign equivalence or admission eligibility.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from the SQA-hosted revised May 2024 SNQF qualification map and official 2025 NQF Regulations."
+    },
+    {
+      "country": "South Africa",
+      "isoAlpha2": "ZA",
+      "isoAlpha3": "ZAF",
+      "status": "verified-framework",
+      "authority": {
+        "name": "South African Qualifications Authority (SAQA)",
+        "url": "https://www.saqa.org.za/"
+      },
+      "qualityAssuranceAuthorities": [
+        {
+          "name": "Council on Higher Education (CHE)",
+          "url": "https://www.che.ac.za/"
+        },
+        {
+          "name": "Quality Council for Trades and Occupations (QCTO)",
+          "url": "https://www.qcto.org.za/"
+        }
+      ],
+      "qualificationFramework": {
+        "name": "South African National Qualifications Framework (NQF)",
+        "source": "https://www.saqa.org.za/wp-content/uploads/2024/05/NQF-Booklet-Digital.pdf",
+        "note": "Use the relevant sub-framework and registered qualification record; level alone does not establish equivalence."
+      },
+      "languageOfInstruction": [
+        "English",
+        "Afrikaans",
+        "Other official languages according to institution and programme"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "Advanced Certificate"
+          ],
+          "frameworkLevel": "6",
+          "notes": "The SAQA booklet places Diploma and Advanced Certificate at NQF Level 6 in its central qualification map. Occupational and other sub-framework variants must be checked separately."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree",
+            "Advanced Diploma"
+          ],
+          "frameworkLevel": "7",
+          "notes": "The ordinary Bachelor's Degree and Advanced Diploma are Level 7. A Professional Bachelor's Degree is a distinct Level 8 award; Bachelor Honours and Postgraduate Diploma are also Level 8."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor Honours Degree",
+            "Professional Bachelor's Degree",
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Bachelor Honours, Professional Bachelor's and Postgraduate Diploma are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree",
+            "Doctoral Degree (Professional)"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "SAQA NQF Booklet (levels and sub-frameworks)",
+          "url": "https://www.saqa.org.za/wp-content/uploads/2024/05/NQF-Booklet-Digital.pdf"
+        },
+        {
+          "label": "SAQA frequently asked questions",
+          "url": "https://saqa.org.za/frequently-asked-questions/"
+        },
+        {
+          "label": "Council on Higher Education",
+          "url": "https://www.che.ac.za/"
+        }
+      ],
+      "contentGuidance": "South Africa operates three coordinated NQF sub-frameworks. Same-level qualifications are not automatically equivalent: check the registered qualification, purpose, outcomes, credits, provider and relevant quality council. Distinguish university diplomas from occupational and TVET awards.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from SAQA's official NQF booklet; award-specific verification must use SAQA's qualification records and the relevant quality council."
+    },
+    {
+      "country": "Tanzania",
+      "isoAlpha2": "TZ",
+      "isoAlpha3": "TZA",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Tanzania Commission for Universities (TCU)",
+        "url": "https://www.tcu.go.tz/"
+      },
+      "qualificationFramework": {
+        "name": "University Qualifications Framework (UQF)",
+        "source": "https://www.tcu.go.tz/sites/default/files/file_uploads/2024-01/No.%2001%28b%29%20-%20UNIVERSITY%20QUALIFICATIONS%20FRAMEWORKB%28UQF%29.pdf"
+      },
+      "languageOfInstruction": [
+        "Kiswahili",
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Ordinary Diploma"
+          ],
+          "frameworkLevel": "6",
+          "minimumVolume": "Four semesters; 240 credits (UQF framework reference)"
+        },
+        "higherDiploma": {
+          "officialAwards": [
+            "Higher Diploma"
+          ],
+          "frameworkLevel": "7",
+          "minimumVolume": "Four semesters; 240 credits (UQF framework reference)"
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor Degree"
+          ],
+          "frameworkLevel": "8",
+          "minimumVolume": "At least six semesters; 360 credits (UQF framework reference)"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Certificate",
+            "Postgraduate Diploma",
+            "Academic Master's Degree",
+            "Technical or Professional Master's Degree"
+          ],
+          "frameworkLevel": "9"
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Academic Doctorate Degree",
+            "Technical or Professional Doctorate Degree"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "TCU University Qualifications Framework",
+          "url": "https://www.tcu.go.tz/sites/default/files/file_uploads/2024-01/No.%2001%28b%29%20-%20UNIVERSITY%20QUALIFICATIONS%20FRAMEWORKB%28UQF%29.pdf"
+        },
+        {
+          "label": "Universities General Regulations",
+          "url": "https://www.tcu.go.tz/sites/default/files/file_uploads/documents/2024-02/GN%20226%20-%20UNIVERSITIES%20GENERAL%20REGULATIONS.pdf"
+        }
+      ],
+      "contentGuidance": "Use UQF award names and levels. Verify the current programme accreditation and admission requirements with TCU and the awarding university. Do not map Ordinary Diploma to a foreign qualification solely by duration.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Official TCU UQF and Universities General Regulations located."
+    },
+    {
+      "country": "Tunisia",
+      "isoAlpha2": "TN",
+      "isoAlpha3": "TUN",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESRS), Tunisia",
+        "url": "http://www.mes.tn/"
+      },
+      "qualificationFramework": {
+        "name": "Classification Nationale des Qualifications (CNQ) / National Classification of Qualifications",
+        "source": "https://www.etf.europa.eu/en/publications-and-resources/resources/national-qualifications-framework-tunisia",
+        "legalInstrument": "Decree No. 2009-2139 of 8 July 2009",
+        "implementationStatus": "Established by decree with seven levels, but UNESCO-UNEVOC and ETF describe it as in activation / not yet fully operational. Do not imply full operational implementation or automatic equivalence."
+      },
+      "languageOfInstruction": [
+        "Arabic",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS)",
+            "Diplomas from technical and vocational pathways"
+          ],
+          "frameworkLevel": "4",
+          "notes": "BTS is mapped to CNQ Level 4 in the published framework table and belongs to the technical/vocational route; do not label it a university Licence or general academic Diploma."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence / Diplôme national de Licence"
+          ],
+          "frameworkLevel": "5",
+          "notes": "The CNQ table maps Licence to Level 5. The 2022 Presidential Decree No. 2022-631 sets the current general study framework and conditions for the national Licence."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel"
+          ],
+          "frameworkLevel": "6",
+          "notes": "The CNQ table maps academic and professional Master awards to Level 6. Confirm the programme's current authorisation and admission rules."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevel": "7",
+          "notes": "The CNQ table maps Doctorat to Level 7. Doctoral access and regulations follow the applicable national doctoral rules and institution-specific programme requirements."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "European Training Foundation — National Qualifications Framework: Tunisia (2023)",
+          "url": "https://www.etf.europa.eu/en/publications-and-resources/resources/national-qualifications-framework-tunisia"
+        },
+        {
+          "label": "UNESCO-UNEVOC — Tunisia country profile and CNQ implementation status",
+          "url": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DTUN"
+        },
+        {
+          "label": "Tunisian Official Journal — Law No. 2008-19 on Higher Education",
+          "url": "https://jort.tn/view/journal-officiel/fr/2008/019/loi-2008-19/"
+        },
+        {
+          "label": "Presidential Decree No. 2022-631 — national Licence framework",
+          "url": "https://lois.tn/doc/84984?pdf=fr"
+        },
+        {
+          "label": "MESRS — official ministry portal",
+          "url": "http://www.mes.tn/"
+        }
+      ],
+      "contentGuidance": "Present Tunisia's university route using the LMD structure: Licence, Master (Mastère) and Doctorat. The seven-level CNQ was established by Decree No. 2009-2139; published mappings place Licence at Level 5, Master and Professional Master at Level 6, and Doctorat at Level 7. BTS is mapped at Level 4 but belongs to the technical/vocational route, not the university Licence cycle. Crucially, ETF and UNESCO-UNEVOC report that the CNQ remains in an activation / not fully operational stage. State this implementation caveat, avoid claims of automatic equivalence, and verify the institution and programme's current authorisation. The 2022 Presidential Decree No. 2022-631 provides the updated general framework for the national Licence.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. The 2009 CNQ decree and published level-to-award mapping are documented by ETF and UNESCO-UNEVOC; those sources also report incomplete operationalisation. Current LMD degree structure is supported by the Tunisian Official Journal and the 2022 Licence decree."
+    },
+    {
+      "country": "Uganda",
+      "isoAlpha2": "UG",
+      "isoAlpha3": "UGA",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "National Council for Higher Education (NCHE)",
+        "url": "https://unche.or.ug/"
+      },
+      "qualificationFramework": {
+        "name": "Uganda Higher Education Qualifications Framework",
+        "source": "https://unche.or.ug/the-uganda-higher-education-qualifications-framework/",
+        "publicationDate": "2026-06-24",
+        "status": "Official framework publication identified; detailed award-level extraction pending."
+      },
+      "languageOfInstruction": [
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Ordinary Diploma",
+            "Advanced/Higher Diploma"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree / PhD"
+          ],
+          "frameworkLevelStatus": "Check the newly published 2026 framework before assigning definitive levels."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "NCHE Uganda Higher Education Qualifications Framework (2026)",
+          "url": "https://unche.or.ug/the-uganda-higher-education-qualifications-framework/"
+        },
+        {
+          "label": "NCHE publications",
+          "url": "https://unche.or.ug/publications-2-2/"
+        },
+        {
+          "label": "NCHE Recognition and Equating of Qualifications",
+          "url": "https://unche.or.ug/recognition-and-equation/"
+        }
+      ],
+      "contentGuidance": "NCHE published a new higher education qualifications framework in June 2026. Earlier NCHE quality-assurance material describes award types and entry rules, but these should not be treated as definitive current level mappings until the new framework PDF is extracted and checked.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Official 2026 framework landing page located; detailed PDF and award-level table still require review."
+    },
+    {
+      "country": "Zambia",
+      "isoAlpha2": "ZM",
+      "isoAlpha3": "ZMB",
+      "status": "framework-review-pending",
+      "authority": {
+        "name": "Zambia Qualifications Authority (ZAQA)",
+        "url": "https://www.zaqa.gov.zm/"
+      },
+      "qualificationFramework": {
+        "name": "Zambia Qualifications Framework (ZQF)",
+        "source": "https://www.zaqa.gov.zm/about/",
+        "status": "Current framework has ten levels and three sub-frameworks. ZAQA's official page describes a review and proposed revisions; final implementation status of revised award map must be confirmed before assigning award levels."
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevelStatus": "ZAQA's published review describes a proposed Level 6 diploma in the Higher Education sub-framework; do not treat this as final without confirming current legal implementation."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevelStatus": "Confirm the current registered award level in ZAQA's official register."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor Honours Degree",
+            "Graduate Certificate",
+            "Graduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevelStatus": "ZAQA describes changes to postgraduate mapping in its framework review; verify which revised provisions have entered into force."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate Degree"
+          ],
+          "frameworkLevelStatus": "Confirm registered qualification and current framework descriptor with ZAQA."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "ZAQA official overview and framework review status",
+          "url": "https://www.zaqa.gov.zm/about/"
+        },
+        {
+          "label": "ZAQA official downloads and level descriptors",
+          "url": "https://web.zaqa.gov.zm/downloads"
+        },
+        {
+          "label": "ZAQA national qualifications register",
+          "url": "https://web.zaqa.gov.zm/"
+        }
+      ],
+      "contentGuidance": "A ten-level ZQF with General Education, Trades and Occupations, and Higher Education sub-frameworks is described by ZAQA. Because the Authority also describes a framework review and proposed changes, retain this record as review-pending and do not publish provisional revised level mappings as settled law.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Official framework and review information confirmed; revised award-level map implementation requires confirmation."
+    },
+    {
+      "country": "Zimbabwe",
+      "isoAlpha2": "ZW",
+      "isoAlpha3": "ZWE",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Zimbabwe Council for Higher Education (ZIMCHE)",
+        "url": "https://www.zimche.ac.zw/"
+      },
+      "qualityAssuranceAuthorities": [
+        {
+          "name": "Zimbabwe Council for Higher Education (ZIMCHE)",
+          "url": "https://www.zimche.ac.zw/"
+        },
+        {
+          "name": "Higher Education Examinations Council (HEXCO)",
+          "url": "https://www.mhtestd.gov.zw/"
+        }
+      ],
+      "qualificationFramework": {
+        "name": "Zimbabwe National Qualifications Framework (ZNQF)",
+        "source": "https://www.zimche.ac.zw/wp-content/uploads/2019/04/UNPACKING-THE-Zimbabwe-National-Qualifications-Framework.pdf",
+        "publicationYear": "2018",
+        "notes": "The ZNQF is a ten-level framework with separate general education, TVET, higher education and professional pathways."
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "5",
+          "notes": "Higher education Diploma is Level 5. National Diploma and TVET awards have their own pathway and must not be conflated with university awards."
+        },
+        "degree": {
+          "officialAwards": [
+            "General Degree"
+          ],
+          "frameworkLevel": "7",
+          "notes": "Bachelor of Technology is shown in a separate TVET/technology pathway at Level 8."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Honours Degree",
+            "Master's Degree",
+            "Postgraduate Diploma",
+            "Postgraduate Certificates"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours Degree is Level 8; Master's and Postgraduate Diploma/Certificates are Level 9 in the higher education pathway."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate"
+          ],
+          "frameworkLevel": "10",
+          "notes": "Doctor of Technology is shown separately in the TVET/technology pathway at Level 10."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "ZIMCHE — Unpacking the Zimbabwe National Qualifications Framework",
+          "url": "https://www.zimche.ac.zw/wp-content/uploads/2019/04/UNPACKING-THE-Zimbabwe-National-Qualifications-Framework.pdf"
+        },
+        {
+          "label": "ZIMCHE Qualification Assessment",
+          "url": "https://zimche.ac.zw/qualification-assessment/"
+        },
+        {
+          "label": "Zimbabwe National Qualifications Framework (ZNQF) portal",
+          "url": "https://znqf.co.zw/"
+        }
+      ],
+      "contentGuidance": "The 2018 ZNQF distinguishes higher education awards from TVET and professional pathways. Use the relevant pathway: higher education Diploma Level 5, General Degree Level 7, Honours Level 8, Master's/PGD/PGC Level 9 and Doctorate Level 10. ZIMCHE assesses individual qualifications for recognition; do not treat similarly named TVET awards as automatically equivalent.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified against ZIMCHE's official ZNQF explanatory document and official qualification assessment service."
+    }
+  ]
+}
