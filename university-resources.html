@@ -55,7 +55,7 @@
       try{
         const url=new URL(link.getAttribute('href'),window.location.href);
         const page=url.pathname.split('/').pop();
-        const isUniversityPage=/^(university-[a-z0-9-]+|global-mathematics|postgraduate-mathematics|applied-specialist-mathematics|global-university-courses|university-course-catalogue|undergraduate-accounting-finance|research-dissertation-resources|research-dissertation-advanced-notes|research-dissertation-toolkit|research-methods)\\.html$/i.test(page);
+        const isUniversityPage=/^(university-[a-z0-9-]+|global-mathematics|postgraduate-mathematics|applied-specialist-mathematics|global-university-courses|university-course-catalogue|undergraduate-accounting-finance|research-dissertation-resources|research-dissertation-advanced-notes|research-dissertation-toolkit|research-methods)\.html$/i.test(page);
         if(url.origin===window.location.origin&&isUniversityPage&&!url.searchParams.has('country')){
           url.searchParams.set('country',country);
           link.href=page+url.search+url.hash;
