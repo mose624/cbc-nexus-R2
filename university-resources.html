@@ -49,6 +49,20 @@
 <section class="ur-section" id="research"><h2>12 · Research and Dissertation Resources</h2><p>Comprehensive research and dissertation learning from diploma to doctoral level: research questions, critical literature reviews, research design, qualitative and quantitative methods, sampling, statistics, data visualisation, referencing, ethics, thesis structure and academic defence.</p><div class="ur-links"><a href="research-dissertation-resources.html">Open Comprehensive Research &amp; Dissertation Notes ↗</a><a href="research-dissertation-advanced-notes.html">Advanced Postgraduate Research Notes ↗</a><a href="research-dissertation-toolkit.html">Practical Proposal &amp; Dissertation Toolkit ↗</a><a href="research-methods.html">Six-Module Research Methods Course ↗</a></div></section>
 <section class="ur-section"><h2>Academic quality and publishing principles</h2><ul class="ur-principles"><li>Write original academic notes rather than copying university textbooks.</li><li>Follow internationally recognised subject content and learning outcomes.</li><li>Clearly distinguish undergraduate, Master's and doctoral difficulty.</li><li>Include real calculations, diagrams, worked solutions and challenging assessments.</li><li>Avoid claiming that materials are officially endorsed by a university unless they are.</li><li>Make the resources accessible regardless of the learner's country.</li></ul><div class="ur-note"><strong>Academic integrity:</strong> CBE Nexus learning materials are independent educational resources. They are not official university publications, and learners should consult their own institution's syllabus, lecturers and assessment rules.</div></section><p class="ur-back"><a href="/">← Back to CBE Nexus Home</a></p></div></div></main><script>
 (function(){
+  const country=new URLSearchParams(window.location.search).get('country');
+  if(country){
+    document.querySelectorAll('a[href]').forEach(link=>{
+      try{
+        const url=new URL(link.getAttribute('href'),window.location.href);
+        const page=url.pathname.split('/').pop();
+        const isUniversityPage=/^(university-[a-z0-9-]+|global-mathematics|postgraduate-mathematics|applied-specialist-mathematics|global-university-courses|university-course-catalogue|undergraduate-accounting-finance|research-dissertation-resources|research-dissertation-advanced-notes|research-dissertation-toolkit|research-methods)\\.html$/i.test(page);
+        if(url.origin===window.location.origin&&isUniversityPage&&!url.searchParams.has('country')){
+          url.searchParams.set('country',country);
+          link.href=page+url.search+url.hash;
+        }
+      }catch(error){}
+    });
+  }
   const input=document.getElementById('urResourceSearch');
   const clear=document.getElementById('urSearchClear');
   const status=document.getElementById('urSearchStatus');
