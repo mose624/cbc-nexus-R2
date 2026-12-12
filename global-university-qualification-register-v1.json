@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 13,
-    "verifiedRecords": 8,
+    "recordsIncluded": 14,
+    "verifiedRecords": 9,
     "provisionalRecords": 5,
-    "remaining": 183
+    "remaining": 182
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -561,6 +561,89 @@
       "contentGuidance": "HEC lists a Ministerial Order determining the Rwanda Qualifications Framework for Higher Education. Keep award-level fields explicitly pending until the official Order is extracted and checked. Confirm current institutional accreditation and programme approval with HEC.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Official HEC framework order identified; detailed award and level mapping not yet extracted."
+    },
+    {
+      "country": "Seychelles",
+      "isoAlpha2": "SC",
+      "isoAlpha3": "SYC",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Seychelles Qualifications Authority (SQA)",
+        "url": "https://www.sqa.sc/"
+      },
+      "qualificationFramework": {
+        "name": "Seychelles National Qualifications Framework (SNQF)",
+        "source": "https://sqa.sc/images/Seychelles%20National%20Qualifications%20Framework_Final_Digital.pdf",
+        "revision": "May 2024"
+      },
+      "languageOfInstruction": [
+        "English",
+        "French",
+        "Seychellois Creole (provider/programme dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "TVET Diploma"
+          ],
+          "frameworkLevel": "5",
+          "minimumCredits": 360,
+          "notes": "The SNQF map places Diploma and TVET Diploma at Level 5; do not conflate the separate TVET and academic routes."
+        },
+        "advancedDiploma": {
+          "officialAwards": [
+            "Advanced Diploma",
+            "TVET Advanced Diploma"
+          ],
+          "frameworkLevel": "6",
+          "minimumCredits": 120
+        },
+        "degree": {
+          "officialAwards": [
+            "Ordinary Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 360
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor's Degree Honours",
+            "Post-Graduate Diploma",
+            "Post-Graduate Certificate",
+            "Master's Degree"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours, Post-Graduate Diploma and Post-Graduate Certificate are Level 8; Master's is Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctoral Degree"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "SQA Seychelles National Qualifications Framework, revised May 2024",
+          "url": "https://sqa.sc/images/Seychelles%20National%20Qualifications%20Framework_Final_Digital.pdf"
+        },
+        {
+          "label": "SQA National Qualifications Framework Regulations 2025",
+          "url": "https://sqa.sc/images/2025/National_Qualifications_Framework_Regulations_2025.pdf"
+        },
+        {
+          "label": "Seychelles Qualifications Authority — SNQF overview",
+          "url": "https://sqa.sc/national-qualifications-framework"
+        }
+      ],
+      "contentGuidance": "The revised SNQF has ten levels and distinct general education, TVET and tertiary education routes. The official 2024 map places Diploma at Level 5, Advanced Diploma at Level 6, Ordinary Bachelor's at Level 7, Honours/PGD/PGC at Level 8, Master's at Level 9 and Doctoral Degree at Level 10. Confirm each provider and programme's current SQA registration/accreditation; a framework level alone does not establish foreign equivalence or admission eligibility.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from the SQA-hosted revised May 2024 SNQF qualification map and official 2025 NQF Regulations."
     },
     {
       "country": "South Africa",
