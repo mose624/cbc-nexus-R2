@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 20,
-    "verifiedRecords": 13,
+    "recordsIncluded": 21,
+    "verifiedRecords": 14,
     "provisionalRecords": 7,
-    "remaining": 176
+    "remaining": 175
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -19,6 +19,89 @@
     "Recheck authority links, regulations and framework revisions before publication."
   ],
   "countries": [
+    {
+      "country": "Algeria",
+      "isoAlpha2": "DZ",
+      "isoAlpha3": "DZA",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESRS), Algeria",
+        "url": "https://www.mesrs.dz/"
+      },
+      "qualificationFramework": {
+        "name": "Cadre National de Certification et de Qualification (CNC) / Algerian National Certification and Qualification Framework",
+        "source": "https://cnc.mesrs.dz/fr/desc-qualification",
+        "adoption": "UNESCO-UNEVOC records the Algerian framework as adopted in 2025.",
+        "status": "The MESRS CNC portal is labelled beta. The published descriptor page specifies higher-education award mappings for Levels 6–8; confirm current programme accreditation and any later framework revisions."
+      },
+      "languageOfInstruction": [
+        "Arabic",
+        "Tamazight",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma and short-cycle awards (exact award title and awarding sector must be checked)"
+          ],
+          "frameworkLevelStatus": "The published MESRS higher-education descriptor page does not establish a generic university Diploma level. Do not assign one without an exact award entry."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence (LMD)",
+            "Licence professionnelle",
+            "Master (LMD)",
+            "Ingénieur d'État",
+            "Architecte"
+          ],
+          "frameworkLevels": [
+            "6",
+            "7"
+          ],
+          "notes": "The MESRS CNC descriptor maps Licence to Level 6 and Master, State Engineer and Architect awards to Level 7. Other long-cycle professional degrees have separate entries; check the exact title."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master (LMD)",
+            "Specialist medical qualifications (award-specific)"
+          ],
+          "frameworkLevel": "7",
+          "notes": "The CNC descriptor lists Master LMD/integrated/professional at Level 7. Do not confuse specialist medical qualifications with a general postgraduate diploma."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat",
+            "Doctorat en sciences",
+            "Doctorat en milieu professionnel",
+            "Diplôme d'Études Médicales Spécialisées (DEMS) and specified medical specialist doctorates"
+          ],
+          "frameworkLevel": "8",
+          "notes": "The MESRS CNC descriptor lists doctoral and specified specialist medical awards at Level 8. The doctorate is the third LMD cycle."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESRS — CNC qualification descriptors (beta)",
+          "url": "https://cnc.mesrs.dz/fr/desc-qualification"
+        },
+        {
+          "label": "MESRS — official diploma specimens and CNC levels",
+          "url": "https://cnc.mesrs.dz/fr/specimens-diplomes"
+        },
+        {
+          "label": "Executive Decree No. 22-208 of 5 June 2022 — higher education study and diploma system",
+          "url": "https://estin.dz/decret-executif-n-22-208-du-5-dhou-el-kaada-1443-correspondant-au-5-juin-2022-fixant-le-regime-des-etudes-et-de-la-formation-en-vue-de-lobtention-des-diplomes-de-lenseignement-superieur/"
+        },
+        {
+          "label": "UNESCO-UNEVOC — National Qualifications Frameworks (Algeria entry)",
+          "url": "https://connect.unevoc.unesco.org/home/National%20Qualifications%20Frameworks"
+        }
+      ],
+      "contentGuidance": "Present Algeria's national higher-education route through Licence–Master–Doctorat (LMD), while noting the continuing existence of certain legacy awards and distinct professional/medical routes. The MESRS CNC beta descriptors map Licence to Level 6, Master and State Engineer/Architect awards to Level 7, and Doctorat plus specified specialist medical awards to Level 8. The ministry's public descriptor page lists only the relevant higher-education award groups; do not infer a generic university Diploma level or assume every programme follows the same route. Check the institution's authorisation, programme habilitation and exact diploma title before publication.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Framework adoption recorded by UNESCO-UNEVOC in 2025; current MESRS CNC beta portal provides official higher-education award descriptors for Levels 6–8 and official diploma specimens. Diploma-level assignment and full framework implementation details require further confirmation."
+    },
     {
       "country": "Angola",
       "isoAlpha2": "AO",
