@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 24,
+    "recordsIncluded": 25,
     "verifiedRecords": 14,
-    "provisionalRecords": 10,
-    "remaining": 172
+    "provisionalRecords": 11,
+    "remaining": 171
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -233,6 +233,86 @@
       "contentGuidance": "The NCQF has ten levels and three sub-frameworks: General Education, TVET and Higher Education. The award-level map includes Diploma Level 6, Bachelor's Level 7, Honours/Postgraduate Diploma Level 8, Master's Level 9 and Doctoral Level 10. Confirm individual qualification registration and credits with BQA.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from BQA's statutory NCQF Regulations, 2016 and official qualification-level table."
+    },
+    {
+      "country": "Côte d’Ivoire",
+      "isoAlpha2": "CI",
+      "isoAlpha3": "CIV",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESRS); Ministry of Technical Education, Vocational Training and Apprenticeship (METFPA); ANAQ-ESR",
+        "url": "https://enseignement.gouv.ci/"
+      },
+      "qualificationFramework": {
+        "name": "Cadre National des Certifications et Qualifications (CNCQ) — under development; separate LMD higher-education degree structure",
+        "source": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DCIV%26lang%3Dfr",
+        "status": "UNESCO-UNEVOC reports that Côte d’Ivoire does not yet have an operational comprehensive national qualifications framework. Law No. 2022-795 provides for development of the CNCQ, led by METFPA. Higher education already uses the LMD degree structure; do not assign national CNCQ levels to LMD awards before formal adoption and publication of an official mapping."
+      },
+      "languageOfInstruction": [
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS)",
+            "Diplôme Universitaire de Technologie (DUT)",
+            "Diplôme Universitaire de Technologie / Diplôme de Technicien Supérieur (award title depends on institution and programme)",
+            "Other authorised short-cycle and professional diplomas"
+          ],
+          "frameworkLevelStatus": "No confirmed national CNCQ level. BTS and other short-cycle awards are distinct from LMD Licence, Master and Doctorat. Check current homologation and official recognition register."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence",
+            "Licence professionnelle"
+          ],
+          "frameworkLevelStatus": "First LMD cycle; normally Bac+3 and 180 CECT. No national CNCQ level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel",
+            "Master de recherche"
+          ],
+          "frameworkLevelStatus": "Second LMD cycle; normally Bac+5 and 300 cumulative CECT. No national CNCQ level assigned."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "Third LMD cycle; normally Bac+8 and 480 cumulative CECT. No national CNCQ level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESRS — current higher education and diploma recognition portal",
+          "url": "https://enseignement.gouv.ci/"
+        },
+        {
+          "label": "MESRS — procedure for recognition of diplomas and official homologation requirements",
+          "url": "https://enseignement.gouv.ci/index.php/dossier/procedure-pour-la-reconnaissance-des-diplomes-17"
+        },
+        {
+          "label": "Law No. 2023-429 of 22 May 2023 on Higher Education, Research and Innovation",
+          "url": "https://esatic.ci/wp-content/uploads/2026/02/Loi-relative-a-lenseinment-superieur-a-la-recherche-et-linnovation.pdf"
+        },
+        {
+          "label": "Decree No. 2009-164 — LMD system implementation; ACQF country mapping report",
+          "url": "https://acqf.africa/resources/mapping-study/cote-divoire-country-report-fr/%40%40display-file/file/Co%CC%82te%20d%27Ivoire%20FR_ACQF%20Mapping%20Study_WEB.pdf"
+        },
+        {
+          "label": "UNESCO-UNEVOC — Côte d’Ivoire national qualifications framework status",
+          "url": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DCIV%26lang%3Dfr"
+        },
+        {
+          "label": "MESRS / ANAQ-ESR — official higher education quality and recognition portal",
+          "url": "https://inscription.mesrs-ci.net/"
+        }
+      ],
+      "contentGuidance": "Present Ivorian university awards through the LMD system: Licence, Master and Doctorat. The 2023 higher-education law states that LMD comprises three cycles and that semesters correspond to 30 CECT; the ACQF country report describes the standard cumulative architecture as 180 credits for Licence, 300 for Master and 480 for Doctorat. Do not confuse UNESCO ISCED levels 6–8 with national CNCQ levels. UNESCO-UNEVOC reports that the comprehensive CNCQ is still being developed under the 2022 TVET orientation law; therefore do not invent numeric national framework levels. BTS and other technical diplomas are separate pathways; verify current homologation, institution authorisation and programme accreditation using MESRS and ANAQ-ESR records before listing a provider as recognised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Current 2023 higher-education law confirms the LMD structure and MESRS recognition process; UNESCO-UNEVOC reports the comprehensive CNCQ remains under development. No national CNCQ award-level mapping is assigned. BTS and short-cycle recognition must be checked against the current official register."
     },
     {
       "country": "Eswatini",
