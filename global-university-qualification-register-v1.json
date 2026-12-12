@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 12,
-    "verifiedRecords": 7,
+    "recordsIncluded": 13,
+    "verifiedRecords": 8,
     "provisionalRecords": 5,
-    "remaining": 184
+    "remaining": 183
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -840,6 +840,85 @@
       "contentGuidance": "A ten-level ZQF with General Education, Trades and Occupations, and Higher Education sub-frameworks is described by ZAQA. Because the Authority also describes a framework review and proposed changes, retain this record as review-pending and do not publish provisional revised level mappings as settled law.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Official framework and review information confirmed; revised award-level map implementation requires confirmation."
+    },
+    {
+      "country": "Zimbabwe",
+      "isoAlpha2": "ZW",
+      "isoAlpha3": "ZWE",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Zimbabwe Council for Higher Education (ZIMCHE)",
+        "url": "https://www.zimche.ac.zw/"
+      },
+      "qualityAssuranceAuthorities": [
+        {
+          "name": "Zimbabwe Council for Higher Education (ZIMCHE)",
+          "url": "https://www.zimche.ac.zw/"
+        },
+        {
+          "name": "Higher Education Examinations Council (HEXCO)",
+          "url": "https://www.mhtestd.gov.zw/"
+        }
+      ],
+      "qualificationFramework": {
+        "name": "Zimbabwe National Qualifications Framework (ZNQF)",
+        "source": "https://www.zimche.ac.zw/wp-content/uploads/2019/04/UNPACKING-THE-Zimbabwe-National-Qualifications-Framework.pdf",
+        "publicationYear": "2018",
+        "notes": "The ZNQF is a ten-level framework with separate general education, TVET, higher education and professional pathways."
+      },
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "5",
+          "notes": "Higher education Diploma is Level 5. National Diploma and TVET awards have their own pathway and must not be conflated with university awards."
+        },
+        "degree": {
+          "officialAwards": [
+            "General Degree"
+          ],
+          "frameworkLevel": "7",
+          "notes": "Bachelor of Technology is shown in a separate TVET/technology pathway at Level 8."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Honours Degree",
+            "Master's Degree",
+            "Postgraduate Diploma",
+            "Postgraduate Certificates"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Honours Degree is Level 8; Master's and Postgraduate Diploma/Certificates are Level 9 in the higher education pathway."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate"
+          ],
+          "frameworkLevel": "10",
+          "notes": "Doctor of Technology is shown separately in the TVET/technology pathway at Level 10."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "ZIMCHE — Unpacking the Zimbabwe National Qualifications Framework",
+          "url": "https://www.zimche.ac.zw/wp-content/uploads/2019/04/UNPACKING-THE-Zimbabwe-National-Qualifications-Framework.pdf"
+        },
+        {
+          "label": "ZIMCHE Qualification Assessment",
+          "url": "https://zimche.ac.zw/qualification-assessment/"
+        },
+        {
+          "label": "Zimbabwe National Qualifications Framework (ZNQF) portal",
+          "url": "https://znqf.co.zw/"
+        }
+      ],
+      "contentGuidance": "The 2018 ZNQF distinguishes higher education awards from TVET and professional pathways. Use the relevant pathway: higher education Diploma Level 5, General Degree Level 7, Honours Level 8, Master's/PGD/PGC Level 9 and Doctorate Level 10. ZIMCHE assesses individual qualifications for recognition; do not treat similarly named TVET awards as automatically equivalent.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified against ZIMCHE's official ZNQF explanatory document and official qualification assessment service."
     }
   ]
 }
