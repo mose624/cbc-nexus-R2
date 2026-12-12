@@ -93,7 +93,7 @@
           if(item.contentGuidance){const note=document.createElement('p');note.textContent=item.contentGuidance;note.style.cssText='font-size:.88rem;color:#36536f';card.appendChild(note);}
           const sources=document.createElement('div');sources.style.cssText='display:flex;flex-wrap:wrap;gap:8px';
           const links=[...(item.officialSources||[])];if(item.authority&&item.authority.url)links.unshift({label:'Regulator website',url:item.authority.url});
-          links.slice(0,5).forEach(source=>{if(!source.url||!/^https:\/\/\//i.test(source.url))return;const a=document.createElement('a');a.href=source.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=source.label||'Official source';a.style.cssText='color:#0754a3;font-weight:800';sources.appendChild(a);});
+          links.slice(0,5).forEach(source=>{if(!source.url||String(source.url).indexOf('https://')!==0)return;const a=document.createElement('a');a.href=source.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=source.label||'Official source';a.style.cssText='color:#0754a3;font-weight:800';sources.appendChild(a);});
           card.appendChild(sources);
           const reviewed=document.createElement('p');reviewed.textContent='Last reviewed: '+(item.lastVerified||'Not recorded');reviewed.style.cssText='font-size:.78rem;color:#647487;margin-bottom:0';card.appendChild(reviewed);
           list.appendChild(card);
