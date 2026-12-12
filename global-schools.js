@@ -297,6 +297,7 @@ function renderCountry(){
   {icon:"⚗",tone:"green",title:"Chemistry Notes",desc:"Free chemistry notes, worked calculations and revision questions",type:"subject-notes",subject:"Chemistry"},
   {icon:"🧬",tone:"purple",title:"Biology Notes",desc:"Free biology notes, labelled diagrams and practice questions",type:"subject-notes",subject:"Biology"},
   {icon:"⚛",tone:"blue",title:"Physics Notes",desc:"Free physics notes, diagrams and worked calculations",type:"subject-notes",subject:"Physics"},
+  {icon:"🎓",tone:"gold",title:"University Notes",desc:"Open existing Diploma, Degree, Master’s and PhD notes",type:"university-notes"},
   {icon:"▤",tone:"gold",title:"Past Papers",desc:"Past examination papers and revision resources",type:"past-papers"},
   {icon:"☑",tone:"red",title:"Mock Exams",desc:"Practise with examination-style tasks",type:"mock-exams"},
   {icon:"⚡",tone:"blue",title:"Interactive Quizzes",desc:"Free country-selected quizzes, self-check questions and explanations",type:"quizzes"},
@@ -310,6 +311,7 @@ function renderCountry(){
  resourceItems.forEach(item=>{
   const card=node("a","gs-learning-card");
   card.href=item.type==="subject-notes"?"/country-online-notes.html?country="+countryQuery+"&subject="+encodeURIComponent(item.subject):
+   item.type==="university-notes"?"/university-resources.html?country="+countryQuery+"#subject-hubs":
    item.type==="practicals"?"/country-practical-skills.html?country="+encodeURIComponent(countryQuery):
    item.type==="quizzes"?"/interactive-questions.html?country="+countryQuery:
    item.type==="scholarships"?"/scholarships-opportunities.html?country="+countryQuery:
