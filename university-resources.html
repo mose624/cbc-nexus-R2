@@ -103,6 +103,19 @@
       })
       .catch(()=>{registerRoot.textContent='Country qualification data is temporarily unavailable. The university subject notes and study-level links remain available below.';});
   }
+  if(country){
+    document.querySelectorAll('a[href]').forEach(link=>{
+      try{
+        const url=new URL(link.getAttribute('href'),window.location.href);
+        const page=url.pathname.split('/').pop();
+        const isUniversityPage=/^(university-[a-z0-9-]+|global-mathematics|postgraduate-mathematics|applied-specialist-mathematics)\\.html$/i.test(page);
+        if(url.origin===window.location.origin&&isUniversityPage&&!url.searchParams.has('country')){
+          url.searchParams.set('country',country);
+          link.href=page+url.search+url.hash;
+        }
+      }catch(error){}
+    });
+  }
   const input=document.getElementById('urResourceSearch');
   const clear=document.getElementById('urSearchClear');
   const status=document.getElementById('urSearchStatus');
