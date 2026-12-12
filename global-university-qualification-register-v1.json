@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 3,
-    "verifiedRecords": 2,
-    "provisionalRecords": 1,
-    "remaining": 193
+    "recordsIncluded": 5,
+    "verifiedRecords": 3,
+    "provisionalRecords": 2,
+    "remaining": 191
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -229,6 +229,146 @@
       "contentGuidance": "NCHE published a new higher education qualifications framework in June 2026. Earlier NCHE quality-assurance material describes award types and entry rules, but these should not be treated as definitive current level mappings until the new framework PDF is extracted and checked.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Provisional. Official 2026 framework landing page located; detailed PDF and award-level table still require review."
+    },
+    {
+      "country": "Ghana",
+      "isoAlpha2": "GH",
+      "isoAlpha3": "GHA",
+      "status": "framework-map-secondary-evidence",
+      "authority": {
+        "name": "Ghana Tertiary Education Commission (GTEC)",
+        "url": "https://gtec.edu.gh/"
+      },
+      "accreditation": {
+        "name": "GTEC accredited institutions and programmes",
+        "url": "https://www.gtec.edu.gh/download/file/GHANA%20TERTIARY%20EDUCATION%20COMMISSION%20CURRENT%20INSTITUTIONS%20.pdf"
+      },
+      "qualificationFramework": {
+        "name": "Ghana Qualifications Framework (GhNQF)",
+        "source": "https://acqf.africa/capacity-development-programme/webinars/ghana-develops-ecosystem-comprehensive-nqf-rpl-cats/ppt_for-ghana-higher-education-conference_6nov-2024_ecosystem-nqf-rpl-cats_acqf-ghana-tertiary-educ-conf-2024_day-1_eduarda-castel-branco.pdf",
+        "evidenceType": "ACQF presentation describing the GTEC-linked GhNQF qualification map; confirm final national framework instrument before legal equivalence claims."
+      },
+      "languageOfInstruction": [
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Tertiary Diploma"
+          ],
+          "frameworkLevel": "6"
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree",
+            "Bachelor of Technology"
+          ],
+          "frameworkLevel": "7"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master's Degree",
+            "Master of Technology"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ]
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate Degree"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "GTEC official website",
+          "url": "https://gtec.edu.gh/"
+        },
+        {
+          "label": "GTEC active accreditation institutions list",
+          "url": "https://www.gtec.edu.gh/download/file/GHANA%20TERTIARY%20EDUCATION%20COMMISSION%20CURRENT%20INSTITUTIONS%20.pdf"
+        },
+        {
+          "label": "GTEC Credential Evaluation Service",
+          "url": "https://cems.gtec.edu.gh/"
+        },
+        {
+          "label": "ACQF presentation showing GhNQF map",
+          "url": "https://acqf.africa/capacity-development-programme/webinars/ghana-develops-ecosystem-comprehensive-nqf-rpl-cats/ppt_for-ghana-higher-education-conference_6nov-2024_ecosystem-nqf-rpl-cats_acqf-ghana-tertiary-educ-conf-2024_day-1_eduarda-castel-branco.pdf"
+        }
+      ],
+      "contentGuidance": "GTEC is the tertiary regulator and evaluates local and foreign credentials. The published GhNQF map identifies diploma at level 6, bachelor's at level 7, postgraduate diploma at level 8, master's at level 9 and doctorate at level 10. Because the level map located is an ACQF conference presentation, use it as supporting evidence and avoid definitive legal equivalence language until the final national instrument is confirmed.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional-to-strong: official regulator and accreditation records located; level mapping sourced from ACQF-hosted presentation, final legal framework instrument to be confirmed."
+    },
+    {
+      "country": "Nigeria",
+      "isoAlpha2": "NG",
+      "isoAlpha3": "NGA",
+      "status": "award-pathway-identified-levels-pending",
+      "authority": {
+        "name": "National Universities Commission (NUC)",
+        "url": "https://www.nuc.edu.ng/"
+      },
+      "qualificationFramework": {
+        "name": "National qualifications framework / NUC qualification framework functions",
+        "status": "No current official university-level award-to-national-level table verified in this pass."
+      },
+      "languageOfInstruction": [
+        "English"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "National Diploma (ND)",
+            "Higher National Diploma (HND)"
+          ],
+          "frameworkLevelStatus": "Awarding sector and institution type must be recorded; do not assume ND/HND are university academic awards."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevelStatus": "Verify programme accreditation and awarding institution with NUC."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma (PGD)",
+            "Master's Degree"
+          ],
+          "frameworkLevelStatus": "NUC coordinates postgraduate curriculum benchmarks; programme-specific rules apply."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctor of Philosophy (PhD)"
+          ],
+          "frameworkLevelStatus": "Verify programme approval and university-specific doctoral regulations."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "NUC Academic Standards and Qualification Framework Division",
+          "url": "https://www.nuc.edu.ng/project/academic-standards-department/"
+        },
+        {
+          "label": "NUC Programme Accreditation",
+          "url": "https://www.nuc.edu.ng/project/accreditation/"
+        }
+      ],
+      "supportingSources": [
+        {
+          "label": "NUC General Regulations for Postgraduate Programmes (hosted by Veritas University)",
+          "url": "https://www.veritas.edu.ng/PG/NUC%20GENERAL%20REGULATIONS%20FOR%20PG%20PROGRAMS%20Updated.pdf"
+        }
+      ],
+      "contentGuidance": "NUC sets minimum academic standards and accredits university degree programmes. Distinguish university awards from polytechnic/TVET awards such as ND and HND. Postgraduate Diploma, Master's and PhD are established university pathways, but do not assign national framework levels until a current official level table is located.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Partial. Official NUC regulator and accreditation functions confirmed; precise national qualification-level mapping remains unverified."
     }
   ]
 }
