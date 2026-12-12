@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 18,
+    "recordsIncluded": 19,
     "verifiedRecords": 13,
-    "provisionalRecords": 5,
-    "remaining": 178
+    "provisionalRecords": 6,
+    "remaining": 177
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -213,6 +213,79 @@
       "contentGuidance": "The ESQF has ten levels, with Levels 1–7 covering undergraduate and earlier qualifications and Levels 8–10 postgraduate awards. The official framework diagram lists Diploma Level 5, Bachelor's Level 7, Honours/PGD/PGC Level 8, Master's Level 9 and Doctoral Level 10. Verify the specific award registration with ESHEC.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from the official ESHEC-hosted ESQF document; confirm award-specific registration and exact diploma designator."
+    },
+    {
+      "country": "Ethiopia",
+      "isoAlpha2": "ET",
+      "isoAlpha3": "ETH",
+      "status": "framework-level-extraction-pending",
+      "authority": {
+        "name": "Education and Training Authority (ETA), Ethiopia",
+        "url": "https://neta.gov.et/"
+      },
+      "qualificationFramework": {
+        "name": "Ethiopian Education and Training Qualifications Framework (EETQF / ENQF)",
+        "source": "https://justice.gov.et/en/law/council-of-ministers-regulation-number-561-2024-of-the-ethiopian-education-and-training-qualifications-framework/",
+        "relatedCurrentRegulation": "https://justice.gov.et/en/law/regulation-no-561-2025-council-of-ministers-regulation-on-the-ethiopian-qualifications-framework-for-education-and/"
+      },
+      "languageOfInstruction": [
+        "Amharic",
+        "English",
+        "Other languages according to institution and programme"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma",
+            "Advanced Diploma"
+          ],
+          "frameworkLevelStatus": "Do not assign a definitive current level until the annex of the latest in-force regulation is checked. The 2024 framework text shows Diploma and Advanced Diploma in separate levels; confirm current mapping."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor of Arts Degree",
+            "Bachelor of Science Degree",
+            "Bachelor of Law and related awards",
+            "Doctor of Medicine / Doctor of Veterinary Medicine"
+          ],
+          "frameworkLevelStatus": "Historical/2024 framework table maps listed Bachelor's and professional degrees to Level 6; verify against the current 2025 regulation before publication as a definitive level."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Diploma",
+            "Master of Arts / Master of Science and related awards",
+            "MPhil"
+          ],
+          "frameworkLevelStatus": "Historical/2024 framework table maps Master's and related awards to Level 7; current regulation annex verification pending."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctor of Philosophy (PhD) and related doctoral awards"
+          ],
+          "frameworkLevelStatus": "Historical/2024 framework table maps PhD to Level 8; current regulation annex verification pending."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Ministry of Justice — Council of Ministers Regulation No. 561/2024",
+          "url": "https://justice.gov.et/en/law/council-of-ministers-regulation-number-561-2024-of-the-ethiopian-education-and-training-qualifications-framework/"
+        },
+        {
+          "label": "Ministry of Justice — related Regulation No. 561/2025",
+          "url": "https://justice.gov.et/en/law/regulation-no-561-2025-council-of-ministers-regulation-on-the-ethiopian-qualifications-framework-for-education-and/"
+        },
+        {
+          "label": "Federal Negarit Gazette — framework qualification-level table",
+          "url": "https://laws.moj.gov.et/registries/view/2929/am#page=1"
+        },
+        {
+          "label": "Education and Training Authority — accreditation and qualification authentication",
+          "url": "https://neta.gov.et/"
+        }
+      ],
+      "contentGuidance": "Ethiopia's framework links general education, TVET and higher education. The Ministry of Justice lists Regulation No. 561/2024 and a related in-force Regulation No. 561/2025. The Gazette text available for the 2024 framework shows a qualification map including Diploma, Advanced Diploma, Bachelor's/professional degrees, Master's/MPhil and PhD, but the current 2025 regulation's annex must be extracted and reconciled before definitive level labels are published. Distinguish university awards from TVET awards and confirm institutional/programme recognition with the Education and Training Authority.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Official Ministry of Justice framework regulations and Gazette text located, but a subsequent in-force 2025 regulation is listed; current award-to-level mapping requires annex extraction and legal reconciliation."
     },
     {
       "country": "Ghana",
