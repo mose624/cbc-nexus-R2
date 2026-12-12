@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 17,
-    "verifiedRecords": 12,
+    "recordsIncluded": 18,
+    "verifiedRecords": 13,
     "provisionalRecords": 5,
-    "remaining": 179
+    "remaining": 178
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -19,6 +19,74 @@
     "Recheck authority links, regulations and framework revisions before publication."
   ],
   "countries": [
+    {
+      "country": "Angola",
+      "isoAlpha2": "AO",
+      "isoAlpha3": "AGO",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Instituto Nacional de Qualificações (INQ), Angola",
+        "url": "https://inq.gov.ao/en/services/national-qualifications-framework"
+      },
+      "qualificationFramework": {
+        "name": "Quadro Nacional de Qualificações (QNQ) / National Qualifications Framework",
+        "source": "https://angolex.com/paginas/decreto-presidencial/regime-juridico-do-sistema-nacional-de-qualificacoes-210a-22a.html",
+        "legalInstrument": "Presidential Decree 210/22 of 23 July 2022"
+      },
+      "languageOfInstruction": [
+        "Portuguese"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Short-course diplomas and specialised higher-education diplomas (award-specific)"
+          ],
+          "frameworkLevelStatus": "Do not assign a generic university Diploma level: the QNQ annex places Levels 1–6 in non-tertiary qualifications; check the exact award and register entry."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bacharelato",
+            "Licenciatura"
+          ],
+          "frameworkLevels": [
+            "7",
+            "8"
+          ],
+          "notes": "The QNQ annex maps Bacharelato to Level 7 and Licenciatura to Level 8."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Mestrado"
+          ],
+          "frameworkLevel": "9",
+          "notes": "The QNQ annex maps Master's to Level 9. Professional specialisation is a distinct postgraduate route; verify its registered level."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doutoramento"
+          ],
+          "frameworkLevel": "10",
+          "notes": "The QNQ annex maps Doctorate to Level 10."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "National Qualifications Institute — National Qualifications Framework",
+          "url": "https://p23.juizi.com/inq.gov.ao/en/services/national-qualifications-framework"
+        },
+        {
+          "label": "Presidential Decree 210/22 — National Qualifications System and QNQ",
+          "url": "https://angolex.com/paginas/decreto-presidencial/regime-juridico-do-sistema-nacional-de-qualificacoes-210a-22a.html"
+        },
+        {
+          "label": "Presidential Decree 257/25 — Academic degrees and titles in higher education",
+          "url": "https://www.angolex.com/paginas/decreto-presidencial/regulamento-de-atribuicao-de-graus-e-titulos-academicos-no-ensino-superior-257a-25a.html"
+        }
+      ],
+      "contentGuidance": "Angola's ten-level QNQ has non-tertiary Levels 1–6 and higher-education Levels 7–10. Its annex maps Bacharelato to Level 7, Licenciatura to Level 8, Mestrado to Level 9 and Doutoramento to Level 10. Do not present a generic university Diploma as a Level 6 award: confirm the exact short-course or specialised diploma in the applicable register and regulations. Higher-education award rules were further regulated by Presidential Decree 257/25; verify current programme approval and institution status.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified framework structure and academic award-level mapping from the National Qualifications Institute's official framework page and Presidential Decree 210/22; 2025 academic-degree regulation also identified. Exact diploma titles and registrations require award-level verification."
+    },
     {
       "country": "Botswana",
       "isoAlpha2": "BW",
