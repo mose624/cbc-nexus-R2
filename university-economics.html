@@ -241,4 +241,24 @@
 <div class="note"><strong>Capstone assignment:</strong> Select a current economic issue and prepare a 3,000-word research paper. Include a clear research question, literature review, theoretical framework, descriptive evidence, empirical or comparative method, limitations, distributional implications, policy alternatives and conclusion. Include an appendix with variable definitions or worked calculations. Cite data and scholarship consistently.</div>
 </section>
 
-</main></body></html>
+</main><script>
+(function(){
+  const params=new URLSearchParams(window.location.search);
+  const country=params.get('country');
+  if(!country)return;
+  const label=country.replace(/[-_]+/g,' ').replace(/\\b\\w/g,c=>c.toUpperCase());
+  const main=document.querySelector('main');
+  if(!main||document.getElementById('urCountryStudyContext'))return;
+  const box=document.createElement('aside');
+  box.id='urCountryStudyContext';
+  box.style.cssText='margin:14px auto;padding:14px 16px;max-width:1100px;border:1px solid #b8cce0;border-radius:10px;background:#f3f8fd;color:#183b5b';
+  const strong=document.createElement('strong');strong.textContent='Country study context: '+label;box.appendChild(strong);
+  const p=document.createElement('p');p.textContent='You opened this subject pathway from the '+label+' country dashboard. These are independent academic learning notes, not a confirmation of national accreditation, credit transfer or admission eligibility.';p.style.margin='6px 0';box.appendChild(p);
+  const link=document.createElement('a');link.href='university-resources.html?country='+encodeURIComponent(country)+'#qualification-frameworks';link.textContent='View '+label+' qualification framework information';link.style.fontWeight='700';box.appendChild(link);
+  main.insertBefore(box,main.firstChild);
+  document.querySelectorAll('a[href]').forEach(a=>{
+    try{const u=new URL(a.getAttribute('href'),window.location.href);if(u.origin===window.location.origin&&u.pathname.endsWith('university-resources.html')&&!u.searchParams.has('country')){u.searchParams.set('country',country);a.href=u.pathname.split('/').pop()+u.search+u.hash;}}catch(e){}
+  });
+})();
+</script>
+</body></html>
