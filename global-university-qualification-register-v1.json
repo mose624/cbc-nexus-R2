@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 25,
+    "recordsIncluded": 26,
     "verifiedRecords": 14,
-    "provisionalRecords": 11,
-    "remaining": 171
+    "provisionalRecords": 12,
+    "remaining": 170
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -233,6 +233,78 @@
       "contentGuidance": "The NCQF has ten levels and three sub-frameworks: General Education, TVET and Higher Education. The award-level map includes Diploma Level 6, Bachelor's Level 7, Honours/Postgraduate Diploma Level 8, Master's Level 9 and Doctoral Level 10. Confirm individual qualification registration and credits with BQA.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from BQA's statutory NCQF Regulations, 2016 and official qualification-level table."
+    },
+    {
+      "country": "Burkina Faso",
+      "isoAlpha2": "BF",
+      "isoAlpha3": "BFA",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education, Research and Innovation (MESRI), Burkina Faso",
+        "url": "https://www.mesrsi.gov.bf/"
+      },
+      "qualificationFramework": {
+        "name": "Licence–Master–Doctorat (LMD) higher-education degree structure; no confirmed operational comprehensive national qualifications framework mapping in the reviewed sources",
+        "source": "https://www.mesrsi.gov.bf/ressources/documents?cHash=80227297318f0ced4d2e406229f34604&tx_news_pi1%5BoverwriteDemand%5D%5Bcategories%5D=12",
+        "status": "The official ministry publishes national study regulations for Licence and Master (Orders 2025-244 and 2025-245, effective from the 2025–2026 academic year). UNESCO IESALC's higher-education policy observatory identifies the national ministry and higher-education legislation but does not identify a national external quality-assurance agency. No verified comprehensive national qualification-level mapping for LMD awards was established from the sources reviewed; do not assign numeric NQF levels."
+      },
+      "languageOfInstruction": [
+        "French",
+        "National languages in selected teaching contexts",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS) and other technical/professional diplomas where authorised"
+          ],
+          "frameworkLevelStatus": "No verified national higher-education framework level assigned. Confirm the exact award, awarding institution and current authorisation; do not present every technical diploma as a university degree."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence"
+          ],
+          "frameworkLevelStatus": "First LMD grade; six semesters and 180 credits under the national Licence study regulation. No numeric national NQF level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel / Master de recherche (where authorised under the applicable programme)"
+          ],
+          "frameworkLevelStatus": "Second LMD grade. The ministry issued a revised general Master study regulation in Order No. 2025-245; confirm programme-specific duration, credit requirements and authorisation from the official regulation and institution."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "Third LMD cycle. Doctoral affiliation and school requirements are regulated separately; no verified national NQF level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MESRI — official documents and current legal texts, including Orders 2025-244 and 2025-245",
+          "url": "https://www.mesrsi.gov.bf/ressources/documents?cHash=80227297318f0ced4d2e406229f34604&tx_news_pi1%5BoverwriteDemand%5D%5Bcategories%5D=12"
+        },
+        {
+          "label": "MESRI — May 2026 clarification on implementation of Licence and Master study regulations",
+          "url": "https://www.mesrsi.gov.bf/informations/actualites/details?cHash=68dd97956ff525b47ebaf13bb87dfa94&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1551"
+        },
+        {
+          "label": "MESRI — 2019 Licence study regulation (180 credits, six semesters)",
+          "url": "https://www.mesrsi.gov.bf/fileadmin/user_upload/storage/images/Arrete_n__2019-073_MESRSI_SG_DGESup_portant_regime_general_des_etudes_du_diplome_de_Licence_dans_les_Instituts_prives_et_publiques.pdf"
+        },
+        {
+          "label": "UNESCO IESALC — Higher Education Policy Observatory: Burkina Faso",
+          "url": "https://hepo.iesalc.unesco.org/pc/policy/countrygraph/cp/BFA/"
+        },
+        {
+          "label": "MESRI — 2026 warning on unauthorised institutions issuing academic titles",
+          "url": "https://www.mesrsi.gov.bf/"
+        }
+      ],
+      "contentGuidance": "Describe Burkina Faso's university route through the LMD system. The official Licence regulation specifies six semesters of 30 credits, totalling 180 credits. The ministry's 2025 Orders 2025-244 and 2025-245 establish updated general study regimes for Licence and Master in public and private higher-education institutions, effective from the 2025–2026 academic year; a May 2026 ministry notice clarifies a limited moratorium on selected curriculum requirements. The Doctorat is a separate third-cycle award with doctoral-school affiliation rules. Do not invent national framework levels or treat UNESCO ISCED categories as national qualification levels. UNESCO IESALC's policy observatory does not identify a national higher-education QA agency in the reviewed profile. Verify MESRI authorisation of the institution and exact programme before describing a provider or qualification as officially recognised.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Current MESRI legal texts confirm the LMD Licence and Master regulatory regimes and official Licence credit structure. No verified comprehensive national qualification-level mapping was identified. External QA agency status requires ongoing confirmation; ministry authorisation is central to recognition."
     },
     {
       "country": "Côte d’Ivoire",
