@@ -67,7 +67,7 @@
       .then(response=>{if(!response.ok)throw new Error('Register unavailable');return response.json();})
       .then(register=>{
         const records=Array.isArray(register.countries)?register.countries:[];
-        const normalise=value=>String(value||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+        const normalise=value=>String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
         const requested=country||new URLSearchParams(window.location.search).get('country')||'';
         const match=records.find(item=>normalise(item.country)===normalise(requested)||normalise(item.isoAlpha2)===normalise(requested)||normalise(item.isoAlpha3)===normalise(requested));
         const shown=match?[match]:records;
@@ -93,7 +93,7 @@
           if(item.contentGuidance){const note=document.createElement('p');note.textContent=item.contentGuidance;note.style.cssText='font-size:.88rem;color:#36536f';card.appendChild(note);}
           const sources=document.createElement('div');sources.style.cssText='display:flex;flex-wrap:wrap;gap:8px';
           const links=[...(item.officialSources||[])];if(item.authority&&item.authority.url)links.unshift({label:'Regulator website',url:item.authority.url});
-          links.slice(0,5).forEach(source=>{if(!source.url||!/^https:\\/\\//i.test(source.url))return;const a=document.createElement('a');a.href=source.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=source.label||'Official source';a.style.cssText='color:#0754a3;font-weight:800';sources.appendChild(a);});
+          links.slice(0,5).forEach(source=>{if(!source.url||!/^https:\/\/\//i.test(source.url))return;const a=document.createElement('a');a.href=source.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=source.label||'Official source';a.style.cssText='color:#0754a3;font-weight:800';sources.appendChild(a);});
           card.appendChild(sources);
           const reviewed=document.createElement('p');reviewed.textContent='Last reviewed: '+(item.lastVerified||'Not recorded');reviewed.style.cssText='font-size:.78rem;color:#647487;margin-bottom:0';card.appendChild(reviewed);
           list.appendChild(card);
