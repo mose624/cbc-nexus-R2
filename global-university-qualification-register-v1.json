@@ -474,15 +474,13 @@
             "Bachelor's Degree",
             "Advanced Diploma"
           ],
-          "frameworkLevels": [
-            "7",
-            "8"
-          ],
-          "notes": "The booklet's central map lists Bachelor's Degree at Levels 7 and 8 depending on qualification type; verify the specific registered qualification. Advanced Diploma is Level 7."
+          "frameworkLevel": "7",
+          "notes": "The ordinary Bachelor's Degree and Advanced Diploma are Level 7. A Professional Bachelor's Degree is a distinct Level 8 award; Bachelor Honours and Postgraduate Diploma are also Level 8."
         },
         "postgraduate": {
           "officialAwards": [
             "Bachelor Honours Degree",
+            "Professional Bachelor's Degree",
             "Postgraduate Diploma",
             "Master's Degree"
           ],
@@ -490,7 +488,7 @@
             "8",
             "9"
           ],
-          "notes": "Honours and postgraduate diploma are Level 8; Master's is Level 9. Professional awards may have separate designators."
+          "notes": "Bachelor Honours, Professional Bachelor's and Postgraduate Diploma are Level 8; Master's is Level 9."
         },
         "doctorate": {
           "officialAwards": [
