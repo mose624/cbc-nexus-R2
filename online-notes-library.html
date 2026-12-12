@@ -39,6 +39,8 @@ body{background:#f3f7fb;color:#172033}.library{max-width:1120px;margin:34px auto
 <script>
 (function(){
 const host=document.getElementById("notes"),fields=["fCurriculum","fCountry","fLevel","fSubject","fSearch"];let rows=[];
+const params=new URLSearchParams(window.location.search);
+["curriculum","country","level","subject","search"].forEach((key,index)=>{const value=params.get(key);if(value){const field=document.getElementById(fields[index]);if(field)field.value=value;}});
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function render(){
  const values=fields.map(id=>document.getElementById(id).value.trim().toLowerCase());
