@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 14,
-    "verifiedRecords": 9,
+    "recordsIncluded": 15,
+    "verifiedRecords": 10,
     "provisionalRecords": 5,
-    "remaining": 182
+    "remaining": 181
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -364,6 +364,77 @@
       "contentGuidance": "The revised LQF is a ten-level integrated framework. Academic/professional degrees occupy Levels 7–10 and diplomas Levels 6–8; the exact level depends on the registered award. Use CHE's LQF portal and LQMIS to verify individual qualifications and accredited programmes.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from CHE's Cabinet-approved Revised Lesotho Qualifications Framework and official LQF portal."
+    },
+    {
+      "country": "Mauritius",
+      "isoAlpha2": "MU",
+      "isoAlpha3": "MUS",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Mauritius Qualifications Authority (MQA)",
+        "url": "https://mqa.govmu.org/mqa/?page_id=1460"
+      },
+      "qualificationFramework": {
+        "name": "Mauritius National Qualifications Framework (NQF)",
+        "source": "https://mqa.govmu.org/mqa/wp-content/uploads/2022/11/Guidelines-for-Development-of-National-Qualifications.pdf",
+        "levelsSource": "https://mqa.govmu.org/mqa/?page_id=3291"
+      },
+      "languageOfInstruction": [
+        "English",
+        "French",
+        "Other languages according to institution and programme"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "6",
+          "notes": "This is the tertiary education Diploma pathway. National Diploma Level 6 is separately identified under TVET."
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor (Ordinary Degree)"
+          ],
+          "frameworkLevel": "7"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Bachelor Degree with Honours",
+            "Master's Degree",
+            "Post-Graduate Diploma",
+            "Post-Graduate Certificate"
+          ],
+          "frameworkLevels": [
+            "8",
+            "9"
+          ],
+          "notes": "Bachelor with Honours is Level 8; Master's and postgraduate certificates/diplomas are Level 9."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorate"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "MQA Guidelines for Development of National Qualifications — Annex I framework map",
+          "url": "https://mqa.govmu.org/mqa/wp-content/uploads/2022/11/Guidelines-for-Development-of-National-Qualifications.pdf"
+        },
+        {
+          "label": "MQA National Qualifications Framework level descriptors",
+          "url": "https://mqa.govmu.org/mqa/?page_id=3291"
+        },
+        {
+          "label": "Mauritius Qualifications Authority — mandate and role",
+          "url": "https://mqa.govmu.org/mqa/?page_id=1460"
+        }
+      ],
+      "contentGuidance": "The MQA's ten-level NQF separates tertiary education from TVET/workplace and primary/secondary pathways. The published tertiary map places Diploma at Level 6, ordinary Bachelor's at Level 7, Honours Bachelor's at Level 8, Master's/PGD/PGC at Level 9 and Doctorate at Level 10. Distinguish the TVET National Diploma from the tertiary Diploma, and verify individual qualifications and provider registration with MQA.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from MQA-published National Qualifications Framework map and MQA's official mandate and level-descriptor resources; confirm the registration of each individual award."
     },
     {
       "country": "Namibia",
