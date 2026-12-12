@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 21,
+    "recordsIncluded": 22,
     "verifiedRecords": 14,
-    "provisionalRecords": 7,
-    "remaining": 175
+    "provisionalRecords": 8,
+    "remaining": 174
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -1325,6 +1325,84 @@
       "contentGuidance": "Use UQF award names and levels. Verify the current programme accreditation and admission requirements with TCU and the awarding university. Do not map Ordinary Diploma to a foreign qualification solely by duration.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Official TCU UQF and Universities General Regulations located."
+    },
+    {
+      "country": "Tunisia",
+      "isoAlpha2": "TN",
+      "isoAlpha3": "TUN",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education and Scientific Research (MESRS), Tunisia",
+        "url": "http://www.mes.tn/"
+      },
+      "qualificationFramework": {
+        "name": "Classification Nationale des Qualifications (CNQ) / National Classification of Qualifications",
+        "source": "https://www.etf.europa.eu/en/publications-and-resources/resources/national-qualifications-framework-tunisia",
+        "legalInstrument": "Decree No. 2009-2139 of 8 July 2009",
+        "implementationStatus": "Established by decree with seven levels, but UNESCO-UNEVOC and ETF describe it as in activation / not yet fully operational. Do not imply full operational implementation or automatic equivalence."
+      },
+      "languageOfInstruction": [
+        "Arabic",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS)",
+            "Diplomas from technical and vocational pathways"
+          ],
+          "frameworkLevel": "4",
+          "notes": "BTS is mapped to CNQ Level 4 in the published framework table and belongs to the technical/vocational route; do not label it a university Licence or general academic Diploma."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence / Diplôme national de Licence"
+          ],
+          "frameworkLevel": "5",
+          "notes": "The CNQ table maps Licence to Level 5. The 2022 Presidential Decree No. 2022-631 sets the current general study framework and conditions for the national Licence."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel"
+          ],
+          "frameworkLevel": "6",
+          "notes": "The CNQ table maps academic and professional Master awards to Level 6. Confirm the programme's current authorisation and admission rules."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevel": "7",
+          "notes": "The CNQ table maps Doctorat to Level 7. Doctoral access and regulations follow the applicable national doctoral rules and institution-specific programme requirements."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "European Training Foundation — National Qualifications Framework: Tunisia (2023)",
+          "url": "https://www.etf.europa.eu/en/publications-and-resources/resources/national-qualifications-framework-tunisia"
+        },
+        {
+          "label": "UNESCO-UNEVOC — Tunisia country profile and CNQ implementation status",
+          "url": "https://connect.unevoc.unesco.org/home/Profils%2Bnationaux%2Bd%60EFTP%2Bdynamiques/country%3DTUN"
+        },
+        {
+          "label": "Tunisian Official Journal — Law No. 2008-19 on Higher Education",
+          "url": "https://jort.tn/view/journal-officiel/fr/2008/019/loi-2008-19/"
+        },
+        {
+          "label": "Presidential Decree No. 2022-631 — national Licence framework",
+          "url": "https://lois.tn/doc/84984?pdf=fr"
+        },
+        {
+          "label": "MESRS — official ministry portal",
+          "url": "http://www.mes.tn/"
+        }
+      ],
+      "contentGuidance": "Present Tunisia's university route using the LMD structure: Licence, Master (Mastère) and Doctorat. The seven-level CNQ was established by Decree No. 2009-2139; published mappings place Licence at Level 5, Master and Professional Master at Level 6, and Doctorat at Level 7. BTS is mapped at Level 4 but belongs to the technical/vocational route, not the university Licence cycle. Crucially, ETF and UNESCO-UNEVOC report that the CNQ remains in an activation / not fully operational stage. State this implementation caveat, avoid claims of automatic equivalence, and verify the institution and programme's current authorisation. The 2022 Presidential Decree No. 2022-631 provides the updated general framework for the national Licence.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. The 2009 CNQ decree and published level-to-award mapping are documented by ETF and UNESCO-UNEVOC; those sources also report incomplete operationalisation. Current LMD degree structure is supported by the Tunisian Official Journal and the 2022 Licence decree."
     },
     {
       "country": "Uganda",
