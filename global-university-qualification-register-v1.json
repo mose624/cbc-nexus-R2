@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 22,
+    "recordsIncluded": 23,
     "verifiedRecords": 14,
-    "provisionalRecords": 8,
-    "remaining": 174
+    "provisionalRecords": 9,
+    "remaining": 173
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -813,6 +813,90 @@
       "contentGuidance": "The MQA's ten-level NQF separates tertiary education from TVET/workplace and primary/secondary pathways. The published tertiary map places Diploma at Level 6, ordinary Bachelor's at Level 7, Honours Bachelor's at Level 8, Master's/PGD/PGC at Level 9 and Doctorate at Level 10. Distinguish the TVET National Diploma from the tertiary Diploma, and verify individual qualifications and provider registration with MQA.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from MQA-published National Qualifications Framework map and MQA's official mandate and level-descriptor resources; confirm the registration of each individual award."
+    },
+    {
+      "country": "Morocco",
+      "isoAlpha2": "MA",
+      "isoAlpha3": "MAR",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education, Scientific Research and Innovation (MESRSI), Morocco",
+        "url": "https://www.enssup.gov.ma/"
+      },
+      "qualificationFramework": {
+        "name": "Cadre National de Certifications (CNC) / Moroccan National Qualifications Framework",
+        "source": "https://acqf.africa/resources/nqf-inventory/countries/morocco",
+        "legalBasis": "Framework Law No. 51.17 on the education, training and scientific research system (2019); draft NQF reference document politically validated.",
+        "implementationStatus": "The draft CNC has eight levels and a published higher-education award map, but ETF 2025 and UNESCO-UNEVOC report that the framework is still in the adoption phase and has not yet been enacted as an autonomous legal framework. Treat the levels as reference/draft mappings, not an operational national register or automatic equivalence."
+      },
+      "languageOfInstruction": [
+        "Arabic",
+        "Amazigh",
+        "French",
+        "English (programme and institution dependent)"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "DEUG (Diplôme d'Études Universitaires Générales)",
+            "DEUP (Diplôme des Études Universitaires Professionnelles)",
+            "DUT (Diplôme Universitaire de Technologie)",
+            "BTS (Brevet de Technicien Supérieur; technical/vocational route)"
+          ],
+          "frameworkLevel": "5 (draft CNC mapping)",
+          "notes": "The draft reference maps DEUG, DEUP and DUT to Level 5. BTS is also listed at Level 5 but belongs to the general/technical vocational track, not the university LMD degree cycle. Confirm the exact award and provider."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence d'Études Fondamentales (LF)",
+            "Licence Professionnelle (LP)"
+          ],
+          "frameworkLevel": "6 (draft CNC mapping)",
+          "notes": "The draft reference maps fundamental and professional Licence awards to Level 6. The post-2003 LMD structure generally uses a three-year first cycle; check programme-specific accreditation."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master (M)",
+            "Master Spécialisé (MS)",
+            "Master Sciences et Techniques (MST)",
+            "Diplôme d'Ingénieur (DI) and specified professional school awards"
+          ],
+          "frameworkLevel": "7 (draft CNC mapping)",
+          "notes": "The draft framework places Master's variants, engineering and specified professional school awards at Level 7. Some professional programmes have distinct duration and entry requirements; do not assume every award is a conventional two-year Master's."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat (D)"
+          ],
+          "frameworkLevel": "8 (draft CNC mapping)",
+          "notes": "The draft CNC maps the Doctorat to Level 8. The LMD third cycle is commonly entered after a research Master's, subject to doctoral school and programme admission rules."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "African Continental Qualifications Framework — Morocco NQF inventory and draft award map",
+          "url": "https://acqf.africa/resources/nqf-inventory/countries/morocco"
+        },
+        {
+          "label": "European Training Foundation — National Qualifications Framework: Morocco (2025)",
+          "url": "https://www.etf.europa.eu/ga/publications-and-resources/resources/national-qualifications-framework-morocco"
+        },
+        {
+          "label": "UNESCO-UNEVOC — Morocco country profile and NQF adoption status",
+          "url": "https://connect.unevoc.unesco.org/home/Dynamic%2BTVET%2BCountry%2BProfiles/country%3DMAR"
+        },
+        {
+          "label": "Framework Law No. 51.17 — education, training and scientific research system",
+          "url": "https://maloi.ma/fr/law/loi-cadre-education/article/2"
+        },
+        {
+          "label": "Alberta International Qualifications Assessment Service — Morocco education guide and LMD overview",
+          "url": "https://www.alberta.ca/iqas-education-guide-morocco"
+        }
+      ],
+      "contentGuidance": "Describe Morocco's university system through the LMD cycle: Licence, Master and Doctorat, while retaining distinct professional and engineering awards. The draft eight-level Moroccan CNC reference maps DEUG/DEUP/DUT to Level 5, Licence to Level 6, Master's variants and specified engineering/professional awards to Level 7, and Doctorat to Level 8. These are draft/reference mappings: ETF's 2025 case study and UNESCO-UNEVOC state that the CNC remains in the adoption phase and has not yet been enacted as an autonomous national framework. Do not market these levels as fully operational, use them for automatic foreign equivalence, or merge BTS/TVET awards with university LMD degrees. Verify current institutional recognition and programme accreditation with the competent Moroccan authorities.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. Eight-level framework architecture and higher-education award map are documented in ACQF inventory/reference materials; ETF 2025 and UNESCO-UNEVOC identify the CNC as still in adoption phase and not fully enacted. LMD pathway corroborated by current higher-education system guide."
     },
     {
       "country": "Mozambique",
