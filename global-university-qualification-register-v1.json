@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 23,
+    "recordsIncluded": 24,
     "verifiedRecords": 14,
-    "provisionalRecords": 9,
-    "remaining": 173
+    "provisionalRecords": 10,
+    "remaining": 172
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -1171,6 +1171,82 @@
       "contentGuidance": "HEC lists a Ministerial Order determining the Rwanda Qualifications Framework for Higher Education. Keep award-level fields explicitly pending until the official Order is extracted and checked. Confirm current institutional accreditation and programme approval with HEC.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Official HEC framework order identified; detailed award and level mapping not yet extracted."
+    },
+    {
+      "country": "Senegal",
+      "isoAlpha2": "SN",
+      "isoAlpha3": "SEN",
+      "status": "provisional-framework-update",
+      "authority": {
+        "name": "Ministry of Higher Education, Research and Innovation (MESRI), Senegal; National Authority for Quality Assurance in Higher Education (ANAQ-Sup)",
+        "url": "https://www.mesr.gouv.sn/"
+      },
+      "qualificationFramework": {
+        "name": "Higher education Licence–Master–Doctorat (LMD) degree structure; unified national qualifications framework under development",
+        "source": "https://www.dri.gouv.sn/sites/default/files/an-documents/Loi%20n%C2%B0201105%20du%2030%20mars%202011.pdf",
+        "status": "Law No. 2011-05 establishes the LMD higher-education structure. UNESCO-UNEVOC lists the unified Cadre National des Qualifications du Sénégal as planned/design, not an operational comprehensive national framework. A separate vocational qualifications framework exists; do not conflate it with the LMD degree cycle."
+      },
+      "languageOfInstruction": [
+        "French",
+        "English (programme and institution dependent)",
+        "National languages in selected teaching and support contexts"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Brevet de Technicien Supérieur (BTS)",
+            "Diplôme Universitaire de Technologie (DUT)",
+            "Other institution- and sector-specific higher-education diplomas"
+          ],
+          "frameworkLevelStatus": "No unified national-framework level assigned. BTS and DUT are distinct short-cycle/technical awards; confirm awarding institution, programme authorisation and current recognition individually."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licence générale",
+            "Licence professionnelle"
+          ],
+          "frameworkLevelStatus": "First LMD cycle: 180 credits over six semesters, normally three years after the Baccalauréat. No national NQF level assigned."
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Master",
+            "Master professionnel",
+            "Master de recherche"
+          ],
+          "frameworkLevelStatus": "Second LMD cycle: 120 credits over four semesters after the Licence; normally two additional years. No national NQF level assigned."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doctorat"
+          ],
+          "frameworkLevelStatus": "Third LMD cycle: 180 credits after the Master; normally three years under the statutory LMD architecture. No national NQF level assigned."
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Senegal Law No. 2011-05 — official government publication establishing the LMD system",
+          "url": "https://www.dri.gouv.sn/sites/default/files/an-documents/Loi%20n%C2%B0201105%20du%2030%20mars%202011.pdf"
+        },
+        {
+          "label": "Senegal Official Journal — Decree No. 2026-1320 on recognition, classification and equivalence of higher-education diplomas",
+          "url": "https://www.vie-publique.sn/docs/24c16756-9aa0-4988-adea-e05be6691567/JO-7933-du-19-septembre-2026.pdf"
+        },
+        {
+          "label": "ANAQ-Sup — Licence diploma regulatory document",
+          "url": "https://anaqsup.sn/wp-content/uploads/2023/11/Decret-relatif-au-diplome-de-Licence.pdf"
+        },
+        {
+          "label": "UNESCO-UNEVOC — National Qualifications Frameworks (Senegal entry)",
+          "url": "https://connect.unevoc.unesco.org/home/National%2BQualifications%2BFrameworks"
+        },
+        {
+          "label": "African Continental Qualifications Framework — Senegal national report",
+          "url": "https://acqf.africa/resources/mapping-study/senegal-national-report/%40%40display-file/file/Senegal%20EN_ACQF%20Country%20Report_WEB.pdf"
+        }
+      ],
+      "contentGuidance": "Present Senegalese university education through the legally established LMD architecture: Licence (180 credits), Master (120 additional credits) and Doctorat (180 credits after the Master). Do not assign these awards numeric national framework levels: UNESCO-UNEVOC lists the comprehensive national qualifications framework as planned/design. BTS and DUT are distinct technical/short-cycle awards, not generic LMD university Diplomas. For recognition, verify both institutional authorisation/habilitation and programme accreditation by ANAQ-Sup or recognition through CAMES, as reflected in the September 2026 Official Journal decree. Check the exact award title and current status before publication.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Provisional. The 2011 law and official ANAQ-Sup/ministry materials establish the LMD pathways and recognition controls. UNESCO-UNEVOC identifies the comprehensive national framework as planned/design; no national numeric level mapping is assigned to LMD awards. Confirm current institutional and programme recognition."
     },
     {
       "country": "Seychelles",
