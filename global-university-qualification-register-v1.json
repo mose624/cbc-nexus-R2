@@ -5,10 +5,10 @@
   "reviewedAt": "2026-12-12",
   "coverage": {
     "targetCountries": 196,
-    "recordsIncluded": 15,
-    "verifiedRecords": 10,
+    "recordsIncluded": 17,
+    "verifiedRecords": 12,
     "provisionalRecords": 5,
-    "remaining": 181
+    "remaining": 179
   },
   "rules": [
     "Use each country's official qualification names and framework levels; do not infer equivalence from similar award names.",
@@ -366,6 +366,88 @@
       "evidenceStatus": "Verified from CHE's Cabinet-approved Revised Lesotho Qualifications Framework and official LQF portal."
     },
     {
+      "country": "Malawi",
+      "isoAlpha2": "MW",
+      "isoAlpha3": "MWI",
+      "status": "verified-framework",
+      "authority": {
+        "name": "National Council for Higher Education (NCHE)",
+        "url": "https://www.nche.ac.mw/"
+      },
+      "qualificationFramework": {
+        "name": "Malawi Higher Education Qualifications Framework (HEQF)",
+        "source": "https://www.nche.ac.mw/images/ACCREDITATION/FRAMEWORKS/HIGHER_EDUCATION_QUALIFICATIONS_FRAMEWORK.pdf",
+        "regulations": "https://www.nche.ac.mw/rg"
+      },
+      "languageOfInstruction": [
+        "English",
+        "Chichewa and other languages according to institution and programme"
+      ],
+      "pathways": {
+        "certificate": {
+          "officialAwards": [
+            "Certificate"
+          ],
+          "frameworkLevel": "5",
+          "minimumCredits": 120
+        },
+        "diploma": {
+          "officialAwards": [
+            "Diploma"
+          ],
+          "frameworkLevel": "6",
+          "minimumCredits": 240
+        },
+        "degree": {
+          "officialAwards": [
+            "Bachelor's Degree"
+          ],
+          "frameworkLevel": "7",
+          "minimumCredits": 480
+        },
+        "honours": {
+          "officialAwards": [
+            "Bachelor Honours Degree"
+          ],
+          "frameworkLevel": "8",
+          "minimumCredits": 600
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Postgraduate Certificate",
+            "Postgraduate Diploma",
+            "Master's Degree"
+          ],
+          "frameworkLevel": "9",
+          "notes": "Postgraduate Certificate, Postgraduate Diploma and Master's are shown at Level 9 in the HEQF."
+        },
+        "doctorate": {
+          "officialAwards": [
+            "PhD"
+          ],
+          "frameworkLevel": "10",
+          "minimumCredits": 360
+        }
+      },
+      "officialSources": [
+        {
+          "label": "NCHE Higher Education Qualifications Framework",
+          "url": "https://www.nche.ac.mw/images/ACCREDITATION/FRAMEWORKS/HIGHER_EDUCATION_QUALIFICATIONS_FRAMEWORK.pdf"
+        },
+        {
+          "label": "NCHE regulations — HE Qualifications Framework Regulations 2023",
+          "url": "https://www.nche.ac.mw/rg"
+        },
+        {
+          "label": "NCHE qualification verification and recognition",
+          "url": "https://www.nche.ac.mw/services/qualifications-verification"
+        }
+      ],
+      "contentGuidance": "Use Malawi's sector-specific Higher Education Qualifications Framework, which covers Levels 5–10. The framework lists Certificate L5, Diploma L6, Bachelor's L7, Honours L8, Postgraduate Certificate/Postgraduate Diploma/Master's L9 and PhD L10. Do not describe this sector framework as a fully integrated national framework for all education sectors; NCHE verifies whether awards are registered and offered by registered/accredited institutions.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from NCHE's official HEQF document and 2023 regulations. This record describes the higher education framework, not a claim that an integrated all-sector NQF is fully implemented."
+    },
+    {
       "country": "Mauritius",
       "isoAlpha2": "MU",
       "isoAlpha3": "MUS",
@@ -435,6 +517,83 @@
       "contentGuidance": "The MQA's ten-level NQF separates tertiary education from TVET/workplace and primary/secondary pathways. The published tertiary map places Diploma at Level 6, ordinary Bachelor's at Level 7, Honours Bachelor's at Level 8, Master's/PGD/PGC at Level 9 and Doctorate at Level 10. Distinguish the TVET National Diploma from the tertiary Diploma, and verify individual qualifications and provider registration with MQA.",
       "lastVerified": "2026-12-12",
       "evidenceStatus": "Verified from MQA-published National Qualifications Framework map and MQA's official mandate and level-descriptor resources; confirm the registration of each individual award."
+    },
+    {
+      "country": "Mozambique",
+      "isoAlpha2": "MZ",
+      "isoAlpha3": "MOZ",
+      "status": "verified-framework",
+      "authority": {
+        "name": "Conselho Nacional de Avaliação da Qualidade do Ensino Superior (CNAQ)",
+        "url": "https://cnaq.ac.mz/"
+      },
+      "coordinationAuthority": {
+        "name": "Ministry of Education and Culture — Directorate for Higher Education",
+        "url": "https://www.mined.gov.mz/dnesup.php"
+      },
+      "qualificationFramework": {
+        "name": "Quadro Nacional de Qualificações (QNQ) — National Qualifications Framework",
+        "source": "https://ispq.ac.mz/images/regulamentos/Decreto%2061%202022%20Cria%20o%20Quadro%20Nacional%20de%20Qualificacoes%20QNQ.pdf"
+      },
+      "languageOfInstruction": [
+        "Portuguese",
+        "Other languages according to institution and programme"
+      ],
+      "pathways": {
+        "diploma": {
+          "officialAwards": [
+            "Certificado Superior 1"
+          ],
+          "frameworkLevel": "6",
+          "notes": "The QNQ higher education sub-framework lists Certificado Superior 1 at Level 6; it does not identify a generic university Diploma at this level. Keep vocational certificates in their separate sub-framework."
+        },
+        "degree": {
+          "officialAwards": [
+            "Licenciatura Académica"
+          ],
+          "frameworkLevel": "7",
+          "notes": "The decree identifies the four-year academic Licenciatura at Level 7."
+        },
+        "extendedDegree": {
+          "officialAwards": [
+            "Licenciatura in specified fields exceeding four years and including professional practice",
+            "Diploma de Pós-Graduação"
+          ],
+          "frameworkLevel": "8"
+        },
+        "postgraduate": {
+          "officialAwards": [
+            "Mestrado Académico",
+            "Mestrado Profissional",
+            "Especialista"
+          ],
+          "frameworkLevel": "9"
+        },
+        "doctorate": {
+          "officialAwards": [
+            "Doutoramento Académico",
+            "Doutoramento Profissional"
+          ],
+          "frameworkLevel": "10"
+        }
+      },
+      "officialSources": [
+        {
+          "label": "Decree No. 61/2022 establishing Mozambique's National Qualifications Framework (QNQ)",
+          "url": "https://ispq.ac.mz/images/regulamentos/Decreto%2061%202022%20Cria%20o%20Quadro%20Nacional%20de%20Qualificacoes%20QNQ.pdf"
+        },
+        {
+          "label": "CNAQ — National Qualifications Framework design manual and regulations",
+          "url": "https://mail.cnaq.ac.mz/index.php/estudante/manuais-e-regulamentos"
+        },
+        {
+          "label": "Ministry — Directorate for Higher Education",
+          "url": "https://www.mined.gov.mz/dnesup.php"
+        }
+      ],
+      "contentGuidance": "Decree 61/2022 establishes a ten-level integrated QNQ with general education, professional education and higher education sub-frameworks. In the higher education route, academic Licenciatura is Level 7; specified longer professional Licenciatura and postgraduate diploma are Level 8; academic/professional Master's and Specialist are Level 9; academic/professional Doctorate is Level 10. Do not relabel vocational certificates as university diplomas. The higher education qualification framework is also undergoing implementation/review activity; check current CNAQ programme accreditation and institutional status.",
+      "lastVerified": "2026-12-12",
+      "evidenceStatus": "Verified from the 2022 national decree and CNAQ's current official qualification-design resources; individual programmes and provider accreditation still require checking."
     },
     {
       "country": "Namibia",
