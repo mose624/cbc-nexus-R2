@@ -282,6 +282,7 @@ const elements = {
   statResources: document.querySelector("#statResources"),
   form: document.querySelector("#resourceForm"),
   adminCurriculum: document.querySelector("#adminCurriculumInput"),
+  adminCountry: document.querySelector("#adminCountryInput"),
   adminGrade: document.querySelector("#adminGradeInput"),
   adminSubject: document.querySelector("#adminSubjectInput"),
   adminType: document.querySelector("#adminTypeInput"),
@@ -953,6 +954,7 @@ async function handleFormSubmit(event) {
   const discount = Number(document.querySelector("#discountInput").value || 0);
   let grade = String(elements.adminGrade?.value || "").trim();
   const curriculum = String(elements.adminCurriculum?.value || "CBC/CBE").trim();
+  const country = String(elements.adminCountry?.value || "").trim();
   const subject = String(elements.adminSubject?.value || "").trim();
   const type = elements.adminType.value;
   let fileName = document.querySelector("#fileNameInput").value.trim();
@@ -1003,7 +1005,8 @@ async function handleFormSubmit(event) {
     const sameContext =
       normalizeDuplicateText(resource.grade) === normalizeDuplicateText(grade) &&
       normalizeDuplicateText(resource.subject) === normalizeDuplicateText(subject) &&
-      normalizeDuplicateText(resource.type || resource.resource_type) === normalizeDuplicateText(type);
+      normalizeDuplicateText(resource.type || resource.resource_type) === normalizeDuplicateText(type) &&
+      normalizeDuplicateText(resource.country || resource.country_name) === normalizeDuplicateText(country);
     const sameFile = existingName && existingName === normalizeDuplicateText(fileName) &&
       Number(resource.fileSize || resource.size || 0) === Number(uploadedFile.size);
     const sameResource = existingTitle === normalizeDuplicateText(title) && sameContext;
@@ -1051,6 +1054,7 @@ async function handleFormSubmit(event) {
         title,
         grade,
         curriculum,
+        country,
         subject,
         type,
         description,
@@ -1070,7 +1074,7 @@ async function handleFormSubmit(event) {
 
     const saved = resourceData.saved || {
       ...resourceData.resource,
-      id: resourceId, title, grade, subject, type, description, price, discount, term: elements.termInput.value,
+      id: resourceId, title, grade, country, subject, type, description, price, discount, term: elements.termInput.value,
       isFreeSample: elements.freeSample.value === "true", fileName,
       r2Key: uploadData.r2Key || uploadData.key
     };

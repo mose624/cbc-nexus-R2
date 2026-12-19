@@ -39,12 +39,12 @@
       const data = await response.json();
       if (!data.ok || !Array.isArray(data.resources)) throw new Error("Invalid resource API response");
 
-      // Anything returned by the public API is considered publishable here.
-      // Pending/rejected seller resources are excluded; admin-published records
-      // are preserved even if their status is stored as published instead of approved.
+      // Use the same explicit publication states as the Resource Centre and
+      // customer-care resource sync. Unknown or moderation states stay private.
+      const LIVE_STATUSES = new Set(["approved", "published", "active", "live", "available"]);
       const publishable = data.resources
         .map(normalizeResource)
-        .filter(r => !["pending", "rejected", "draft", "deleted"].includes(r.status));
+        .filter(r => LIVE_STATUSES.has(r.status));
 
       const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
       const merged = new Map(existing.map(r => [String(r.id), r]));
