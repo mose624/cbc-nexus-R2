@@ -3553,8 +3553,11 @@ async function serveStatic(req,res,url){
     return;
   }
   const rawRequestedPath=decodeURIComponent(url.pathname==="/"?"/index.html":url.pathname);
+  // Clean grade/subject SEO URLs are rendered by the existing resource catalogue.
+  // Keep the public path stable while the catalogue applies the matching filters.
+  const resourceLandingMatch=rawRequestedPath.match(/^\/grade-(\d{1,2})(?:\/([a-z0-9-]+))?\/?$/i);
   // Support the clean public URL as well as the existing HTML filename.
-  const requestedPath=rawRequestedPath==="/school-directory"?"/school-directory.html":rawRequestedPath;
+  const requestedPath=resourceLandingMatch?"/resource-category.html":rawRequestedPath==="/school-directory"?"/school-directory.html":rawRequestedPath;
   const filePath=path.resolve(ROOT,"."+requestedPath);
   if(!filePath.startsWith(ROOT)){
     res.writeHead(403,{"Content-Type":"text/plain; charset=utf-8"});
@@ -3575,7 +3578,23 @@ async function serveStatic(req,res,url){
       if (!data.toString("utf8").includes("resource-centre-bridge.js")) data = Buffer.from(data.toString("utf8").replace("</body>", bridgeScript + "</body>"));
     }
     const ext=path.extname(target).toLowerCase();
-    if(ext===".html"){let pageHtml=await injectChapterNavigation(data.toString("utf8"),url.pathname);pageHtml=injectAccessibilityEnhancements(injectAdSenseTags(injectAnalyticsTags(injectPageMetadata(injectTrustedReferenceSection(pageHtml,url.pathname),url.pathname,req)),url.pathname));data=Buffer.from(pageHtml);}
+    if(ext===".html"){
+      let pageHtml=await injectChapterNavigation(data.toString("utf8"),url.pathname);
+      pageHtml=injectAccessibilityEnhancements(injectAdSenseTags(injectAnalyticsTags(injectPageMetadata(injectTrustedReferenceSection(pageHtml,url.pathname),url.pathname,req)),url.pathname));
+      if(resourceLandingMatch){
+        const gradeLabel="Grade "+Number(resourceLandingMatch[1]);
+        const subjectLabel=resourceLandingMatch[2]?resourceLandingMatch[2].split("-").filter(Boolean).map(word=>word.charAt(0).toUpperCase()+word.slice(1)).join(" "):"";
+        const pageLabel=[gradeLabel,subjectLabel].filter(Boolean).join(" ");
+        const pageTitle=pageLabel+(subjectLabel?" Learning Resources, Notes and Practice Questions":" CBC & CBE Learning Resources")+" | CBE Nexus";
+        const description=subjectLabel
+          ? "Find "+pageLabel+" learning resources, published notes, revision questions, assessments and available downloads. Preview each item and check its access conditions."
+          : "Browse "+gradeLabel+" CBC and CBE subjects, published notes, revision questions, assessments and available learning resource downloads.";
+        pageHtml=pageHtml.replace(/<title>[\s\S]*?<\/title>/i,"<title>"+pageTitle+"</title>");
+        pageHtml=pageHtml.replace(/<meta\s+name=["']description["'][^>]*>/i,'<meta name="description" content="'+description+'">');
+        pageHtml=pageHtml.replace(/<link\s+rel=["']canonical["'][^>]*>/i,'<link rel="canonical" href="https://cbenexus.com'+url.pathname+'">');
+      }
+      data=Buffer.from(pageHtml);
+    }
     const isHtml=ext===".html";
     const isEducationHubPage=["/blog.html","/learning-hub.html","/grade-10-school-finder.html"].includes(url.pathname);
     const isVersionedAsset=/[?&]v=|-[0-9]{8,}/.test(url.search||"") && [".css",".js"].includes(ext);

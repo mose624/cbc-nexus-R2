@@ -15,6 +15,13 @@ const gradeSubjects={
 "Grade 12":["Agriculture","Aviation","Biology","Building and Construction","Business Studies","Chemistry","CRE","Community Service Learning","Computer Studies","Core Mathematics","Electricity","English","Essential Mathematics","Fasihi ya Kiswahili","Fine Arts","General Science","Geography","History & Citizenship","Home Science","ICT","Indigenous Languages","IRE","Kiswahili","Literature in English","Marine & Fisheries","Media Technology","Metal Work","Music & Dance","Physics","Power Mechanics","Sports & Recreation","Theatre & Film","Woodwork","Arabic","French","German","HRE","Mandarin Chinese"]};
 const params=new URLSearchParams(location.search),typeSelect=document.getElementById("type"),grade=document.getElementById("grade"),subject=document.getElementById("subject"),search=document.getElementById("search"),sortBy=document.getElementById("sortBy"),results=document.getElementById("results"),filterContext=document.getElementById("filterContext");
 const countryFilter=String(params.get("country")||"").trim();
+const seoResourceRoute=location.pathname.match(/^\/grade-(\d{1,2})(?:\/([a-z0-9-]+))?\/?$/i);
+function subjectFromSeoSlug(slug){
+  const aliases={"science-and-technology":"Science & Technology","christian-religious-education":"CRE","hindu-religious-education":"HRE","islamic-religious-education":"IRE","pre-technical-studies":"Pre-Technical Studies","history-and-citizenship":"History and Citizenship"};
+  if(aliases[slug])return aliases[slug];
+  return String(slug||"").split("-").filter(Boolean).map(word=>word.charAt(0).toUpperCase()+word.slice(1)).join(" ");
+}
+const seoRouteSubject=seoResourceRoute&&seoResourceRoute[2]?subjectFromSeoSlug(seoResourceRoute[2]):"";
 let renderLimit=60,searchTimer=null;
 const resourceTypes=["Notes","Schemes of Work","Lesson Plan","Records of Work","Assessment Test","Topical Questions","Holiday Workbooks","Past Papers","Marking Schemes","Quizzes","Study Guides","Projects","KNEC Rubrics","Assignments","Bookshop"];
 /* The HTML already contains the All Resources option; add each real material type only once. */
@@ -56,19 +63,19 @@ function updateLandingMetadata(){
     if(g)p.set("grade",g);
     if(s)p.set("subject",s);
     if(typeSelect.value!=="All Materials")p.set("type",typeSelect.value);
-    canonical.href="https://cbenexus.com/resource-category.html"+(p.toString()?"?"+p.toString():"");
+    canonical.href=seoResourceRoute?"https://cbenexus.com"+location.pathname:"https://cbenexus.com/resource-category.html"+(p.toString()?"?"+p.toString():"");
   }
 }
 
 function updateContext(){if(!filterContext)return;const parts=[];if(countryFilter)parts.push(`<span class="context-badge">Country: ${esc(countryFilter)}</span>`);if(grade.value!=="All Grades")parts.push(`<span class="context-badge grade-badge">Grade: ${esc(grade.value)}</span>`);if(subject.value!=="All Subjects")parts.push(`<span class="context-badge subject-badge">Subject: ${esc(subject.value)}</span>`);if(typeSelect.value!=="All Materials")parts.push(`<span class="context-badge">Type: ${esc(typeSelect.value)}</span>`);filterContext.innerHTML=parts.join("");updateLandingMetadata();}
-const initialGrade=params.get("grade")||"All Grades",initialSubject=subjectForFilter(params.get("subject")||"All Subjects");
+const initialGrade=params.get("grade")||(seoResourceRoute?"Grade "+Number(seoResourceRoute[1]):"All Grades"),initialSubject=subjectForFilter(params.get("subject")||seoRouteSubject||"All Subjects");
 let resources=[];
 grade.value=initialGrade;
 function fillSubjects(){const g=grade.value;subject.innerHTML='<option value="All Subjects">All Subjects</option>';const configured=g==="All Grades"?[...new Set(Object.values(gradeSubjects).flat())]:(gradeSubjects[g]||[]);const live=resources.filter(r=>g==="All Grades"||String(r.grade||"").trim()===g).map(r=>canonicalSubjectName(r.subject)).filter(Boolean);[...new Set([...configured,...live])].sort((a,b)=>a.localeCompare(b)).forEach(s=>subject.add(new Option(s,s)));if(g===initialGrade&&grade.value!=="All Grades"&&[...subject.options].some(o=>o.value===initialSubject))subject.value=initialSubject;updateContext();render()}
 typeSelect.addEventListener("change",()=>{renderLimit=60;updateContext();updateUrl();render();});
 grade.addEventListener("change",()=>{renderLimit=60;fillSubjects();updateContext();updateUrl();render();});
 subject.addEventListener("change",()=>{renderLimit=60;updateContext();updateUrl();render();});search.addEventListener("input",()=>{clearTimeout(searchTimer);renderLimit=60;searchTimer=setTimeout(render,120);});sortBy?.addEventListener("change",()=>{renderLimit=60;updateUrl();render();});
-function updateUrl(){const p=new URLSearchParams();if(countryFilter)p.set("country",countryFilter);if(typeSelect.value!=="All Materials")p.set("type",typeSelect.value);if(grade.value!=="All Grades")p.set("grade",grade.value);if(subject.value!=="All Subjects")p.set("subject",subject.value);if(sortBy&&sortBy.value!=="price-low")p.set("sort",sortBy.value);history.replaceState(null,"","resource-category.html"+(p.toString()?"?"+p.toString():""));}
+function updateUrl(){if(seoResourceRoute)return;const p=new URLSearchParams();if(countryFilter)p.set("country",countryFilter);if(typeSelect.value!=="All Materials")p.set("type",typeSelect.value);if(grade.value!=="All Grades")p.set("grade",grade.value);if(subject.value!=="All Subjects")p.set("subject",subject.value);if(sortBy&&sortBy.value!=="price-low")p.set("sort",sortBy.value);history.replaceState(null,"","resource-category.html"+(p.toString()?"?"+p.toString():""));}
 const RESOURCE_CACHE_KEY="cbeNexusPublicResourcesV1",RESOURCE_CACHE_TTL=60000;
 const APPROVED_STATUSES=new Set(["approved","published","active"]);
 function filterApproved(list){return Array.isArray(list)?list.map(normalizeResource).filter(r=>APPROVED_STATUSES.has(r.status)):[];}
