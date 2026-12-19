@@ -1678,7 +1678,7 @@ async function handleApi(req,res,url){
       const {data:sale,error:saleError}=await supabase.from("published_book_sales").select("*").eq("payment_reference",reference).maybeSingle();
       if(saleError)throw saleError;if(!sale){sendJson(res,404,{ok:false,error:"The book payment order was not found."});return true;}
       if(!["paid","completed","success"].includes(String(sale.status||"").toLowerCase())){
-        if(!sale.intasend_checkout_id){sendJson(res,200,{ok:true,status:"pending"});return true;}
+        if(!sale.intasend_checkout_id||!sale.intasend_signature){sendJson(res,200,{ok:true,status:"pending"});return true;}
         const invoice=await intasend.getCheckoutDetails(sale.intasend_checkout_id,sale.intasend_signature);
         if(!intasend.matchesExpectedPayment(invoice,{apiRef:reference,amount:Number(sale.amount)})){sendJson(res,200,{ok:true,status:"pending"});return true;}
         const now=new Date().toISOString(),sellerAmount=Math.round(Number(sale.amount)*70)/100,platformAmount=Math.round(Number(sale.amount)*30)/100;
@@ -1816,7 +1816,7 @@ async function handleApi(req,res,url){
         if(!purchase.intasend_checkout_id||!purchase.intasend_signature){sendJson(res,200,{ok:true,status:"pending"});return true;}
         const invoice=await intasend.getCheckoutDetails(purchase.intasend_checkout_id,purchase.intasend_signature);
         if(!intasend.matchesExpectedPayment(invoice,{apiRef:reference,amount:Number(purchase.amount)})){sendJson(res,200,{ok:true,status:"pending"});return true;}
-        const {data:updated,error:updateError}=await supabase.from("purchases").update({status:"paid",verified_at:new Date().toISOString(),result_code:0,result_desc:"IntaSend payment verified",mpesa_receipt:String(invoice.invoice_id||purchase.checkout_request_id),transaction_time:new Date().toISOString()}).eq("id",purchase.id).select("*").single();
+        const {data:updated,error:updateError}=await supabase.from("purchases").update({status:"paid",verified_at:new Date().toISOString(),result_code:0,result_desc:"IntaSend payment verified",mpesa_receipt:String(invoice.tracking_id||invoice.invoice_id||reference),transaction_time:new Date().toISOString()}).eq("id",purchase.id).select("*").single();
         if(updateError)throw updateError;paidPurchase=updated;
       }
       await recordSellerEarning(paidPurchase);
