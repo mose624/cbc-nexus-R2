@@ -13,6 +13,16 @@ const entries=rows.split("\n").map(line=>{
 });
 
 const current=window.CBE_GLOBAL_COUNTRIES;
+// Enrich existing primary-registry entries with their flag emoji as well as
+// filling missing countries. Previously, existing entries were left untouched,
+// even when their flag field was absent, leaving the country-page header blank.
+if(Array.isArray(current)){
+ current.forEach(existing=>{
+  if(!existing)return;
+  const fallback=entries.find(country=>country.slug===String(existing.slug||"").toLowerCase());
+  if(fallback&&!existing.flag)existing.flag=fallback.flag;
+ });
+}
 if(!Array.isArray(current)||entries.some(country=>!current.some(c=>String(c&&c.slug||"").toLowerCase()===country.slug))){
  const merged=Array.isArray(current)?current.slice():[];
  entries.forEach(country=>{
