@@ -1004,7 +1004,7 @@ async function handleApi(req,res,url){
       if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Payment verification is temporarily unavailable."});return true;}
       const reference=String(url.searchParams.get("reference")||"").trim();
       if(!/^CBET-[a-f0-9]{36}$/i.test(reference)){sendJson(res,400,{ok:false,error:"Invalid payment reference."});return true;}
-      const {data:teacher,error}=await supabase.from("global_teachers").select("id,full_name,email,status,payment_status,payment_reference,intasend_checkout_id").eq("payment_reference",reference).maybeSingle();if(error)throw error;
+      const {data:teacher,error}=await supabase.from("global_teachers").select("id,full_name,email,status,payment_status,payment_reference,intasend_checkout_id,intasend_signature").eq("payment_reference",reference).maybeSingle();if(error)throw error;
       if(!teacher){sendJson(res,404,{ok:false,error:"No application matches this payment reference."});return true;}
       if(teacher.payment_status==="paid"){sendJson(res,200,{ok:true,paid:true,message:"Payment has already been verified. Your application still requires administrator review."});return true;}
       const invoice=await intasend.getCheckoutDetails(teacher.intasend_checkout_id,teacher.intasend_signature);
@@ -1813,7 +1813,7 @@ async function handleApi(req,res,url){
       if(!resource||!resource.r2_key||String(resource.status||"").toLowerCase()!=="approved"){sendJson(res,404,{ok:false,error:"The purchased resource is no longer available."});return true;}
       let paidPurchase=purchase;
       if(!["paid","completed","success"].includes(String(purchase.status||"").toLowerCase())){
-        if(!purchase.checkout_request_id){sendJson(res,200,{ok:true,status:"pending"});return true;}
+        if(!purchase.intasend_checkout_id||!purchase.intasend_signature){sendJson(res,200,{ok:true,status:"pending"});return true;}
         const invoice=await intasend.getCheckoutDetails(purchase.intasend_checkout_id,purchase.intasend_signature);
         if(!intasend.matchesExpectedPayment(invoice,{apiRef:reference,amount:Number(purchase.amount)})){sendJson(res,200,{ok:true,status:"pending"});return true;}
         const {data:updated,error:updateError}=await supabase.from("purchases").update({status:"paid",verified_at:new Date().toISOString(),result_code:0,result_desc:"IntaSend payment verified",mpesa_receipt:String(invoice.invoice_id||purchase.checkout_request_id),transaction_time:new Date().toISOString()}).eq("id",purchase.id).select("*").single();
