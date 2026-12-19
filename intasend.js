@@ -67,7 +67,7 @@ function matchesExpectedPayment(invoice, expected) {
   const apiRef = String(invoice?.api_ref || invoice?.api_reference || "");
   const currency = String(invoice?.currency || "").toUpperCase();
   const amount = Number(invoice?.value ?? invoice?.amount);
-  return state === "COMPLETE" && apiRef === String(expected.apiRef) && currency === "USD" &&
+  return (state === "COMPLETE" || invoice?.paid === true) && apiRef === String(expected.apiRef) && currency === "USD" &&
     Number.isFinite(amount) && Math.round(amount * 100) === Math.round(Number(expected.amount) * 100);
 }
 function challengeMatches(received) {
