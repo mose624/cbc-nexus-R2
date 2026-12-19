@@ -12,6 +12,8 @@ CREATE TABLE IF NOT EXISTS public.published_book_sales (
   exchange_rate numeric(18,8) NOT NULL CHECK (exchange_rate > 0),
   seller_amount numeric(12,2),
   platform_amount numeric(12,2),
+  intasend_checkout_id text,
+  intasend_signature text,
   status text NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','paid','failed','refunded')),
   paid_at timestamptz,
   created_at timestamptz NOT NULL DEFAULT now(),
