@@ -1780,7 +1780,12 @@ async function requestMpesaPayment(event){
 }
 
 function initializePaymentCheckoutFromUrl(){const p=new URLSearchParams(location.search);const resource=p.get("resource");const amount=p.get("amount");const resourceId=p.get("resourceId");if(resource&&elements.selectedResource){elements.selectedResource.value=resource;}if(resourceId&&document.getElementById("selectedResourceIdInput"))document.getElementById("selectedResourceIdInput").value=resourceId;if(amount&&elements.amount&&Number(amount)>0){elements.amount.value=amount;}if(resource&&elements.paymentStatus){elements.paymentStatus.textContent="You are purchasing: "+resource+" — Amount: KSh "+Number(amount||0).toLocaleString()+". Enter the M-Pesa phone number you will use, then select Pay with M-Pesa. An STK Push will be sent to that phone when Daraja is configured.";elements.paymentStatus.className="form-status";}if((resource||amount)&&location.hash==="#payments"){setTimeout(()=>document.getElementById("payments")?.scrollIntoView({behavior:"smooth",block:"start"}),50);}if(resourceId&&resource){setTimeout(()=>{const phone=document.getElementById("customerPhoneInput");const value=window.prompt("Enter the M-Pesa phone number to receive the STK Push (e.g. 0712345678):",phone?.value||"");if(!value)return;if(phone)phone.value=value;requestMpesaPayment({preventDefault(){},submitter:document.querySelector("#paymentForm button[type=submit]")});},250);}}
-renderGradeDashboard();
+// Grade cards are server-rendered in index.html. Older builds referenced a
+// renderer that is not included in this bundle; guard the optional enhancement
+// so it cannot abort the rest of page initialization.
+if (typeof renderGradeDashboard === "function") {
+  renderGradeDashboard();
+}
 setupFilters();
 applyGradeSubjectFromLink(false);
 renderQuickTypes();
