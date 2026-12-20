@@ -16,17 +16,18 @@ const gradeSubjects={
 const params=new URLSearchParams(location.search),typeSelect=document.getElementById("type"),grade=document.getElementById("grade"),subject=document.getElementById("subject"),search=document.getElementById("search"),sortBy=document.getElementById("sortBy"),results=document.getElementById("results"),filterContext=document.getElementById("filterContext");
 const countryFilter=String(params.get("country")||"").trim();
 let renderLimit=60,searchTimer=null;
-const resourceTypes=["Notes","Schemes of Work","Lesson Plan","Records of Work","Assessment Test","Topical Questions","Holiday Workbooks","Past Papers","Marking Schemes","Quizzes","Study Guides","Projects","KNEC Rubrics","Assignments","Bookshop"];
+const resourceTypes=["Notes","Schemes of Work","Lesson Plan","Records of Work","Assessment Test","Topical Questions","Holiday Workbooks","Past Papers","Marking Schemes","Quizzes","Study Guides","Projects","KNEC Rubrics","Assignments","Bookshop","Mock Exams","Video Lessons"];
 /* The HTML already contains the All Resources option; add each real material type only once. */
 resourceTypes.forEach(t=>typeSelect.add(new Option(t,t)));
 Object.keys(gradeSubjects).forEach(g=>grade.add(new Option(g,g)));
-typeSelect.value=params.get("type")||"All Materials";
 if(sortBy)sortBy.value=params.get("sort")||"price-low";
 const subjectAliases={"Christian Religious Education (CRE)":"CRE","Hindu Religious Education (HRE)":"HRE","Islamic Religious Education (IRE)":"IRE","Kiswahili Activities":"Kiswahili","Mathematics Activities":"Mathematics","Indigenous Language":"Indigenous Languages","Science and Technology":"Science & Technology","History & Citizenship":"History and Citizenship","Building and Construction":"Building and Construction","Metal Work":"Metalwork","Woodwork":"Wood Technology","Marine & Fisheries":"Marine and Fisheries Technology","Marine & Fisheries Technology":"Marine and Fisheries Technology","Community Service Learning":"Community Service Learning (CSL)","Community Service Learning (CSL)":"Community Service Learning (CSL)","Kenya Sign Language (KSL)":"Sign Language"};
 const subjectForFilter=s=>subjectAliases[s]||s;
 function canonicalSubjectName(subject){return subjectForFilter(String(subject||"").trim());}
-const typeAliases={"Scheme of Work":"Schemes of Work","Lesson Plans":"Lesson Plan","Assessment Tests":"Assessment Test","Marking Scheme":"Marking Schemes","Topical Question":"Topical Questions","Holiday Workbook":"Holiday Workbooks","Past Paper":"Past Papers","Study Guide":"Study Guides","Assignment":"Assignments","Project":"Projects"};
+const typeAliases={"Scheme of Work":"Schemes of Work","Lesson Plans":"Lesson Plan","Assessment Tests":"Assessment Test","Marking Scheme":"Marking Schemes","Topical Question":"Topical Questions","Holiday Workbook":"Holiday Workbooks","Past Paper":"Past Papers","Study Guide":"Study Guides","Assignment":"Assignments","Project":"Projects","mock-exams":"Mock Exams","mock exam":"Mock Exams","Mock Exam":"Mock Exams","video-lessons":"Video Lessons","video lesson":"Video Lessons","Video Lesson":"Video Lessons"};
 function canonicalTypeName(type){const value=String(type||"").trim();return typeAliases[value]||value;}
+const requestedType=canonicalTypeName(params.get("type")||"All Materials");
+typeSelect.value=[...typeSelect.options].some(option=>option.value===requestedType)?requestedType:"All Materials";
 function displaySubject(s){return String(s||"").trim();}
 
 function updateLandingMetadata(){

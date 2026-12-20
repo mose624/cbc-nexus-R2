@@ -10,7 +10,12 @@
     var root = document.getElementById("gsCountry");
     if (!root) return;
     var name = (country && country.name) || document.getElementById("countryName")?.textContent || slug.replace(/-/g, " ").replace(/\b\w/g, function (x) { return x.toUpperCase(); });
-    var query = encodeURIComponent(name);
+    function countryUrl(path, extra, hash) {
+      var params = new URLSearchParams(extra || {});
+      if (name) params.set("country", name);
+      var search = params.toString();
+      return path + (search ? "?" + search : "") + (hash || "");
+    }
     var exams = (data.exams || []).filter(function (exam) { return exam && exam.name; }).slice(0, 5);
     var existing = document.getElementById("country-learning-hub");
     if (existing) existing.remove();
@@ -136,19 +141,19 @@
     var left = el("div");
     var grid = el("div", "cbe-learning-grid");
     var items = [
-      ["∑","teal","Mathematics Notes","Free online lessons, worked examples and chapter practice","/country-online-notes.html?country="+query+"&subject=Mathematics"],
-      ["⚗","green","Chemistry Notes","Free chemistry notes, worked calculations and revision questions","/country-online-notes.html?country="+query+"&subject=Chemistry"],
-      ["🧬","purple","Biology Notes","Free biology notes, labelled diagrams and practice questions","/country-online-notes.html?country="+query+"&subject=Biology"],
-      ["⚛","blue","Physics Notes","Free physics notes, diagrams and worked calculations","/country-online-notes.html?country="+query+"&subject=Physics"],
-      ["🎓","gold","University Notes","Explore existing diploma, undergraduate, postgraduate and research study notes for "+name,"/university-resources.html?country="+query+"#subject-hubs"],
-      ["▤","gold","Past Papers","Past examination papers and revision resources","/resources.html?country="+query+"&type=past-papers"],
-      ["☑","red","Mock Exams","Practise with examination-style tasks","/resource-category.html?type=mock-exams&country="+query],
-      ["⚡","blue","Interactive Quizzes","Country-selected quizzes, self-check questions and explanations","/interactive-questions.html?country="+query],
-      ["x²","purple","Worked Examples","Step-by-step solutions and explanations","/global-mathematics.html?country="+query],
-      ["⚗","green","Science Practicals","Investigations, experiments and lab guidance","/country-practical-skills.html?country="+query],
-      ["▶","orange","Video Lessons","Visual explanations and topic demonstrations","/resource-category.html?type=video-lessons&country="+query],
-      ["🎓","gold","Scholarships","Further study and funding opportunities","/scholarships-opportunities.html?country="+query],
-      ["🏛","blue","National Exam Resources","Explore national examinations and revision-paper links","/resources.html?country="+query+"&type=exam-resources"],
+      ["∑","teal","Mathematics Notes","Free online lessons, worked examples and chapter practice",countryUrl("/country-online-notes.html", {subject:"Mathematics"})],
+      ["⚗","green","Chemistry Notes","Free chemistry notes, worked calculations and revision questions",countryUrl("/country-online-notes.html", {subject:"Chemistry"})],
+      ["🧬","purple","Biology Notes","Free biology notes, labelled diagrams and practice questions",countryUrl("/country-online-notes.html", {subject:"Biology"})],
+      ["⚛","blue","Physics Notes","Free physics notes, diagrams and worked calculations",countryUrl("/country-online-notes.html", {subject:"Physics"})],
+      ["🎓","gold","University Notes","Explore existing diploma, undergraduate, postgraduate and research study notes for "+name,countryUrl("/university-resources.html", {}, "#subject-hubs")],
+      ["▤","gold","Past Papers","Past examination papers and revision resources",countryUrl("/resources.html", {type:"past-papers"})],
+      ["☑","red","Mock Exams","Practise with examination-style tasks",countryUrl("/resource-category.html", {type:"mock-exams"})],
+      ["⚡","blue","Interactive Quizzes","Country-selected quizzes, self-check questions and explanations",countryUrl("/interactive-questions.html")],
+      ["x²","purple","Worked Examples","Step-by-step solutions and explanations",countryUrl("/global-mathematics.html")],
+      ["⚗","green","Science Practicals","Investigations, experiments and lab guidance",countryUrl("/country-practical-skills.html")],
+      ["▶","orange","Video Lessons","Visual explanations and topic demonstrations",countryUrl("/resource-category.html", {type:"video-lessons"})],
+      ["🎓","gold","Scholarships","Further study and funding opportunities",countryUrl("/scholarships-opportunities.html")],
+      ["🏛","blue","National Exam Resources","Explore national examinations and revision-paper links",countryUrl("/resources.html", {type:"exam-resources"})],
       ["▦","teal","Curriculum & Syllabuses","Explore national curriculum and school programmes","/global-schools/"+slug+"#curriculum"]
     ];
     items.forEach(function (item) {
@@ -163,6 +168,7 @@
     left.appendChild(grid);
     var right = el("div", "cbe-learning-right");
     var examPanel = el("section", "cbe-learning-panel exam");
+    examPanel.id = "exams";
     examPanel.appendChild(el("h3", "", "🎓  Examination preparation"));
     var examLinks = el("div", "cbe-learning-links");
     exams.forEach(function (exam) {
@@ -176,8 +182,8 @@
       examLinks.appendChild(a);
     });
     [
-      ["Past papers by year","/resources.html?country="+query+"&type=past-papers"],
-      ["Marking schemes and model answers","/resources.html?country="+query+"&type=marking-schemes"]
+      ["Past papers by year",countryUrl("/resources.html", {type:"past-papers"})],
+      ["Marking schemes and model answers",countryUrl("/resources.html", {type:"marking-schemes"})]
     ].forEach(function (item) {
       var a = el("a");
       a.href = item[1];
@@ -206,6 +212,7 @@
     body.append(left, right);
     hub.append(hero, body);
     root.insertBefore(hub, root.firstChild);
+    if (location.hash === "#exams") examPanel.scrollIntoView({block: "start"});
   }
   // Render immediately: this deferred script is loaded after the legacy country renderer.
   // Re-render synchronously after its window.load refresh as well; no timers or delayed paint.
