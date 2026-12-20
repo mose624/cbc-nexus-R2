@@ -268,23 +268,10 @@
 
       <aside>
         <div class="card">
-          <p class="eyebrow">Student quick progress</p>
-          <h3>Your recent progress</h3>
-          <div class="progress-grid" style="margin-top:12px">
-            <div class="progress-card">
-              <strong>Mathematics (Grade 7)</strong>
-              <div style="font-size:0.9rem;color:var(--muted);margin:6px 0">Lessons completed: <span id="mathsCompleted">0</span>/12</div>
-              <div class="progress-bar"><div id="mathsFill" class="progress-fill" style="width:0"></div></div>
-              <div style="margin-top:8px;display:flex;gap:8px"><a class="btn" href="progress.html">View</a><button class="btn secondary" id="resetProgressBtn">Reset</button></div>
-            </div>
-
-            <div class="progress-card">
-              <strong>Science (Grade 8)</strong>
-              <div style="font-size:0.9rem;color:var(--muted);margin:6px 0">Quizzes passed: <span id="sciencePassed">0</span>/6</div>
-              <div class="progress-bar"><div id="scienceFill" class="progress-fill" style="width:0"></div></div>
-              <div style="margin-top:8px"><a class="btn" href="progress.html">View</a></div>
-            </div>
-          </div>
+          <p class="eyebrow">Learner progress</p>
+          <h3>Track real quiz attempts</h3>
+          <p style="color:var(--muted)">This page does not create or estimate lesson-completion records. Complete a quiz to review the attempt and feedback in the Quizzes &amp; Progress area.</p>
+          <div style="margin-top:10px"><a class="btn" href="quizzes.html">Open Quizzes &amp; Progress</a></div>
         </div>
 
         <div class="card" style="margin-top:12px">
@@ -293,8 +280,8 @@
           <ul style="margin:10px 0 0 18px;color:var(--muted)">
             <li>Curriculum-aligned lessons for Kenyan learners</li>
             <li>Auto-marked quizzes and quick feedback</li>
-            <li>Teacher-informed lesson designs</li>
-            <li>Progress tracking & simple reports</li>
+            <li>Worked examples and guided practice</li>
+            <li>Quiz feedback and review tools</li>
           </ul>
           <div style="margin-top:10px"><a class="btn" href="about.html">Learn more</a></div>
         </div>
@@ -347,11 +334,8 @@
         <div>
           <h4 style="margin:0 0 8px">Contact</h4>
           <div style="color:#cbd5e1">WhatsApp: <strong>+254 798 462 815</strong></div>
-          <div style="color:#cbd5e1;margin-top:8px">Subscribe for updates</div>
-          <form id="footerSubscribe" style="margin-top:8px;display:flex;gap:8px">
-            <input type="email" id="subscribeEmail" placeholder="you@example.com" style="padding:8px;border-radius:8px;border:1px solid var(--line);min-width:0">
-            <button class="btn" type="submit">Subscribe</button>
-          </form>
+          <div style="color:#cbd5e1;margin-top:8px">For updates, corrections or learning support:</div>
+          <p style="margin:8px 0 0"><a class="btn" href="contact.html">Contact CBE Nexus</a></p>
         </div>
       </div>
       <div style="max-width:var(--max-width);margin:14px auto 0;color:#94a3b8;font-size:0.88rem;text-align:center">© CBE Nexus — Designed for Kenyan learners • Privacy · Terms</div>
@@ -368,26 +352,8 @@
     if(closeBtn){closeBtn.addEventListener('click', ()=>{mobileNav.style.display='none';mobileNav.setAttribute('aria-hidden','true');document.body.style.overflow=''});
     }
 
-    // Student progress (simple localStorage demo)
-    function updateProgressUI(){
-      const mathsCompleted = parseInt(localStorage.getItem('mathsCompleted')||0,10);
-      const sciencePassed = parseInt(localStorage.getItem('sciencePassed')||0,10);
-      const mathsTotal = 12;
-      const scienceTotal = 6;
-      document.getElementById('mathsCompleted').textContent = mathsCompleted;
-      document.getElementById('sciencePassed').textContent = sciencePassed;
-      document.getElementById('mathsFill').style.width = Math.min(100,Math.round((mathsCompleted/mathsTotal)*100)) + '%';
-      document.getElementById('scienceFill').style.width = Math.min(100,Math.round((sciencePassed/scienceTotal)*100)) + '%';
-    }
-    document.getElementById('resetProgressBtn').addEventListener('click', ()=>{localStorage.removeItem('mathsCompleted');localStorage.removeItem('sciencePassed');updateProgressUI();});
-    // simulate some progress for demo purposes on first load
-    if(!localStorage.getItem('mathsCompleted')){localStorage.setItem('mathsCompleted','4')}
-    if(!localStorage.getItem('sciencePassed')){localStorage.setItem('sciencePassed','2')}
-    updateProgressUI();
-
-    // Footer subscribe form
-    document.getElementById('footerSubscribe').addEventListener('submit', function(e){e.preventDefault();const email=document.getElementById('subscribeEmail').value; if(!email){alert('Enter your email');return;} this.querySelector('button').textContent='Subscribed'; setTimeout(()=>{this.querySelector('button').textContent='Subscribe'},2000);
-    });
+    // Learner progress is shown in the quiz area only after a real quiz attempt.
+    // This page intentionally does not fabricate or simulate completion records.
 
     // Buttons real actions: hero start learning scroll
     document.getElementById('startLearningBtn').addEventListener('click', function(e){e.preventDefault(); document.getElementById('startLearning').scrollIntoView({behavior:'smooth'});});
