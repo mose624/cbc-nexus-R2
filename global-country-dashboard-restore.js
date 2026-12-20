@@ -10,7 +10,12 @@
     var root = document.getElementById("gsCountry");
     if (!root) return;
     var name = (country && country.name) || document.getElementById("countryName")?.textContent || slug.replace(/-/g, " ").replace(/\b\w/g, function (x) { return x.toUpperCase(); });
-    function countryUrl(path, extra, hash) {\n      var params = new URLSearchParams(extra || {});\n      if (name) params.set("country", name);\n      var search = params.toString();\n      return path + (search ? "?" + search : "") + (hash || "");\n    }
+    function countryUrl(path, extra, hash) {
+      var params = new URLSearchParams(extra || {});
+      if (name) params.set("country", name);
+      var search = params.toString();
+      return path + (search ? "?" + search : "") + (hash || "");
+    }
     var exams = (data.exams || []).filter(function (exam) { return exam && exam.name; }).slice(0, 5);
     var existing = document.getElementById("country-learning-hub");
     if (existing) existing.remove();
