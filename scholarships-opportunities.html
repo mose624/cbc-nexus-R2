@@ -153,11 +153,11 @@ const opportunityStatus=x=>{const now=Date.now(),opening=String(x.opening_date||
 function safeApplicationUrl(value){try{const url=new URL(String(value||"").trim());return url.protocol==="https:"||url.protocol==="http:"?url.href:""}catch{return ""}}
 function openApplication(id){const x=rows.find(r=>String(r.id)===String(id));const url=x&&safeApplicationUrl(x.apply_url);if(url)window.open(url,"_blank","noopener,noreferrer")}
 function card(x){
-  const st=opportunityStatus(x),applyUrl=safeApplicationUrl(x.apply_url),id=String(x.id||"").replace(/'/g,"\\'");
+  const st=opportunityStatus(x),applyUrl=safeApplicationUrl(x.apply_url);
   const applyAction=applyUrl
-    ? '<a class="btn apply" target="_blank" rel="noopener noreferrer" href="'+esc(applyUrl)+'" onclick="event.stopPropagation()">Apply Now →</a>'
+    ? '<a class="btn apply" target="_blank" rel="noopener noreferrer" href="'+esc(applyUrl)+'">Apply Now →</a>'
     : '<span class="btn apply" aria-disabled="true">Application link unavailable</span>';
-  return '<article class="card '+(x.featured?'featured':'')+'" data-id="'+esc(x.id)+'" tabindex="0" role="group" aria-label="'+esc(x.title)+'">' +
+  return '<article class="card '+(x.featured?'featured':'')+'" data-id="'+esc(x.id)+'">' +
     '<span class="pill">'+esc(x.type)+'</span><span class="pill status-pill '+st.cls+'">'+st.icon+' '+st.label+'</span>' +
     (x.featured?'<span class="pill">⭐ Featured</span>':'') +
     '<h2>'+esc(x.title)+'</h2><p><strong>'+esc(x.organization||"Organization")+'</strong> · '+esc(x.country||"International")+'</p>' +
@@ -166,8 +166,8 @@ function card(x){
     (x.field?'<p><strong>Field:</strong> '+esc(x.field)+'</p>':'') +
     (x.funding?'<p><strong>Funding:</strong> '+esc(x.funding)+'</p>':'') +
     (x.deadline?'<p class="deadline">Deadline: '+esc(x.deadline)+'</p>':'<p class="deadline">Deadline: Check official programme page</p>') +
-    '<div class="actions"><button class="btn details-btn" type="button" onclick="openDetails(\''+id+'\')">View Details</button>' +
-    applyAction + '<button class="btn share" type="button" onclick="share('+JSON.stringify(String(x.title||"Scholarship"))+')">WhatsApp</button></div></article>';
+    '<div class="actions"><button class="btn details-btn" type="button" data-opportunity-action="details" data-opportunity-id="'+esc(x.id)+'">View Details</button>' +
+    applyAction + '<button class="btn share" type="button" data-opportunity-action="share" data-opportunity-title="'+esc(x.title||"Scholarship")+'">WhatsApp</button></div></article>';
 }
 function render(){const s=document.getElementById("search").value.toLowerCase(),t=document.getElementById("type").value,c=document.getElementById("country").value,f=document.getElementById("funding").value,l=document.getElementById("level").value,g=document.getElementById("region").value,sort=document.getElementById("sort").value;let out=rows.filter(x=>(!s||JSON.stringify(x).toLowerCase().includes(s))&&(!t||x.type===t)&&(!c||x.country===c)&&(!f||String(x.funding||"").toLowerCase().includes(f.toLowerCase()))&&(!l||String(x.level||"").toLowerCase().includes(l.toLowerCase()))&&(!g||getRegion(x.country)===g));out.sort((a,b)=>sort==="deadline"?dateVal(a.deadline)-dateVal(b.deadline):sort==="deadline-latest"?dateVal(b.deadline)-dateVal(a.deadline):dateVal(b.created_at)-dateVal(a.created_at));document.getElementById("count").textContent=out.length+" opportunit"+(out.length===1?"y":"ies");document.getElementById("list").innerHTML=out.length?out.map(card).join(""):'<div class="empty">No matching opportunities found.</div>'}
 function renderLatest(){const latest=[...rows].sort((a,b)=>{const af=a.featured?1:0,bf=b.featured?1:0;return bf-af||dateVal(a.deadline)-dateVal(b.deadline)}).slice(0,6);document.getElementById("latest").innerHTML=latest.length?latest.map(card).join(""):'<div class="empty">No opportunities published yet.</div>'}
@@ -187,6 +187,11 @@ function closeDetails(){document.getElementById("detailModal").classList.remove(
 function share(title){window.open("https://wa.me/?text="+encodeURIComponent("🎓 "+title+"\n\nFind it on CBE Nexus: "+location.href),"_blank","noopener,noreferrer")}
 async function load(){try{const r=await fetch("/api/opportunities?_="+Date.now());const d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||"Could not load opportunities.");rows=d.opportunities||[];renderLatest();render()}catch(e){document.getElementById("list").innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
 ["search","region","type","level","country","funding","sort"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+["latest","list"].forEach(id=>document.getElementById(id).addEventListener("click",event=>{
+  const control=event.target.closest("[data-opportunity-action]");if(!control)return;
+  if(control.dataset.opportunityAction==="details")openDetails(control.dataset.opportunityId);
+  if(control.dataset.opportunityAction==="share")share(control.dataset.opportunityTitle||"Scholarship opportunity");
+}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDetails()});
 load();
 </script><script src="section-shell.js?v=20261009-6" defer></script><script src="customer-care.js?v=20261010-subscribe1" defer></script>
