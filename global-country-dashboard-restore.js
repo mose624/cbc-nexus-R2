@@ -167,7 +167,8 @@
     });
     left.appendChild(grid);
     var right = el("div", "cbe-learning-right");
-    var examPanel = el("section", "cbe-learning-panel exam");\n    examPanel.id = "exams";
+    var examPanel = el("section", "cbe-learning-panel exam");
+    examPanel.id = "exams";
     examPanel.appendChild(el("h3", "", "🎓  Examination preparation"));
     var examLinks = el("div", "cbe-learning-links");
     exams.forEach(function (exam) {
