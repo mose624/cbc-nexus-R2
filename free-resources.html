@@ -96,10 +96,10 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
       <section class="seo-band free-resource-shortcuts" aria-label="More learning support">
         <h2>Explore more learning support</h2>
         <div class="download-grid">
-          <a class="download-tile" href="index.html#freeCbcResources">More Free Resources</a>
+          <a class="download-tile" href="/resources.html">More Free Resources</a>
           <a class="download-tile" href="resources.html">Browse Resource Library</a>
           <a class="download-tile" href="learning-hub.html">Read Learning Guides</a>
-          <a class="download-tile" href="index.html#quizCentre">Practice with Quizzes</a>
+          <a class="download-tile" href="/quizzes.html">Practice with Quizzes</a>
         </div>
       </section>
     </main>
@@ -118,6 +118,16 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
             resource.freeSample === true || resource.free_sample === true ||
             price === 0 || effectivePrice === 0;
         };
+        const safeResourceUrl = (value) => {
+          const candidate = String(value || "").trim();
+          if (!candidate) return "";
+          try {
+            const parsed = new URL(candidate, window.location.origin);
+            if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return "";
+            if (parsed.origin !== window.location.origin && !/^https?:\/\//i.test(candidate)) return "";
+            return parsed.href;
+          } catch { return ""; }
+        };
         const makeCard = (resource) => {
           const title = resource.title || resource.name || "Free learning resource";
           const grade = resource.grade || resource.level || "CBC/CBE";
@@ -132,7 +142,7 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
             : (() => {
                 const candidate = String(resource.downloadUrl || resource.download_url || resource.file || resource.url || "").trim();
                 if (!candidate || /^\/api\/(?:r2\/file|resources)(?:\?|$)/i.test(candidate)) return "";
-                return candidate;
+                return safeResourceUrl(candidate);
               })();
           const meta = [grade, subject, type].filter(Boolean).join(" · ");
           const card = document.createElement("a");
@@ -153,6 +163,7 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
           if (!response.ok) throw new Error("Library unavailable");
           return response.json();
         }).then((data) => {
+          if (!data || data.ok === false) throw new Error("The resource library did not return a valid response.");
           const resources = Array.isArray(data.resources) ? data.resources : [];
           const freeResources = resources.filter((resource) => {
             const status = String(resource.status || "approved").toLowerCase();
