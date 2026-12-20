@@ -209,10 +209,10 @@
     });
     systemPanel.appendChild(systemLinks);
     right.append(examPanel, systemPanel);
-    if (location.hash === "#exams") examPanel.scrollIntoView({block: "start"});
     body.append(left, right);
     hub.append(hero, body);
     root.insertBefore(hub, root.firstChild);
+    if (location.hash === "#exams") examPanel.scrollIntoView({block: "start"});
   }
   // Render immediately: this deferred script is loaded after the legacy country renderer.
   // Re-render synchronously after its window.load refresh as well; no timers or delayed paint.
