@@ -209,6 +209,7 @@
     });
     systemPanel.appendChild(systemLinks);
     right.append(examPanel, systemPanel);
+    if (location.hash === "#exams") examPanel.scrollIntoView({block: "start"});
     body.append(left, right);
     hub.append(hero, body);
     root.insertBefore(hub, root.firstChild);
