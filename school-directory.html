@@ -100,31 +100,129 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
 </section><section id="schools"><div class="panel"><h2>🏫 Find Schools & Vacancies</h2><input id="search" placeholder="Search school, country, subject or vacancy..."></div><div id="list" class="grid"><div class="empty">Loading schools...</div></div></section>
 </main>
 <script>
-const esc=v=>String(v??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]));
-let schools=[];
-function render(){const q=document.getElementById("search").value.toLowerCase();const out=schools.filter(s=>JSON.stringify(s).toLowerCase().includes(q));document.getElementById("list").innerHTML=out.length?out.map(s=>'<article class="school"><span class="pill">'+esc(s.type||"School")+'</span><span class="pill">'+esc(s.country)+'</span><h3>'+esc(s.name)+'</h3><p class="meta">'+esc(s.city||"")+" · "+esc(s.curriculum||"")+'</p><p>'+esc(s.description||"")+'</p>'+(s.website?'<p><a href="'+esc(s.website)+'" target="_blank" rel="noopener">School Website →</a></p>':'')+(s.vacancies||[]).map(v=>'<div class="vacancy"><h4>'+esc(v.title)+'</h4><p class="meta">'+esc(v.subject)+' · '+esc(v.level)+' · '+esc(v.employment||"Full-time")+'</p>'+(v.salary?'<p><strong>Package:</strong> '+esc(v.salary)+'</p>':'')+(v.deadline?'<p><strong>Deadline:</strong> '+esc(v.deadline)+'</p>':'')+'<p>'+esc(v.description||"")+'</p><a class="btn btn-brown" href="'+esc(v.apply_url)+'" target="_blank" rel="noopener">Apply Now →</a></div>').join("")+'</article>').join(""):'<div class="empty">No published schools or vacancies found.</div>'}
-async function load(){try{const r=await fetch("/api/schools?_="+Date.now());const d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||"Could not load schools.");schools=d.schools||[];render()}catch(e){document.getElementById("list").innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
-document.getElementById("search").addEventListener("input",render);
-document.getElementById("schoolForm").addEventListener("submit",async e=>{e.preventDefault();const form=e.currentTarget,status=document.getElementById("status"),data=Object.fromEntries(new FormData(form).entries());const payload={...data,schoolDescription:data.description,vacancyDescription:data.vacancyDescription};status.textContent="Submitting for review…";try{const r=await fetch("/api/schools/advertise",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)}),d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||"Submission failed.");status.textContent="✓ Submitted successfully. CBE Nexus will review your school and vacancy before publishing.";form.reset()}catch(err){status.textContent=err.message||"Submission failed."}});
-load();
-<script>
-(function(){
-const originalRender=window.render;
-function applyDirectoryFilters(){
- const q=(document.getElementById("search").value||"").toLowerCase().trim();
- const county=(document.getElementById("countyFilter").value||"").toLowerCase();
- const type=(document.getElementById("typeFilter").value||"").toLowerCase();
- const curriculum=(document.getElementById("curriculumFilter").value||"").toLowerCase();
- const gender=(document.getElementById("genderFilter").value||"").toLowerCase();
- const out=schools.filter(s=>{
-   const blob=JSON.stringify(s).toLowerCase();
-   const loc=(String(s.city||"")+" "+String(s.country||"")).toLowerCase();
-   return (!q||blob.includes(q))&&(!county||loc.includes(county)||(county==="other kenya"&&String(s.country||"").toLowerCase()==="kenya"))&&(!type||String(s.type||"").toLowerCase()===type)&&(!curriculum||String(s.curriculum||"").toLowerCase().includes(curriculum))&&(!gender||String(s.gender||"").toLowerCase()===gender);
- });
- document.getElementById("list").innerHTML=out.length?out.map(s=>'<article class="school"><span class="pill">'+esc(s.type||"School")+'</span><span class="pill">'+esc(s.country)+'</span><h3>'+esc(s.name)+'</h3><p class="meta">'+esc(s.city||"")+" · "+esc(s.curriculum||"")+'</p><p>'+esc(s.description||"")+'</p>'+(s.website?'<p><a href="'+esc(s.website)+'" target="_blank" rel="noopener">School Website →</a></p>':'')+(s.vacancies||[]).map(v=>'<div class="vacancy"><h4>'+esc(v.title)+'</h4><p class="meta">'+esc(v.subject)+' · '+esc(v.level)+' · '+esc(v.employment||"Full-time")+'</p>'+(v.salary?'<p><strong>Package:</strong> '+esc(v.salary)+'</p>':'')+(v.deadline?'<p><strong>Deadline:</strong> '+esc(v.deadline)+'</p>':'')+'<p>'+esc(v.description||"")+'</p><a class="btn btn-brown" href="'+esc(v.apply_url)+'" target="_blank" rel="noopener">Apply Now →</a></div>').join("")+'</article>').join(""):'<div class="empty">No schools match your filters.</div>';
+'use strict';
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+}[char]));
+const safeExternalUrl = value => {
+  try {
+    const url = new URL(String(value || '').trim());
+    return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : '';
+  } catch { return ''; }
+};
+let schools = [];
+const list = document.getElementById('list');
+const search = document.getElementById('search');
+const filters = {
+  county: document.getElementById('countyFilter'),
+  type: document.getElementById('typeFilter'),
+  curriculum: document.getElementById('curriculumFilter'),
+  gender: document.getElementById('genderFilter')
+};
+function matchesLocation(school, value) {
+  if (!value) return true;
+  const country = String(school.country || '').toLowerCase();
+  const city = String(school.city || '').toLowerCase();
+  if (value === 'international') return country !== 'kenya';
+  if (value === 'other kenya') {
+    const common = ['nairobi','kisii','kisumu','mombasa','nakuru','kiambu','uasin gishu','machakos','nyeri'];
+    return country === 'kenya' && !common.some(place => city.includes(place));
+  }
+  return city.includes(value) || country.includes(value);
 }
-window.addEventListener("load",()=>["search","countyFilter","typeFilter","curriculumFilter","genderFilter"].forEach(id=>document.getElementById(id)?.addEventListener("input",applyDirectoryFilters)));
-window.addEventListener("cbe:schools-loaded",applyDirectoryFilters);
-})();
-</script></script><script src="section-shell.js?v=20261009-6" defer></script><script src="customer-care.js?v=20261010-subscribe1" defer></script>
+function render() {
+  const query = (search.value || '').trim().toLowerCase();
+  const county = filters.county.value.toLowerCase();
+  const type = filters.type.value.toLowerCase();
+  const curriculum = filters.curriculum.value.toLowerCase();
+  const gender = filters.gender.value.toLowerCase();
+  const results = schools.filter(school => {
+    const searchable = JSON.stringify(school).toLowerCase();
+    return (!query || searchable.includes(query)) &&
+      matchesLocation(school, county) &&
+      (!type || String(school.type || '').toLowerCase() === type) &&
+      (!curriculum || String(school.curriculum || '').toLowerCase().includes(curriculum)) &&
+      (!gender || String(school.gender || '').toLowerCase() === gender);
+  });
+  list.innerHTML = results.length ? results.map(school => {
+    const website = safeExternalUrl(school.website);
+    const vacancies = Array.isArray(school.vacancies) ? school.vacancies : [];
+    return '<article class="school"><span class="pill">' + esc(school.type || 'School') +
+      '</span><span class="pill">' + esc(school.country || '') + '</span><h3>' + esc(school.name || 'School profile') +
+      '</h3><p class="meta">' + esc(school.city || '') + ' · ' + esc(school.curriculum || '') +
+      '</p><p>' + esc(school.description || '') + '</p>' +
+      (website ? '<p><a href="' + esc(website) + '" target="_blank" rel="noopener noreferrer">School Website →</a></p>' : '') +
+      vacancies.map(vacancy => {
+        const application = safeExternalUrl(vacancy.apply_url);
+        return '<div class="vacancy"><h4>' + esc(vacancy.title || 'Teaching vacancy') + '</h4><p class="meta">' +
+          esc(vacancy.subject || '') + ' · ' + esc(vacancy.level || '') + ' · ' + esc(vacancy.employment || 'Full-time') +
+          '</p>' + (vacancy.salary ? '<p><strong>Package:</strong> ' + esc(vacancy.salary) + '</p>' : '') +
+          (vacancy.deadline ? '<p><strong>Deadline:</strong> ' + esc(vacancy.deadline) + '</p>' : '') +
+          '<p>' + esc(vacancy.description || '') + '</p>' +
+          (application ? '<a class="btn btn-brown" href="' + esc(application) + '" target="_blank" rel="noopener noreferrer">Apply Now →</a>' :
+            '<p class="meta">Contact the school to confirm its application route.</p>') + '</div>';
+      }).join('') + '</article>';
+  }).join('') : '<div class="empty">No schools match these filters. Clear the filters or submit a school profile for review.</div>';
+}
+async function loadSchools() {
+  list.innerHTML = '<div class="empty">Loading published school profiles…</div>';
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 12000);
+  try {
+    const response = await fetch('/api/schools', {
+      credentials: 'same-origin',
+      cache: 'no-store',
+      headers: { Accept: 'application/json' },
+      signal: controller.signal
+    });
+    const data = await response.json();
+    if (!response.ok || !data || data.ok !== true || !Array.isArray(data.schools)) {
+      throw new Error(data && data.error ? data.error : 'The school directory is temporarily unavailable.');
+    }
+    schools = data.schools;
+    render();
+  } catch (error) {
+    list.innerHTML = '<div class="empty">' + esc(error.name === 'AbortError' ?
+      'The school directory took too long to respond. Please try again shortly.' :
+      (error.message || 'The school directory could not be loaded.')) + '</div>';
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
+search.addEventListener('input', render);
+Object.values(filters).forEach(control => control.addEventListener('change', render));
+document.getElementById('schoolForm').addEventListener('submit', async event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const status = document.getElementById('status');
+  const data = Object.fromEntries(new FormData(form).entries());
+  if (data.website && !safeExternalUrl(data.website)) {
+    status.textContent = 'Enter a valid school website beginning with http:// or https://.';
+    return;
+  }
+  if (!safeExternalUrl(data.applyUrl)) {
+    status.textContent = 'Enter a valid application link beginning with http:// or https://.';
+    return;
+  }
+  const payload = { ...data, schoolDescription: data.description, vacancyDescription: data.vacancyDescription };
+  status.textContent = 'Submitting for review…';
+  try {
+    const response = await fetch('/api/schools/advertise', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const result = await response.json();
+    if (!response.ok || !result || result.ok !== true) {
+      throw new Error(result && result.error ? result.error : 'Submission failed. Please try again.');
+    }
+    status.textContent = 'Submitted successfully. CBE Nexus will review the school and vacancy before publication.';
+    form.reset();
+  } catch (error) {
+    status.textContent = error.message || 'Submission failed. Please try again.';
+  }
+});
+loadSchools();
+</script>
+<script src="section-shell.js?v=20261009-6" defer></script><script src="customer-care.js?v=20261010-subscribe1" defer></script>
 </body></html>

@@ -61,6 +61,29 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
         <strong>Free means KSh 0.</strong> The three starter lessons below can be read online without payment or registration. Additional approved zero-cost resources from the library appear separately. Paid resources are not listed in this free section.
       </div>
 
+      <section class="seo-band" aria-labelledby="useFreeResourcesTitle">
+        <h2 id="useFreeResourcesTitle">How to use free learning materials effectively</h2>
+        <div class="free-resource-grid">
+          <article class="free-resource-card">
+            <strong>1. Check the learning level</strong>
+            <span class="free-resource-meta">Confirm the grade, subject, topic and curriculum before using a lesson. A free resource is useful only when it matches the learner’s current learning needs.</span>
+          </article>
+          <article class="free-resource-card">
+            <strong>2. Read, practise and explain</strong>
+            <span class="free-resource-meta">Read the explanation, work through the examples, attempt the questions without looking at the answer, then explain the method in your own words.</span>
+          </article>
+          <article class="free-resource-card">
+            <strong>3. Review mistakes</strong>
+            <span class="free-resource-meta">Mark practice honestly. For each error, identify whether the difficulty was vocabulary, a missing concept, a calculation step or the way the question was interpreted.</span>
+          </article>
+          <article class="free-resource-card">
+            <strong>4. Use materials responsibly</strong>
+            <span class="free-resource-meta">Teachers should compare materials with the current syllabus and school scheme of work. Respect copyright and follow the stated conditions before copying or redistributing a resource.</span>
+          </article>
+        </div>
+        <p>Free access describes the price shown by CBE Nexus; it does not mean every external document is public domain or that a resource replaces official curriculum guidance. Check the item description and source before classroom use.</p>
+      </section>
+
       <section aria-labelledby="starterDownloadsTitle">
         <h2 id="starterDownloadsTitle">Free starter lessons — read online</h2>
         <div class="free-resource-grid" id="starterFreeResourceGrid">
@@ -96,10 +119,10 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
       <section class="seo-band free-resource-shortcuts" aria-label="More learning support">
         <h2>Explore more learning support</h2>
         <div class="download-grid">
-          <a class="download-tile" href="index.html#freeCbcResources">More Free Resources</a>
+          <a class="download-tile" href="/resources.html">More Free Resources</a>
           <a class="download-tile" href="resources.html">Browse Resource Library</a>
           <a class="download-tile" href="learning-hub.html">Read Learning Guides</a>
-          <a class="download-tile" href="index.html#quizCentre">Practice with Quizzes</a>
+          <a class="download-tile" href="/quizzes.html">Practice with Quizzes</a>
         </div>
       </section>
     </main>
@@ -118,6 +141,16 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
             resource.freeSample === true || resource.free_sample === true ||
             price === 0 || effectivePrice === 0;
         };
+        const safeResourceUrl = (value) => {
+          const candidate = String(value || "").trim();
+          if (!candidate) return "";
+          try {
+            const parsed = new URL(candidate, window.location.origin);
+            if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return "";
+            if (parsed.origin !== window.location.origin && !/^https?:\/\//i.test(candidate)) return "";
+            return parsed.href;
+          } catch { return ""; }
+        };
         const makeCard = (resource) => {
           const title = resource.title || resource.name || "Free learning resource";
           const grade = resource.grade || resource.level || "CBC/CBE";
@@ -132,7 +165,7 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
             : (() => {
                 const candidate = String(resource.downloadUrl || resource.download_url || resource.file || resource.url || "").trim();
                 if (!candidate || /^\/api\/(?:r2\/file|resources)(?:\?|$)/i.test(candidate)) return "";
-                return candidate;
+                return safeResourceUrl(candidate);
               })();
           const meta = [grade, subject, type].filter(Boolean).join(" · ");
           const card = document.createElement("a");
@@ -153,6 +186,7 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
           if (!response.ok) throw new Error("Library unavailable");
           return response.json();
         }).then((data) => {
+          if (!data || data.ok === false) throw new Error("The resource library did not return a valid response.");
           const resources = Array.isArray(data.resources) ? data.resources : [];
           const freeResources = resources.filter((resource) => {
             const status = String(resource.status || "approved").toLowerCase();

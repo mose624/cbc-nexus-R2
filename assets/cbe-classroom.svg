@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">CBE Nexus classroom illustration</title>
+  <desc id="desc">An illustrated classroom with a learning board, books, desk and plants.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#164e63"/><stop offset="1" stop-color="#0f2938"/></linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e6b60"/><stop offset="1" stop-color="#124c49"/></linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#wall)"/>
+  <rect x="92" y="82" width="1016" height="500" rx="24" fill="#f1f5f9"/>
+  <rect x="145" y="132" width="910" height="390" rx="16" fill="url(#board)"/>
+  <path d="M215 220h360M215 278h520M215 336h420" stroke="#d9f99d" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+  <circle cx="870" cy="280" r="86" fill="#fbbf24" opacity=".95"/>
+  <path d="M825 280h90M870 235v90" stroke="#92400e" stroke-width="12" stroke-linecap="round"/>
+  <rect x="90" y="610" width="1020" height="28" rx="14" fill="#d7a66b"/>
+  <rect x="250" y="520" width="700" height="28" rx="10" fill="#c08457"/>
+  <path d="M290 548v150M910 548v150" stroke="#8b5e3c" stroke-width="28" stroke-linecap="round"/>
+  <g transform="translate(440 485)"><rect width="120" height="90" rx="8" fill="#2563eb"/><rect x="12" y="-18" width="120" height="90" rx="8" fill="#f59e0b"/><rect x="24" y="-36" width="120" height="90" rx="8" fill="#f8fafc"/></g>
+  <g fill="#86efac"><path d="M105 605q-85-100-50-150 70 20 50 150"/><path d="M108 605q-12-120 48-145 42 74-48 145"/></g>
+  <rect x="102" y="600" width="34" height="58" rx="8" fill="#b45309"/>
+  <g fill="#fff" opacity=".9"><circle cx="1000" cy="100" r="5"/><circle cx="1030" cy="130" r="4"/><circle cx="180" cy="95" r="5"/></g>
+</svg>

@@ -121,7 +121,7 @@
       <nav class="nav-main" role="navigation" aria-label="Main">
         <div class="nav-links" role="menubar" aria-label="Primary">
           <a href="index.html">Home</a>
-          <a href="grades.html">Grades</a>
+          <a href="resource-category.html">Grades</a>
           <a href="subjects.html">Subjects</a>
           <a href="resource-category.html">Learning Materials</a>
           <a href="quizzes.html">Quizzes</a>
@@ -131,7 +131,7 @@
 
         <div class="header-cta">
           <a class="btn" href="#startLearning" id="startLearningBtn">Start Learning</a>
-          <a class="btn secondary" href="grades.html">Explore Grades</a>
+          <a class="btn secondary" href="resource-category.html">Explore Grades</a>
           <button class="hamburger" id="openMobileNav" aria-label="Open menu">☰</button>
         </div>
       </nav>
@@ -142,7 +142,7 @@
   <div class="mobile-nav" id="mobileNav" aria-hidden="true">
     <button class="close" id="closeMobileNav" aria-label="Close menu">✕</button>
     <a href="index.html">Home</a>
-    <a href="grades.html">Grades</a>
+    <a href="resource-category.html">Grades</a>
     <a href="subjects.html">Subjects</a>
     <a href="resource-category.html">Learning Materials</a>
     <a href="quizzes.html">Quizzes</a>
@@ -158,7 +158,7 @@
         <p>Explore CBE Nexus learning resources for Kenyan learners in Grades 6–10. Find curriculum-aligned subject lessons, practice quizzes, classroom activities and revision support to strengthen understanding and prepare for assessments.</p>
         <div class="hero-actions">
           <a class="btn" href="quizzes.html">Start Learning</a>
-          <a class="btn" href="grades.html">Explore Grades</a>
+          <a class="btn" href="resource-category.html">Explore Grades</a>
           <a class="btn" id="viewMaterialsBtn" href="resource-category.html">Learning Materials</a>
         </div>
       </div>
@@ -177,16 +177,16 @@
           <p style="margin:6px 0;color:var(--muted)">Content aligned to CBC/CBE standards. Tap a grade to view lessons, activities and quizzes.</p>
         </div>
         <div>
-          <a class="btn" href="grades.html">All Grades</a>
+          <a class="btn" href="resource-category.html">All Grades</a>
         </div>
       </div>
 
       <div class="grades-grid" role="list">
-        <div class="grade-card" role="listitem"><a href="grades/grade-6.html"><h3>Grade 6</h3><p>Foundations &amp; skills</p></a></div>
-        <div class="grade-card" role="listitem"><a href="grades/grade-7.html"><h3>Grade 7</h3><p>Concept building</p></a></div>
-        <div class="grade-card" role="listitem"><a href="grades/grade-8.html"><h3>Grade 8</h3><p>Higher thinking</p></a></div>
-        <div class="grade-card" role="listitem"><a href="grades/grade-9.html"><h3>Grade 9</h3><p>Assessment prep</p></a></div>
-        <div class="grade-card" role="listitem"><a href="grades/grade-10.html"><h3>Grade 10</h3><p>Transition &amp; revision</p></a></div>
+        <div class="grade-card" role="listitem"><a href="resource-category.html?grade=Grade%206"><h3>Grade 6</h3><p>Foundations &amp; skills</p></a></div>
+        <div class="grade-card" role="listitem"><a href="resource-category.html?grade=Grade%207"><h3>Grade 7</h3><p>Concept building</p></a></div>
+        <div class="grade-card" role="listitem"><a href="resource-category.html?grade=Grade%208"><h3>Grade 8</h3><p>Higher thinking</p></a></div>
+        <div class="grade-card" role="listitem"><a href="resource-category.html?grade=Grade%209"><h3>Grade 9</h3><p>Assessment prep</p></a></div>
+        <div class="grade-card" role="listitem"><a href="resource-category.html?grade=Grade%2010"><h3>Grade 10</h3><p>Transition &amp; revision</p></a></div>
       </div>
     </section>
 
@@ -223,7 +223,7 @@
                 <strong>Grade 7 • Fractions & Percentages</strong>
                 <p style="margin:6px 0;color:var(--muted)">Step-by-step lesson with worked examples and classroom activities.</p>
                 <div style="display:flex;gap:8px;margin-top:8px">
-                  <a class="btn" href="lessons/grade-7-fractions.html">Open Lesson</a>
+                  <a class="btn" href="quizzes.html?grade=7&amp;subject=Mathematics">Practise this topic</a>
                   <a class="btn secondary" href="resource-category.html?grade=Grade%207&subject=Mathematics">View resources</a>
                 </div>
               </div>
@@ -235,7 +235,7 @@
                 <strong>Grade 8 • Cells & Living Things</strong>
                 <p style="margin:6px 0;color:var(--muted)">Interactive lesson with diagrams and quick practice questions.</p>
                 <div style="display:flex;gap:8px;margin-top:8px">
-                  <a class="btn" href="lessons/grade-8-cells.html">Open Lesson</a>
+                  <a class="btn" href="resource-category.html?grade=Grade%208&amp;subject=Science">Browse this topic</a>
                   <a class="btn secondary" href="resource-category.html?grade=Grade%208&subject=Science">View resources</a>
                 </div>
               </div>
@@ -268,23 +268,10 @@
 
       <aside>
         <div class="card">
-          <p class="eyebrow">Student quick progress</p>
-          <h3>Your recent progress</h3>
-          <div class="progress-grid" style="margin-top:12px">
-            <div class="progress-card">
-              <strong>Mathematics (Grade 7)</strong>
-              <div style="font-size:0.9rem;color:var(--muted);margin:6px 0">Lessons completed: <span id="mathsCompleted">0</span>/12</div>
-              <div class="progress-bar"><div id="mathsFill" class="progress-fill" style="width:0"></div></div>
-              <div style="margin-top:8px;display:flex;gap:8px"><a class="btn" href="progress.html">View</a><button class="btn secondary" id="resetProgressBtn">Reset</button></div>
-            </div>
-
-            <div class="progress-card">
-              <strong>Science (Grade 8)</strong>
-              <div style="font-size:0.9rem;color:var(--muted);margin:6px 0">Quizzes passed: <span id="sciencePassed">0</span>/6</div>
-              <div class="progress-bar"><div id="scienceFill" class="progress-fill" style="width:0"></div></div>
-              <div style="margin-top:8px"><a class="btn" href="progress.html">View</a></div>
-            </div>
-          </div>
+          <p class="eyebrow">Learner progress</p>
+          <h3>Track real quiz attempts</h3>
+          <p style="color:var(--muted)">This page does not create or estimate lesson-completion records. Complete a quiz to review the attempt and feedback in the Quizzes &amp; Progress area.</p>
+          <div style="margin-top:10px"><a class="btn" href="quizzes.html">Open Quizzes &amp; Progress</a></div>
         </div>
 
         <div class="card" style="margin-top:12px">
@@ -293,8 +280,8 @@
           <ul style="margin:10px 0 0 18px;color:var(--muted)">
             <li>Curriculum-aligned lessons for Kenyan learners</li>
             <li>Auto-marked quizzes and quick feedback</li>
-            <li>Teacher-informed lesson designs</li>
-            <li>Progress tracking & simple reports</li>
+            <li>Worked examples and guided practice</li>
+            <li>Quiz feedback and review tools</li>
           </ul>
           <div style="margin-top:10px"><a class="btn" href="about.html">Learn more</a></div>
         </div>
@@ -316,6 +303,31 @@
       </div>
     </section>
 
+    <section class="card" aria-labelledby="worked-example-heading" style="margin-top:18px">
+      <p class="eyebrow">Study skill · Worked example</p>
+      <h2 id="worked-example-heading">Adding fractions with unlike denominators</h2>
+      <p>To add fractions, first express them with a common denominator. For example:</p>
+      <div class="card" style="margin:12px 0;padding:16px">
+        <p><strong>Question:</strong> Calculate 3/4 + 2/3.</p>
+        <ol>
+          <li>The lowest common denominator of 4 and 3 is 12.</li>
+          <li>Convert 3/4 to 9/12 and 2/3 to 8/12.</li>
+          <li>Add the numerators: 9/12 + 8/12 = 17/12.</li>
+          <li>Write as a mixed number: 17/12 = 1 5/12.</li>
+        </ol>
+        <p><strong>Answer:</strong> 1 5/12. The denominator stays 12 because the parts are now twelfths.</p>
+      </div>
+      <h3>A five-step study routine</h3>
+      <ol>
+        <li><strong>Set a target:</strong> name one topic and what you should be able to explain or solve.</li>
+        <li><strong>Learn the idea:</strong> read the lesson and note unfamiliar words or symbols.</li>
+        <li><strong>Follow an example:</strong> cover the solution and try each step yourself.</li>
+        <li><strong>Practise independently:</strong> attempt questions before checking feedback.</li>
+        <li><strong>Review:</strong> correct errors and revisit the topic later to check what you remember.</li>
+      </ol>
+      <p>Use the current curriculum and your teacher’s instructions to decide which topics to study next. The worked example above teaches a general mathematics method; it is not a substitute for the full grade-level syllabus.</p>
+    </section>
+
     <!-- Footer -->
     <footer class="site-footer">
       <div class="footer-inner">
@@ -329,7 +341,7 @@
               <h4 style="margin:0 0 8px">Explore</h4>
               <div class="footer-links">
                 <a href="index.html">Home</a>
-                <a href="grades.html">Grades</a>
+                <a href="resource-category.html">Grades</a>
                 <a href="subjects.html">Subjects</a>
                 <a href="resource-category.html">Learning Materials</a>
               </div>
@@ -338,7 +350,7 @@
               <h4 style="margin:0 0 8px">Support</h4>
               <div class="footer-links">
                 <a href="quizzes.html">Quizzes</a>
-                <a href="progress.html">Progress</a>
+                <a href="quizzes.html#progressReport">Progress</a>
                 <a href="contact.html">Contact</a>
               </div>
             </div>
@@ -347,11 +359,8 @@
         <div>
           <h4 style="margin:0 0 8px">Contact</h4>
           <div style="color:#cbd5e1">WhatsApp: <strong>+254 798 462 815</strong></div>
-          <div style="color:#cbd5e1;margin-top:8px">Subscribe for updates</div>
-          <form id="footerSubscribe" style="margin-top:8px;display:flex;gap:8px">
-            <input type="email" id="subscribeEmail" placeholder="you@example.com" style="padding:8px;border-radius:8px;border:1px solid var(--line);min-width:0">
-            <button class="btn" type="submit">Subscribe</button>
-          </form>
+          <div style="color:#cbd5e1;margin-top:8px">For updates, corrections or learning support:</div>
+          <p style="margin:8px 0 0"><a class="btn" href="contact.html">Contact CBE Nexus</a></p>
         </div>
       </div>
       <div style="max-width:var(--max-width);margin:14px auto 0;color:#94a3b8;font-size:0.88rem;text-align:center">© CBE Nexus — Designed for Kenyan learners • Privacy · Terms</div>
@@ -368,26 +377,8 @@
     if(closeBtn){closeBtn.addEventListener('click', ()=>{mobileNav.style.display='none';mobileNav.setAttribute('aria-hidden','true');document.body.style.overflow=''});
     }
 
-    // Student progress (simple localStorage demo)
-    function updateProgressUI(){
-      const mathsCompleted = parseInt(localStorage.getItem('mathsCompleted')||0,10);
-      const sciencePassed = parseInt(localStorage.getItem('sciencePassed')||0,10);
-      const mathsTotal = 12;
-      const scienceTotal = 6;
-      document.getElementById('mathsCompleted').textContent = mathsCompleted;
-      document.getElementById('sciencePassed').textContent = sciencePassed;
-      document.getElementById('mathsFill').style.width = Math.min(100,Math.round((mathsCompleted/mathsTotal)*100)) + '%';
-      document.getElementById('scienceFill').style.width = Math.min(100,Math.round((sciencePassed/scienceTotal)*100)) + '%';
-    }
-    document.getElementById('resetProgressBtn').addEventListener('click', ()=>{localStorage.removeItem('mathsCompleted');localStorage.removeItem('sciencePassed');updateProgressUI();});
-    // simulate some progress for demo purposes on first load
-    if(!localStorage.getItem('mathsCompleted')){localStorage.setItem('mathsCompleted','4')}
-    if(!localStorage.getItem('sciencePassed')){localStorage.setItem('sciencePassed','2')}
-    updateProgressUI();
-
-    // Footer subscribe form
-    document.getElementById('footerSubscribe').addEventListener('submit', function(e){e.preventDefault();const email=document.getElementById('subscribeEmail').value; if(!email){alert('Enter your email');return;} this.querySelector('button').textContent='Subscribed'; setTimeout(()=>{this.querySelector('button').textContent='Subscribe'},2000);
-    });
+    // Learner progress is shown in the quiz area only after a real quiz attempt.
+    // This page intentionally does not fabricate or simulate completion records.
 
     // Buttons real actions: hero start learning scroll
     document.getElementById('startLearningBtn').addEventListener('click', function(e){e.preventDefault(); document.getElementById('startLearning').scrollIntoView({behavior:'smooth'});});
