@@ -1,5 +1,5 @@
 (async function(){const $=id=>document.getElementById(id);const ids=["cvName","cvJobTitle","cvEmail","cvPhone","cvCountry","cvType","cvPages","cvLanguage","cvProfile","cvEducation","cvClass","cvUnits","cvExperience","cvAchievements","cvSkills","cvCurriculum","cvCertifications","cvReferees","cvTargetJob","cvTheme"];const esc=v=>String(v||"").replace(/[&<>\"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]));async function readCvApiJson(response){const raw=await response.text();if(!raw.trim())throw new Error("The CV service returned an empty response (HTTP "+response.status+").");try{return JSON.parse(raw)}catch(error){throw new Error("The CV service returned an invalid response (HTTP "+response.status+").");}}
-const themes={navy:{name:"Professional Navy",accent:"#173a5e"},charcoal:{name:"Executive Charcoal",accent:"#33383d"},royal:{name:"Royal Blue",accent:"#2457a6"},teal:{name:"Modern Teal",accent:"#147d7a"},forest:{name:"Professional Green",accent:"#2f6b4f"},burgundy:{name:"Classic Burgundy",accent:"#7a263a"},brown:{name:"Warm Brown",accent:"#795548"},black:{name:"Classic Black",accent:"#111827"}};const getTheme=key=>themes[key]||themes.navy;const section=(t,v)=>v?"<h3>"+t+"</h3><p style='white-space:pre-line'>"+esc(v)+"</p>":"";let adminAuthenticated=false;async function checkAdmin(){try{const r=await fetch("/api/cv/admin-status",{credentials:"same-origin",cache:"no-store"});const d=await readCvApiJson(r).catch(()=>({}));adminAuthenticated=!!(r.ok&&d.ok&&d.authenticated);if(adminAuthenticated)document.body.classList.add("admin-unlocked")}catch(e){adminAuthenticated=false}sync()}function sync(){const a=adminAuthenticated;$("payToDownloadCv").style.display=a?"none":"inline-block";$("adminFreeDownloadCv").style.display=a?"inline-block":"none"}function data(){return Object.fromEntries(ids.map(id=>[id,$(id).value.trim()]))}
+const themes={navy:{name:"Professional Navy",accent:"#173a5e"},charcoal:{name:"Executive Charcoal",accent:"#33383d"},royal:{name:"Royal Blue",accent:"#2457a6"},teal:{name:"Modern Teal",accent:"#147d7a"},forest:{name:"Professional Green",accent:"#2f6b4f"},burgundy:{name:"Classic Burgundy",accent:"#7a263a"},brown:{name:"Warm Brown",accent:"#795548"},black:{name:"Classic Black",accent:"#111827"}};const getTheme=key=>themes[key]||themes.navy;const section=(t,v)=>v?"<h3>"+t+"</h3><p style='white-space:pre-line'>"+esc(v)+"</p>":"";let adminAuthenticated=false;async function checkAdmin(){try{const r=await fetch("/api/cv/admin-status",{credentials:"same-origin",cache:"no-store"});const d=await readCvApiJson(r).catch(()=>({}));adminAuthenticated=!!(r.ok&&d.ok&&d.authenticated);if(adminAuthenticated)document.body.classList.add("admin-unlocked")}catch(e){adminAuthenticated=false}sync()}function sync(){const a=adminAuthenticated;$("payToDownloadCv").style.display=a?"none":"inline-block";$("payWithPaystackCv").style.display=a?"none":"inline-block";$("adminFreeDownloadCv").style.display=a?"inline-block":"none"}function data(){return Object.fromEntries(ids.map(id=>[id,$(id).value.trim()]))}
 async function loadCountryGuidance(){
  const select=$("cvCountry"),box=$("cvCountryGuidance");if(!select||!box)return;
  const option=select.options[select.selectedIndex],slug=option&&option.dataset?option.dataset.countrySlug:"";
@@ -40,11 +40,13 @@ async function generate(){const d=data();if(!d.cvName||!d.cvJobTitle||!d.cvEmail
 async function handleCvPaystackReturn(){
  const params=new URLSearchParams(window.location.search),reference=params.get("cv_payment_reference");
  if(!reference)return;
+ let paymentVerified=false;
  $("cvPaymentStatus").textContent="Verifying your international CV payment securely…";
  try{
   const response=await fetch("/api/cv/paystack/verify?reference="+encodeURIComponent(reference),{credentials:"same-origin",cache:"no-store"});
   const result=await readCvApiJson(response);
   if(!response.ok||!result.ok||!result.paid)throw new Error(result.message||result.error||"Payment has not yet been confirmed. Your CV remains locked.");
+  paymentVerified=true;
   const saved=sessionStorage.getItem("cbe_cv_pending_data");
   if(!saved)throw new Error("Payment is confirmed, but this browser session no longer has your CV details. Please contact CBE Nexus support with payment reference "+reference+".");
   const d=JSON.parse(saved);
@@ -55,6 +57,6 @@ async function handleCvPaystackReturn(){
   if(!button){button=document.createElement("button");button.type="button";button.id="cvPaystackDownload";button.className="primary-button";button.textContent="Download My Paid CV";$("cvPaymentStatus").after(button);button.addEventListener("click",async()=>{await download();sessionStorage.removeItem("cbe_cv_pending_data");button.remove()})}
   $("cvPaymentStatus").textContent="Payment confirmed ($"+Number(result.amount).toFixed(2)+"). Your CV is unlocked. Select Download My Paid CV.";
  }catch(error){$("cvPaymentStatus").textContent=error.message||"Payment verification is pending. Please refresh this page in a moment."}
- finally{params.delete("cv_payment_reference");const clean=window.location.pathname+(params.toString()?"?"+params.toString():"")+window.location.hash;window.history.replaceState({},document.title,clean)}
+ finally{if(paymentVerified){params.delete("cv_payment_reference");const clean=window.location.pathname+(params.toString()?"?"+params.toString():"")+window.location.hash;window.history.replaceState({},document.title,clean)}}
 }
 $("resetCv").addEventListener("click",()=>setTimeout(()=>{$("cvPreview").innerHTML="";$("previewHint").style.display="block";$("cvStatus").textContent="";$("cvPaymentStatus").textContent="";sync()},0));sync();checkAdmin();handleCvPaystackReturn()})();
