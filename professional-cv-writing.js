@@ -29,7 +29,9 @@ async function generate(){const d=data();if(!d.cvName||!d.cvJobTitle||!d.cvEmail
  if(!Object.prototype.hasOwnProperty.call(prices,pkg)){$("cvPaymentStatus").textContent="Select a valid CV package.";return}
  const button=$("payWithPaystackCv");button.disabled=true;$("cvPaymentStatus").textContent="Preparing secure Paystack checkout…";
  try{
-  sessionStorage.setItem("cbe_cv_pending_data",JSON.stringify(d));
+  let photoData="";const photoFile=$("cvPhoto")&&$("cvPhoto").files?$("cvPhoto").files[0]:null;
+  if(photoFile){if(photoFile.size>1024*1024)throw new Error("For international checkout, please use a CV photo smaller than 1 MB.");photoData=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result||""));reader.onerror=reject;reader.readAsDataURL(photoFile)})}
+  sessionStorage.setItem("cbe_cv_pending_data",JSON.stringify({fields:d,photoData,photoName:photoFile?photoFile.name:"",photoType:photoFile?photoFile.type:""}));
   const response=await fetch("/api/cv/paystack/checkout",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({package:pkg,email:email.trim()})});
   const result=await readCvApiJson(response);
   if(!response.ok||!result.ok)throw new Error(result.error||"International checkout could not be started.");
@@ -49,8 +51,9 @@ async function handleCvPaystackReturn(){
   paymentVerified=true;
   const saved=sessionStorage.getItem("cbe_cv_pending_data");
   if(!saved)throw new Error("Payment is confirmed, but this browser session no longer has your CV details. Please contact CBE Nexus support with payment reference "+reference+".");
-  const d=JSON.parse(saved);
+  const savedData=JSON.parse(saved),d=savedData.fields||savedData;
   for(const [key,value] of Object.entries(d)){if($(key))$(key).value=String(value??"")}
+  if(savedData.photoData&&$("cvPhoto")){const blob=await fetch(savedData.photoData).then(response=>response.blob()),file=new File([blob],savedData.photoName||"cv-photo.jpg",{type:savedData.photoType||blob.type||"image/jpeg"}),transfer=new DataTransfer();transfer.items.add(file);$("cvPhoto").files=transfer.files}
   await generate();
   if($("cvPreview").dataset.generated!=="true")throw new Error("Payment is confirmed. Please review and regenerate your CV before downloading.");
   let button=$("cvPaystackDownload");
