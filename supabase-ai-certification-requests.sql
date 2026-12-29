@@ -32,3 +32,6 @@ alter table public.ai_certification_requests add column if not exists payment_pr
 alter table public.ai_certification_requests add column if not exists customer_email text;
 alter table public.ai_certification_requests add column if not exists currency text not null default 'KES';
 create unique index if not exists ai_cert_requests_payment_reference_uidx on public.ai_certification_requests(payment_reference) where payment_reference is not null;
+
+alter table public.ai_certification_requests add column if not exists eligibility_verified_at timestamptz;
+alter table public.ai_certification_requests add column if not exists eligibility_verified_by text;
