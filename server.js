@@ -2387,8 +2387,18 @@ async function handleApi(req,res,url){
     const p=JSON.parse((await readBody(req))||"{}"),id=String(p.id||"").trim(),status=String(p.status||"").trim().toLowerCase();
     if(!id||!["paid_verified","rejected"].includes(status)){sendJson(res,400,{ok:false,error:"Request ID and status paid_verified or rejected are required."});return true;}
     const patch={status,payment_verified_at:new Date().toISOString(),payment_verified_by:"admin"};
-    if(supabaseConfigured){try{const {data,error}=await supabase.from("ai_certification_requests").update(patch).eq("id",id).select("*").single();if(error)throw error;sendJson(res,200,{ok:true,request:data});return true;}catch(error){console.error("AI certification payment update error:",error);sendJson(res,500,{ok:false,error:"Certification payment status could not be updated."});return true;}}
-    const rows=await readJsonStore("ai-certification-requests.json"),found=rows.find(x=>String(x.id)===id);if(!found){sendJson(res,404,{ok:false,error:"Certification request not found."});return true;}Object.assign(found,patch);await fs.writeFile(path.join(DATA_DIR,"ai-certification-requests.json"),JSON.stringify(rows,null,2));sendJson(res,200,{ok:true,request:found});return true;
+    if(supabaseConfigured){try{
+      const {data:existing,error:lookupError}=await supabase.from("ai_certification_requests").select("id,payment_provider").eq("id",id).maybeSingle();
+      if(lookupError)throw lookupError;
+      if(!existing){sendJson(res,404,{ok:false,error:"Certification request not found."});return true;}
+      if(String(existing.payment_provider||"").toLowerCase()==="paystack"){sendJson(res,409,{ok:false,error:"Paystack payments must be verified directly with Paystack. They cannot be approved through the M-Pesa receipt workflow."});return true;}
+      const {data,error}=await supabase.from("ai_certification_requests").update(patch).eq("id",id).select("*").single();
+      if(error)throw error;sendJson(res,200,{ok:true,request:data});return true;
+    }catch(error){console.error("AI certification payment update error:",error);sendJson(res,500,{ok:false,error:"Certification payment status could not be updated."});return true;}}
+    const rows=await readJsonStore("ai-certification-requests.json"),found=rows.find(x=>String(x.id)===id);
+    if(!found){sendJson(res,404,{ok:false,error:"Certification request not found."});return true;}
+    if(String(found.payment_provider||"").toLowerCase()==="paystack"){sendJson(res,409,{ok:false,error:"Paystack payments must be verified directly with Paystack. They cannot be approved through the M-Pesa receipt workflow."});return true;}
+    Object.assign(found,patch);await fs.writeFile(path.join(DATA_DIR,"ai-certification-requests.json"),JSON.stringify(rows,null,2));sendJson(res,200,{ok:true,request:found});return true;
   }
   if(req.method==="POST"&&url.pathname==="/api/admin/ai-certification-eligibility"){
     if(!verifyAdminSession(req)){sendJson(res,401,{ok:false,error:"Admin login required."});return true;}
