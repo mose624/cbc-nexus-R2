@@ -62,4 +62,10 @@
     pending.set(path, promise);
     return promise;
   };
+  const preloadDefaultCountry = function () {
+    const selector = document.getElementById("quizCountryInput");
+    if (selector && selector.value) window.CBENexusEnsureCountryQuestionPack(selector.value).catch(function (error) { console.warn("Default question pack preload failed:", error); });
+  };
+  if ("requestIdleCallback" in window) window.requestIdleCallback(preloadDefaultCountry, { timeout: 1800 });
+  else window.setTimeout(preloadDefaultCountry, 1200);
 })();
