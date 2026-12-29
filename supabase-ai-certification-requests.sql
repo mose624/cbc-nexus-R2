@@ -24,3 +24,11 @@ alter table public.ai_certification_requests enable row level security;
 create policy "Admin/service role manages certification requests"
 on public.ai_certification_requests for all
 to service_role using (true) with check (true);
+
+-- International AI Academy certificate checkout (Paystack).
+-- Existing Kenyan M-Pesa receipt workflow and KSh 250 fee remain unchanged.
+alter table public.ai_certification_requests add column if not exists payment_reference text;
+alter table public.ai_certification_requests add column if not exists payment_provider text;
+alter table public.ai_certification_requests add column if not exists customer_email text;
+alter table public.ai_certification_requests add column if not exists currency text not null default 'KES';
+create unique index if not exists ai_cert_requests_payment_reference_uidx on public.ai_certification_requests(payment_reference) where payment_reference is not null;
