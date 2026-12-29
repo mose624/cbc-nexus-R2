@@ -262,11 +262,22 @@ async function openResourceViewer(resource){
       viewerFrame.style.display="block";
       viewerFrame.removeAttribute("src");
       viewerFrame.srcdoc=previewHtml;
-    }else{
+    }else if(previewType==="image"&&viewUrl){
       const box=document.getElementById("pdfViewer");if(box)box.classList.remove("active");
       viewerFrame.style.display="block";
       viewerFrame.removeAttribute("srcdoc");
-      viewerFrame.src="https://view.officeapps.live.com/op/embed.aspx?src="+encodeURIComponent(viewUrl);
+      viewerFrame.src=viewUrl;
+    }else{
+      const box=document.getElementById("pdfViewer");
+      if(box){box.classList.remove("active");box.innerHTML="";}
+      viewerFrame.style.display="none";
+      viewerFrame.removeAttribute("src");
+      viewerFrame.removeAttribute("srcdoc");
+      const message=document.createElement("div");
+      message.className="pdf-error";
+      message.textContent="An in-browser preview is not available for this file format yet. The original document remains available through the normal download and payment process.";
+      if(box){box.classList.add("active");box.appendChild(message);}
+      else throw new Error("This file format cannot be previewed in the browser yet.");
     }
   }catch(error){
     closeViewer();
