@@ -10,7 +10,8 @@
   const rows = [];
   const seen = { titles: new Map(), descriptions: new Map(), intros: new Map() };
   const clean = value => String(value == null ? "" : value).replace(/\s+/g, " ").trim();
-  const count = value => Array.isArray(value) ? value.length : 0;
+  const hasText = value => clean(value).length > 0;
+  const asList = value => Array.isArray(value) ? value : [];
   const add = (row, code, severity, detail) => row.issues.push({ code, severity, detail });
   const urlIsHttps = value => {
     try { return new URL(value).protocol === "https:"; } catch (_) { return false; }
@@ -29,12 +30,11 @@
       curriculum: clean(data.curriculum || data.curriculumDescription || ""),
       authority: clean(data.authority || data.curriculumAuthority || ""),
       language: clean(data.instructionLanguages || data.officialLanguages || data.language || data.curriculumLanguages || ""),
-      exams: Array.isArray(data.exams) ? data.exams : [],
-      sources: Array.isArray(data.officialSources) ? data.officialSources :
-        Array.isArray(data.sources) ? data.sources : [],
-      faqs: Array.isArray(data.seoFaqs) ? data.seoFaqs : [],
-      topics: Array.isArray(data.seoTopics) ? data.seoTopics : [],
-      verifiedAt: clean(data.verifiedAt || ""),
+      exams: hasText(data.exams) || asList(data.exams).length > 0 || asList(data.examsDetail).length > 0,
+      sources: asList(data.officialSources).length ? asList(data.officialSources) : asList(data.sources),
+      faqs: asList(data.seoFaqs),
+      topics: asList(data.seoTopics),
+      verifiedAt: clean(data.verifiedAt || data.lastVerified || ""),
       issues: []
     };
     if (!row.title) add(row, "missing-seo-title", "high", "No country-specific SEO title is defined in the country data.");
@@ -43,13 +43,15 @@
     else if (row.description.length < 70 || row.description.length > 160) add(row, "description-length", "medium", "Description length is " + row.description.length + " characters; review for useful, concise wording.");
     if (!row.heading) add(row, "missing-country-heading", "high", "No country-specific page heading is defined.");
     if (row.intro.length < 250) add(row, "short-or-missing-introduction", "high", "Country introduction has " + row.intro.length + " characters; add useful, country-specific context.");
+    if (!data || !Object.keys(data).length) add(row, "missing-country-profile", "high", "No country-specific profile object was found in the loaded registry.");
     if (row.curriculum.length < 20) add(row, "missing-curriculum-context", "high", "Curriculum or education-pathway context is missing or too short.");
     if (row.authority.length < 10) add(row, "missing-education-authority", "medium", "Name the relevant ministry, regulator or responsible authority.");
     if (row.language.length < 5) add(row, "missing-language-context", "medium", "Add the principal language(s) of instruction and explain variation where relevant.");
-    if (!row.exams.length) add(row, "missing-assessment-pathway", "medium", "No examination, assessment or school-completion pathway is listed.");
+    if (!row.exams) add(row, "missing-assessment-pathway", "medium", "No examination, assessment or school-completion pathway is listed.");
     const validSources = row.sources.filter(source => source && urlIsHttps(source.url));
     if (!validSources.length) add(row, "missing-official-source-links", "high", "No officialSources/sources array with a valid HTTPS link was found.");
-    if (row.faqs.length < 2) add(row, "insufficient-faqs", "medium", "Only " + row.faqs.length + " usable FAQ records found; aim for at least two accurate country-specific questions.");
+    const usableFaqs = row.faqs.filter(faq => faq && hasText(faq.question) && hasText(faq.answer));
+    if (usableFaqs.length < 2) add(row, "insufficient-faqs", "medium", "Only " + usableFaqs.length + " usable FAQ records found; aim for at least two accurate country-specific questions.");
     if (row.topics.length < 4) add(row, "thin-topic-coverage", "low", "Only " + row.topics.length + " SEO topic phrases found; add relevant non-repetitive topic coverage.");
     if (!/^20\d{2}-\d{2}-\d{2}$/.test(row.verifiedAt)) add(row, "missing-verification-date", "medium", "Add a YYYY-MM-DD verification date for the profile's official references.");
     [["titles", row.title], ["descriptions", row.description], ["intros", row.intro]].forEach(([kind, value]) => {
