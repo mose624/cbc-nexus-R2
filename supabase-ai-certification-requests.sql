@@ -21,6 +21,7 @@ create table if not exists public.ai_certification_requests (
 create index if not exists ai_cert_requests_status_idx on public.ai_certification_requests(status);
 create index if not exists ai_cert_requests_receipt_idx on public.ai_certification_requests(mpesa_receipt);
 alter table public.ai_certification_requests enable row level security;
+drop policy if exists "Admin/service role manages certification requests" on public.ai_certification_requests;
 create policy "Admin/service role manages certification requests"
 on public.ai_certification_requests for all
 to service_role using (true) with check (true);
