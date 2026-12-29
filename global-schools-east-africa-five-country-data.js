@@ -105,7 +105,6 @@ papers:[
 jobs:[{name:"MoGEI official notices",type:"Check national and state education recruitment notices",url:"https://mogei.gov.ss/"}]
 }
 });
-}
 Object.assign(d["south-sudan"],{
  seoTitle:"South Sudan Education System, P8 & S4 Curriculum, CPE and CSE Exams | CBE Nexus",
  seoDescription:"Explore South Sudan's 8-year primary and 4-year secondary education system, NCDC curriculum, P1–P8 Science and Mathematics, S1–S4 subjects, CPE and CSE national examinations.",
