@@ -1974,19 +1974,18 @@ async function handleApi(req,res,url){
         const converted=await mammoth.convertToHtml({buffer:docxBuffer});
         let documentHtml=String(converted.value||"");
         if(!documentHtml.trim()) throw new Error("The Word document contains no readable content.");
-        // Mammoth preserves headings, paragraphs, lists, tables, links and embedded images.
-        // Sanitize generated markup before placing it in a sandboxed preview iframe.
+        // Preserve Word document structure while sanitizing the generated preview markup.
         documentHtml=documentHtml
-          .replace(/<(script|style|iframe|object|embed|form|input|button|svg|math)\\b[\\s\\S]*?<\\/\\1\\s*>/gi,"")
-          .replace(/\\s+on[a-z]+\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s>]+)/gi,"")
-          .replace(/\\s+style\\s*=\\s*(?:"[^"]*"|'[^']*')/gi,"")
-          .replace(/\\s+href\\s*=\\s*(["'])(?!https?:|mailto:)[\\s\\S]*?\\1/gi,' href="#"')
-          .replace(/\\s+src\\s*=\\s*(["'])(?!data:image\\/(?:png|jpeg|gif|webp);base64,)[\\s\\S]*?\\1/gi,"")
-          .replace(/<(?!\\/?(?:p|h[1-6]|ul|ol|li|table|thead|tbody|tr|th|td|strong|b|em|i|u|s|sup|sub|a|img|br|hr)\\b)[^>]*>/gi,"");
+          .replace(/<(script|style|iframe|object|embed|form|input|button|svg|math)\b[\s\S]*?<\/\1\s*>/gi,"")
+          .replace(/\s+on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi,"")
+          .replace(/\s+style\s*=\s*(?:"[^"]*"|'[^']*')/gi,"")
+          .replace(/\s+href\s*=\s*(["'])(?!https?:|mailto:)[\s\S]*?\1/gi,' href="#"')
+          .replace(/\s+src\s*=\s*(["'])(?!data:image\/(?:png|jpeg|gif|webp);base64,)[\s\S]*?\1/gi,"")
+          .replace(/<(?!\/?(?:p|h[1-6]|ul|ol|li|table|thead|tbody|tr|th|td|strong|b|em|i|u|s|sup|sub|a|img|br|hr)\b)[^>]*>/gi,"");
         if(documentHtml.length>1500000) documentHtml=documentHtml.slice(0,1500000);
         const escapeHtml=(value)=>String(value).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
         const safeTitle=escapeHtml(resource.title||fileName||"CBE Nexus Word preview");
-        const html="<!doctype html><html><head><meta charset=\\"utf-8\\"><meta name=\\"viewport\\" content=\\"width=device-width,initial-scale=1\\"><meta http-equiv=\\"Content-Security-Policy\\" content=\\"default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:\\"><title>"+safeTitle+"</title><style>*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,sans-serif;color:#172536}body{background:#e9eef4;padding:24px}.paper{width:min(210mm,100%);min-height:260mm;margin:0 auto;background:#fff;padding:22mm 20mm;box-shadow:0 8px 30px rgba(15,35,55,.16);line-height:1.55;overflow-wrap:anywhere}.paper h1,.paper h2,.paper h3,.paper h4{color:#153b5b;line-height:1.25;break-after:avoid}.paper p{margin:0 0 10pt}.paper ul,.paper ol{padding-left:24px}.paper li{margin:0 0 5pt}.paper table{width:100%;border-collapse:collapse;margin:12pt 0;break-inside:avoid}.paper th,.paper td{border:1px solid #aebbc8;padding:7px 9px;vertical-align:top}.paper th{background:#eaf1f7;font-weight:700}.paper img{max-width:100%;height:auto;object-fit:contain}.paper a{color:#075985;text-decoration:underline}.preview-note{max-width:210mm;margin:0 auto 12px;color:#425466;font-size:12px}@media(max-width:700px){body{padding:8px}.paper{padding:18px;min-height:0;box-shadow:0 2px 10px rgba(15,35,55,.12)}}</style></head><body><div class=\\"preview-note\\">Formatted Word preview. Headings, lists, tables and embedded images are retained; exact pagination and some page styling may differ from the original Word application.</div><main class=\\"paper\\">"+documentHtml+"</main></body></html>";
+        const html="<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:\"><title>"+safeTitle+"</title><style>*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,sans-serif;color:#172536}body{background:#e9eef4;padding:24px}.paper{width:min(210mm,100%);min-height:260mm;margin:0 auto;background:#fff;padding:22mm 20mm;box-shadow:0 8px 30px rgba(15,35,55,.16);line-height:1.55;overflow-wrap:anywhere}.paper h1,.paper h2,.paper h3,.paper h4{color:#153b5b;line-height:1.25;break-after:avoid}.paper p{margin:0 0 10pt}.paper ul,.paper ol{padding-left:24px}.paper li{margin:0 0 5pt}.paper table{width:100%;border-collapse:collapse;margin:12pt 0;break-inside:avoid}.paper th,.paper td{border:1px solid #aebbc8;padding:7px 9px;vertical-align:top}.paper th{background:#eaf1f7;font-weight:700}.paper img{max-width:100%;height:auto;object-fit:contain}.paper a{color:#075985;text-decoration:underline}.preview-note{max-width:210mm;margin:0 auto 12px;color:#425466;font-size:12px}@media(max-width:700px){body{padding:8px}.paper{padding:18px;min-height:0;box-shadow:0 2px 10px rgba(15,35,55,.12)}}</style></head><body><div class=\"preview-note\">Formatted Word preview. Headings, lists, tables and embedded images are retained; exact pagination and some page styling may differ from the original Word application.</div><main class=\"paper\">"+documentHtml+"</main></body></html>";
         sendJson(res,200,{ok:true,previewHtml:html,expiresIn:300,fileName,title:resource.title||"",previewOnly:true,previewType:"docx"});
         return true;
       }
