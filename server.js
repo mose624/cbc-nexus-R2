@@ -2390,13 +2390,30 @@ async function handleApi(req,res,url){
     if(supabaseConfigured){try{const {data,error}=await supabase.from("ai_certification_requests").update(patch).eq("id",id).select("*").single();if(error)throw error;sendJson(res,200,{ok:true,request:data});return true;}catch(error){console.error("AI certification payment update error:",error);sendJson(res,500,{ok:false,error:"Certification payment status could not be updated."});return true;}}
     const rows=await readJsonStore("ai-certification-requests.json"),found=rows.find(x=>String(x.id)===id);if(!found){sendJson(res,404,{ok:false,error:"Certification request not found."});return true;}Object.assign(found,patch);await fs.writeFile(path.join(DATA_DIR,"ai-certification-requests.json"),JSON.stringify(rows,null,2));sendJson(res,200,{ok:true,request:found});return true;
   }
+  if(req.method==="POST"&&url.pathname==="/api/admin/ai-certification-eligibility"){
+    if(!verifyAdminSession(req)){sendJson(res,401,{ok:false,error:"Admin login required."});return true;}
+    const p=JSON.parse((await readBody(req))||"{}"),id=String(p.id||"").trim();
+    if(!id){sendJson(res,400,{ok:false,error:"Certification request ID is required."});return true;}
+    if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Eligibility review requires the permanent certification database."});return true;}
+    try{
+      const {data:request,error}=await supabase.from("ai_certification_requests").select("id,status,payment_provider,module_scores,final_score,project_title,project_evidence").eq("id",id).maybeSingle();
+      if(error)throw error;
+      if(!request||String(request.payment_provider||"").toLowerCase()!=="paystack"||request.status!=="paid_verified"){sendJson(res,404,{ok:false,error:"A Paystack-paid certification request was not found."});return true;}
+      const scores=Array.isArray(request.module_scores)?request.module_scores.map(Number):[];
+      if(scores.length!==6||scores.some(v=>!Number.isFinite(v)||v<70)||!Number.isFinite(Number(request.final_score))||Number(request.final_score)<70||String(request.project_title||"").trim().length<3||String(request.project_evidence||"").trim().length<80){sendJson(res,400,{ok:false,error:"The saved assessment evidence does not meet the certification requirements. Do not approve eligibility."});return true;}
+      const {data,error:updateError}=await supabase.from("ai_certification_requests").update({eligibility_verified_at:new Date().toISOString(),eligibility_verified_by:"admin"}).eq("id",id).eq("status","paid_verified").select("id,eligibility_verified_at").single();
+      if(updateError)throw updateError;
+      sendJson(res,200,{ok:true,request:data,message:"Assessment eligibility approved. The learner may now generate the certificate."});return true;
+    }catch(error){console.error("AI certification eligibility review error:",error);sendJson(res,500,{ok:false,error:"Eligibility review could not be saved."});return true;}
+  }
   if(req.method==="POST"&&url.pathname==="/api/ai/certificates"){
     const p=JSON.parse((await readBody(req))||"{}"),requestId=String(p.requestId||"").trim();
     if(!requestId){sendJson(res,400,{ok:false,error:"A verified certification request is required."});return true;}
     let request=null;
     if(supabaseConfigured){try{const {data,error}=await supabase.from("ai_certification_requests").select("*").eq("id",requestId).eq("status","paid_verified").maybeSingle();if(error)throw error;request=data;}catch(error){console.error("AI certificate request lookup error:",error);sendJson(res,500,{ok:false,error:"Certification payment verification could not be checked."});return true;}}
     else request=(await readJsonStore("ai-certification-requests.json")).find(x=>String(x.id)===requestId&&x.status==="paid_verified");
-    if(!request){sendJson(res,403,{ok:false,error:"Certificate issuance is locked. The KSh 250 payment must be verified by CBE Nexus first."});return true;}
+    if(!request){sendJson(res,403,{ok:false,error:"Certificate issuance is locked. The certification payment must be verified by CBE Nexus first."});return true;}
+    if(String(request.payment_provider||"").toLowerCase()==="paystack"&&!request.eligibility_verified_at){sendJson(res,403,{ok:false,error:"Payment is verified. Certificate issuance is pending CBE Nexus review of your assessment scores and final project."});return true;}
     const certificateId="CBEN-AI-"+new Date().getFullYear()+"-"+crypto.randomBytes(5).toString("hex").toUpperCase(),issuedAt=new Date().toISOString();
     const avg=Math.round(Number(request.module_scores.reduce((a,b)=>a+Number(b),0))/6),grade=Number(request.final_score)>=80?"A":Number(request.final_score)>=70?"B":"C";
     const competencies=Array.isArray(p.competencies)?p.competencies.map(String).slice(0,20):["AI literacy","Applied AI workflows","Critical evaluation","Responsible AI","Practical problem solving"];
