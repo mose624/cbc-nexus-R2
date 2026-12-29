@@ -130,7 +130,7 @@ async function createInlineUrl(key, fileName, contentType) {
     .replace(/[\r\n"]/g, "_")
     .replace(/[\\/]/g, "_")
     .trim() || "preview";
-  const allowedInlineTypes = new Set(["image/jpeg", "image/png", "image/webp", "image/gif"]);
+  const allowedInlineTypes = new Set(["application/pdf", "image/jpeg", "image/png", "image/webp", "image/gif"]);
   const safeType = allowedInlineTypes.has(String(contentType || "").toLowerCase())
     ? String(contentType).toLowerCase()
     : "application/octet-stream";
