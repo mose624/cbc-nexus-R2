@@ -627,7 +627,7 @@ function setCurriculumOptions(countryEl, curriculumEl, preferred){
   const initialParams = new URLSearchParams(window.location.search);
   if (country && initialParams.get("country")) country.value = initialParams.get("country");
   if (country && curriculum) setCurriculumOptions(country,curriculum,initialParams.get("curriculum") || (country.value==="Kenya" ? "Kenya CBC/CBE" : ""));
-  if (country && curriculum) country.addEventListener("change",function(){setCurriculumOptions(country,curriculum,"");refreshLevelOptions(country.value,curriculum.value,grade,gradeList);if(typeof refreshSubjectOptions==="function")refreshSubjectOptions();});
+  if (country && curriculum) country.addEventListener("change",function(){setCurriculumOptions(country,curriculum,"");refreshLevelOptions(country.value,curriculum.value,grade,gradeList);if(typeof refreshSubjectOptions==="function")refreshSubjectOptions();if(window.CBENexusEnsureCountryQuestionPack){window.CBENexusEnsureCountryQuestionPack(country.value).catch(function(error){console.warn("Country question pack load failed:",error);});}});
 
   const learnerId = document.getElementById("quizLearnerIdInput");
   const grade = document.getElementById("quizGradeInput");
@@ -2063,6 +2063,12 @@ function setCurriculumOptions(countryEl, curriculumEl, preferred){
       status.textContent = "Enter the learner name before starting.";
       learner.focus();
       return;
+    }
+
+    if (window.CBENexusEnsureCountryQuestionPack) {
+      status.textContent = "Loading the selected country question bank…";
+      try { await window.CBENexusEnsureCountryQuestionPack(country && country.value || "Kenya"); }
+      catch (error) { status.textContent = "The selected country question bank could not load. Please check your connection and try again."; return; }
     }
 
     if (window.CBENexusAdminQuestionsReady) {
