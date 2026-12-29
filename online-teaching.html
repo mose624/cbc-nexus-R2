@@ -217,6 +217,8 @@ body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:#f8fbff;color:#101
 document.getElementById('year').textContent=new Date().getFullYear();
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+async function readApiJson(response){const raw=await response.text();if(!raw.trim())throw new Error('The server returned an empty response (HTTP '+response.status+'). Please try again shortly.');try{return JSON.parse(raw)}catch(error){throw new Error('The server returned an invalid response (HTTP '+response.status+'). Please try again shortly.');}}
+
 function teacherCard(t){
  const promoted=t.listing_plan!=='basic'&&t.promoted_until&&Date.parse(t.promoted_until)>Date.now();
  const rate=t.hourly_rate?'<p class="teacher-rate">'+esc(t.rate_currency||'USD')+' '+esc(Number(t.hourly_rate).toFixed(2))+' <small>/ hour</small></p>':'';
@@ -230,7 +232,7 @@ async function loadTeachers(){
  results.innerHTML='<p class="directory-loading">Loading approved teacher profiles…</p>';
  try{
   const response=await fetch('/api/global-teachers?'+params.toString(),{headers:{Accept:'application/json'}});
-  const data=await response.json();
+  const data=await readApiJson(response);
   if(!response.ok||!data.ok)throw new Error(data.error||'Directory could not be loaded.');
   results.innerHTML=data.teachers.length?'<div class="teacher-results-heading"><strong>'+data.count+' approved teacher'+(data.count===1?'':'s')+'</strong><span>Public profiles</span></div><div class="teacher-card-grid">'+data.teachers.map(teacherCard).join('')+'</div>':'<div class="directory-empty"><strong>No matching approved teachers yet</strong><p>Try a broader search. Profiles appear after CBE Nexus review and payment eligibility checks.</p></div>';
   msg.style.display='none';
@@ -271,7 +273,7 @@ $('teacherInterest').addEventListener('submit',async e=>{
  button.disabled=true;button.textContent='Submitting application…';status.style.display='block';status.textContent='Saving your application securely…';
  try{
   const response=await fetch('/api/global-teachers/register',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)});
-  const data=await response.json();
+  const data=await readApiJson(response);
   if(!response.ok||!data.ok)throw new Error(data.error||'Application could not be submitted.');
   const applicationId=data.application?.id;
   status.innerHTML='';
@@ -334,7 +336,7 @@ loadTeachers();
  async function load(){
   try{
    const response=await fetch('/api/public-learner-opportunities',{credentials:'same-origin',cache:'no-store',headers:{Accept:'application/json'}});
-   const data=await response.json();if(!response.ok||!data.ok)throw new Error('Unavailable');
+   const data=await readApiJson(response);if(!response.ok||!data.ok)throw new Error('Unavailable');
    const requests=data.requests||[];root.setAttribute('aria-busy','false');
    if(!requests.length){root.innerHTML='<div class="directory-empty" style="grid-column:1/-1"><strong>No published learner requests yet</strong><p>Genuine opportunities will appear here after CBE Nexus reviews and publishes requests from learners and families.</p></div>';return;}
    root.innerHTML=requests.map(x=>'<article class="teacher-card learner-opportunity-card"><div class="teacher-country">🌍 '+esc(x.learner_country)+'</div><h3>'+esc(x.education_level||'Learner')+'</h3><dl>'+field('Subjects',x.subjects)+field('Curriculum',x.curriculum)+field('Preferred lesson times',x.preferred_times)+field('Time zone',x.time_zone)+field('Lesson mode',x.lesson_mode||'Online')+field('Sessions per week',x.sessions_per_week)+field('Budget',x.budget)+'</dl><span class="smallprint">Published learner opportunity · Contact details protected</span><a class="learner-apply-btn" href="#active-learners" aria-label="Apply to teach this learner; sign in required">✓ Apply</a></article>').join('');
