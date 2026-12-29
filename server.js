@@ -737,7 +737,7 @@ async function handleApi(req,res,url){
         .eq("status","active").ilike("learner_country",country).order("created_at",{ascending:false}).limit(100);
       if(error)throw error;
       const profiles=(data||[]).map(x=>{
-        const parts=String(x.learner_name||"Learner").trim().split(/\s+/).filter(Boolean);
+        const parts=String(x.learner_name||"Learner").trim().split(/\\s+/).filter(Boolean);
         const displayName=parts.length>1?parts[0]+" "+parts[parts.length-1].slice(0,1)+".":(parts[0]||"Learner");
         return {display_name:displayName,learner_country:x.learner_country,education_level:x.education_level,subjects:x.subjects,curriculum:x.curriculum,preferred_times:x.preferred_times,time_zone:x.time_zone,lesson_mode:x.lesson_mode,sessions_per_week:x.sessions_per_week,budget:x.budget};
       });
@@ -787,7 +787,7 @@ async function handleApi(req,res,url){
     try{
       const p=JSON.parse((await readBody(req))||"{}");
       const email=String(p.email||"").trim().toLowerCase(),password=String(p.password||"");
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||!password){sendJson(res,400,{ok:false,error:"Enter your registered email and password."});return true;}
+      if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)||!password){sendJson(res,400,{ok:false,error:"Enter your registered email and password."});return true;}
       if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Login is temporarily unavailable. Please try again later."});return true;}
       const {data,error}=await supabase.auth.signInWithPassword({email,password});
       if(error||!data?.user||!data?.session){sendJson(res,401,{ok:false,error:"Email or password is incorrect. If you forgot your password, use Forgot password."});return true;}
@@ -799,7 +799,7 @@ async function handleApi(req,res,url){
     try{
       const p=JSON.parse((await readBody(req))||"{}");
       const email=String(p.email||"").trim().toLowerCase();
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){sendJson(res,400,{ok:false,error:"Enter a valid email address."});return true;}
+      if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)){sendJson(res,400,{ok:false,error:"Enter a valid email address."});return true;}
       if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Password reset is temporarily unavailable. Please try again later."});return true;}
       const {error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:"https://cbenexus.com/reset-password.html"});
       if(error)throw error;
@@ -1403,8 +1403,8 @@ async function handleApi(req,res,url){
       for(const q of generated){
         const question=String(q.question||"").trim(),options=Array.isArray(q.options)?q.options.map(x=>String(x||"").trim()):[],correctIndex=Number(q.correctIndex);
         if(!question||options.length!==4||options.some(x=>!x)||![0,1,2,3].includes(correctIndex)||!String(q.explanation||"").trim())continue;
-        const norm=question.toLowerCase().replace(/\s+/g," ");
-        if(rows.some(x=>x&&String(x.country||"").toLowerCase()===country.toLowerCase()&&String(x.curriculum||"").toLowerCase()===curriculum.toLowerCase()&&x.grade===grade&&String(x.subject||"").toLowerCase()===subject.toLowerCase()&&String(x.question||"").toLowerCase().replace(/\s+/g," ")===norm))continue;
+        const norm=question.toLowerCase().replace(/\\s+/g," ");
+        if(rows.some(x=>x&&String(x.country||"").toLowerCase()===country.toLowerCase()&&String(x.curriculum||"").toLowerCase()===curriculum.toLowerCase()&&x.grade===grade&&String(x.subject||"").toLowerCase()===subject.toLowerCase()&&String(x.question||"").toLowerCase().replace(/\\s+/g," ")===norm))continue;
         const item={id:"iq-"+Date.now()+"-"+Math.random().toString(36).slice(2,8),country,curriculum,grade,subject,strand:String(q.topic||topic).slice(0,140),question,options,correctIndex,explanation:String(q.explanation).slice(0,2000),imageUrl:"",imageData:"",imageAlt:question,published:true,createdAt:new Date().toISOString(),updatedAt:new Date().toISOString(),difficulty:String(q.difficulty||"Challenging")};
         if(supabaseConfigured){const {error}=await supabase.from("interactive_questions").insert(interactiveQuestionToDb(item));if(error)throw error;}
         rows.unshift(item);saved.push(item);
@@ -3136,7 +3136,7 @@ async function injectChapterNavigation(html,pathname){
   try{
     const entries=await fs.readdir(ROOT);
     const chapters=entries.map(name=>{
-      const found=name.match(new RegExp("^"+prefix+"-chapter-(\\d+)\.html$","i"));
+      const found=name.match(new RegExp("^"+prefix+"-chapter-(\\d+)\\.html$","i"));
       return found?{name,number:Number(found[1])}:null;
     }).filter(Boolean).sort((a,b)=>a.number-b.number);
     const previous=[...chapters].reverse().find(item=>item.number<current);
@@ -3479,7 +3479,7 @@ async function serveStatic(req,res,url){
     html=html.replace(/<meta name="description" content="[^"]*">/i,'<meta name="description" content="'+escapeSeoAttribute(description.slice(0,300))+'">');
     html=html.replace(/<link rel="canonical" href="[^"]*">/i,'<link rel="canonical" href="'+escapeSeoAttribute(canonical)+'">');
     const upsertMeta=(kind,name,value)=>{
-      const re=new RegExp("<meta\\b(?=[^>]*\\b"+kind+"\s*=\s*[\"']"+name+"[\"'])[^>]*>","i");
+      const re=new RegExp("<meta\\b(?=[^>]*\\b"+kind+"\\s*=\\s*[\"']"+name+"[\"'])[^>]*>","i");
       const tag='<meta '+kind+'="'+name+'" content="'+escapeSeoAttribute(value)+'">';
       if(re.test(html))html=html.replace(re,tag);else html=html.replace(/<\/head>/i,tag+"</head>");
     };
@@ -3575,7 +3575,7 @@ async function serveStatic(req,res,url){
         const setText=(id,value)=>{
           if(!value)return;
           const escaped=escapeHtml(value);
-          const re=new RegExp('(<([a-z][a-z0-9]*)\\b(?=[^>]*\\bid="'+id+'"[^>]*)[^>]*>)[\s\\S]*?(<\\/\\2>)','i');
+          const re=new RegExp('(<([a-z][a-z0-9]*)\\b(?=[^>]*\\bid="'+id+'"[^>]*)[^>]*>)[\\s\\S]*?(<\\/\\2>)','i');
           html=html.replace(re,(match,opening,tag,closing)=>opening+escaped+closing);
         };
         setText("countryFlag",country.flag||"");
