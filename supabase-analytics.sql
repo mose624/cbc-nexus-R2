@@ -55,6 +55,10 @@ alter table public.purchases add column if not exists status text not null defau
 alter table public.purchases add column if not exists payment_reference text;
 alter table public.purchases add column if not exists created_at timestamptz not null default now();
 
+-- Explicit purchaser email for verified international Paystack orders.
+alter table public.purchases add column if not exists customer_email text;
+create index if not exists purchases_customer_email_idx on public.purchases(customer_email);
+
 -- Server-side Safaricom Daraja STK Push verification fields
 alter table public.purchases add column if not exists checkout_request_id text;
 alter table public.purchases add column if not exists merchant_request_id text;
