@@ -300,6 +300,7 @@ img.cbe-context-image{animation:cbeImageMotion 7s ease-in-out infinite alternate
 </div>
 
 <script>
+async function readApiJson(response){const raw=await response.text();if(!raw.trim())throw new Error("The national school service returned an empty response (HTTP "+response.status+").");try{return JSON.parse(raw)}catch(error){throw new Error("The national school service returned an invalid response (HTTP "+response.status+").");}}
 const counties=["Baringo","Bomet","Bungoma","Busia","Elgeyo-Marakwet","Embu","Garissa","Homa Bay","Isiolo","Kajiado","Kakamega","Kericho","Kiambu","Kilifi","Kirinyaga","Kisii","Kisumu","Kitui","Kwale","Laikipia","Lamu","Machakos","Makueni","Mandera","Marsabit","Meru","Migori","Mombasa","Murang'a","Nairobi","Nakuru","Nandi","Narok","Nyamira","Nyandarua","Nyeri","Samburu","Siaya","Taita-Taveta","Tana River","Tharaka-Nithi","Trans Nzoia","Turkana","Uasin Gishu","Vihiga","Wajir","West Pokot"];
 const subjects=["English","Kiswahili","Mathematics","Kenyan Sign Language","Integrated Science","Agriculture","Social Studies","CRE / IRE / HRE","Creative Arts & Sports","Pre-Technical Studies"];
 const subjectEl=document.getElementById("subjects");
@@ -323,7 +324,7 @@ async function loadSchoolDatabase(){
  const results=document.getElementById("schoolResults");
  if(results)results.innerHTML='<div class="empty">Loading the national C1–C4 senior-school dataset…</div>';
  try{
-  const r=await fetch("/api/grade10-national-schools?_="+Date.now(),{cache:"no-store"}),d=await r.json();
+  const r=await fetch("/api/grade10-national-schools?_="+Date.now(),{cache:"no-store"}),d=await readApiJson(r);
   if(!r.ok||!d.ok)throw new Error(d.error||"School database could not be loaded.");
   const live=(d.schools||[]).map(normalizeSchoolRecord).filter(s=>s.name);
   if(!live.length)throw new Error("No published school records are available.");
