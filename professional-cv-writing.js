@@ -24,7 +24,7 @@ async function generate(){const d=data();if(!d.cvName||!d.cvJobTitle||!d.cvEmail
  if($("cvPreview").dataset.generated!=="true"){ $("cvPaymentStatus").textContent="Please generate your CV first.";return }
  const d=JSON.parse($("cvPreview").dataset.cv||"{}"),email=prompt("Enter the email address you will use to receive your international CV payment confirmation:");
  if(!email)return;
- if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email.trim())){$("cvPaymentStatus").textContent="Enter a valid email address.";return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())){$("cvPaymentStatus").textContent="Enter a valid email address.";return}
  const pkg=String(d.cvType||"").toLowerCase(),prices={basic:2,classic:4,professional:8};
  if(!Object.prototype.hasOwnProperty.call(prices,pkg)){$("cvPaymentStatus").textContent="Select a valid CV package.";return}
  const button=$("payWithPaystackCv");button.disabled=true;$("cvPaymentStatus").textContent="Preparing secure Paystack checkout…";
@@ -57,4 +57,4 @@ async function handleCvPaystackReturn(){
  }catch(error){$("cvPaymentStatus").textContent=error.message||"Payment verification is pending. Please refresh this page in a moment."}
  finally{params.delete("cv_payment_reference");const clean=window.location.pathname+(params.toString()?"?"+params.toString():"")+window.location.hash;window.history.replaceState({},document.title,clean)}
 }
-$("resetCv").addEventListener("click",()=>setTimeout(()=>{$("cvPreview").innerHTML="";$("previewHint").style.display="block";$("cvStatus").textContent="";$("cvPaymentStatus").textContent="";sync()},0));sync();checkAdmin()})();
+$("resetCv").addEventListener("click",()=>setTimeout(()=>{$("cvPreview").innerHTML="";$("previewHint").style.display="block";$("cvStatus").textContent="";$("cvPaymentStatus").textContent="";sync()},0));sync();checkAdmin();handleCvPaystackReturn()})();
