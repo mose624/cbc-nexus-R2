@@ -166,12 +166,6 @@ const packs={
  "Andorra":{curriculum:"Andorra Andorran Education System",language:"Catalan",languageNote:"100 original first-year primary Mathematics practice items in Catalan. French- and Spanish-system banks require separate language-specific work.",verifiedAt:"2026-11-17",source:"https://www.govern.ad/en/ministeris-i-secretaries-d-estat/ministeri-de-relacions-institucionals-educacio-i-universitats/convenis-i-normativa/legislacio-ordenament-curricular",grades:{"Primera ensenyança 1":{"Mathematics":b1math("Catalan")}}},
  "Angola":{curriculum:"Angola National Curriculum / INADE",language:"Portuguese",languageNote:"100 original 1.ª Classe Mathematics practice items in Portuguese. Supplementary practice; detailed INADE outcome mapping remains in progress.",verifiedAt:"2026-11-17",source:"https://inate.gov.ao/",grades:{"1.ª Classe":{"Mathematics":b1math("Portuguese"),"Matemática":b1math("Portuguese")}}},
  "Antigua and Barbuda":{curriculum:"Antigua and Barbuda National Curriculum / Ministry of Education",language:"English",languageNote:"100 original Grade 1 Mathematics practice items in English. Supplementary foundational practice; detailed national outcome mapping remains in progress.",verifiedAt:"2026-11-17",source:"https://education.gov.ag/",grades:{"Grade 1":{"Mathematics":b1math("English")}}},
-\n
- "Antigua and Barbuda":{
-  curriculum:"Antigua and Barbuda National Curriculum / Ministry of Education",
-  language:"English",languageNote:"Country-level curriculum and grade selector configured. Subject-level banks will be added only after topic and language validation.",
-  verifiedAt:"2026-11-17",source:"https://education.gov.ag/",grades:{}
- },
  "Argentina":{
   curriculum:"Argentina National Education Law / NAP and Provincial Curricula",
   language:"Spanish",languageNote:"100 original 1º Grado Mathematics practice items in Spanish, based broadly on Argentina's national NAP framework; provincial curricula may sequence topics differently.",
@@ -206,7 +200,7 @@ const packs={
  }},
  "Belize":{curriculum:"Belize National Primary Curriculum / Ministry of Education",language:"English",languageNote:"100 original Infant 1 Mathematics practice items in English; primary grade labels differ from Standard 1 and begin with Infant 1 and Infant 2.",verifiedAt:"2026-11-17",source:"https://www.moecst.gov.bz/education-sectors/primary-education/",grades:{"Infants 1":{"Mathematics":b1math("English")}}},
  "Benin":{curriculum:"Benin National Primary Curriculum / CI",language:"French",languageNote:"100 original Cours d'Initiation Mathematics practice items in French, supplementary to the CI programme and teacher guide.",verifiedAt:"2026-11-17",source:"https://infre-benin.org/repertoire-download.html?file=files%2FINFRE%2Fbiblio%2FGUIDE+MATHEMATIQUES+CI.pdf",grades:{"CI":{"Mathématiques":b1math("French"),"Mathematics":b1math("French")}}},
- "Bhutan":{curriculum:"Bhutan National School Curriculum / CSCD",language:"Dzongkha",languageNote:"100 original Class PP Mathematics practice items in Dzongkha; Bhutan assesses Key Stage I PP–III through continuous formative assessment.",verifiedAt:"2026-11-17",source:"https://rec.gov.bt/download/2718/mathematics/5525/ks1-mathematics-ig-2024.pdf",grades:{"Class PP":{"Mathematics":b1math("Dzongkha")}}}
+ "Bhutan":{curriculum:"Bhutan National School Curriculum / CSCD",language:"Dzongkha",languageNote:"100 original Class PP Mathematics practice items in Dzongkha; Bhutan assesses Key Stage I PP–III through continuous formative assessment.",verifiedAt:"2026-11-17",source:"https://rec.gov.bt/download/2718/mathematics/5525/ks1-mathematics-ig-2024.pdf",grades:{"Class PP":{"Mathematics":b1math("Dzongkha")}}},
   "Afghanistan":{
   variants:{
    "Afghanistan Ministry of Education National Curriculum (Dari)":{
