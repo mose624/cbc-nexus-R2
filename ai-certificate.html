@@ -49,7 +49,7 @@ document.getElementById("payInternational").onclick=async function(){
   const data=await response.json().catch(()=>({}));
   if(!response.ok||!data.ok||!data.paid)throw new Error(data.message||data.error||"Payment is not yet confirmed. Your certificate remains locked.");
   localStorage.setItem("cbe-ai-"+data.courseSlug+"-cert-request",data.requestId);
-  msg.textContent="Payment verified successfully. Your certification request is approved. Click “Submit Certification / Generate Certificate” to issue your certificate.";
+  msg.textContent="Your $2 USD payment is verified. CBE Nexus will review your saved assessment scores and final project before certificate issuance. Return here after the review to generate your certificate.";
   params.delete("ai_cert_payment_reference");const clean=window.location.pathname+(params.toString()?"?"+params.toString():"")+window.location.hash;window.history.replaceState({},document.title,clean);
  }catch(error){msg.textContent=error.message||"Payment verification is pending. Refresh this page to retry."}
 })();
