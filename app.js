@@ -1549,7 +1549,7 @@ async function openResourcePreview(resourceId) {
     const previewUrl = data.viewUrl || data.previewUrl;
     if (data.previewType === "docx" ? !data.previewHtml : !previewUrl) throw new Error("The safe preview is not ready yet. Please try again shortly.");
     elements.resourcePreviewTitle.textContent = resource.title || data.title || "Resource preview";
-    elements.resourcePreviewInfo.textContent = data.previewType === "image" ? "Image preview only. The original resource download remains locked until payment is confirmed." : data.previewType === "docx" ? "Safe text-only Word preview. The original document remains locked until payment is confirmed." : "Safe preview: first 3 pages only. The complete original file remains locked until payment is confirmed.";
+    elements.resourcePreviewInfo.textContent = data.previewType === "image" ? "Image preview. The original resource download remains locked until payment is confirmed." : data.previewType === "docx" ? "Formatted Word preview with headings, lists, tables and embedded images. Exact pagination and some page styling may differ from the original Word application; the original file remains locked until payment is confirmed." : "Original PDF page layout preview: the first 3 pages are shown as they appear in the paper. The complete original file remains locked until payment is confirmed.";
     if (data.previewType === "docx" && data.previewHtml) { elements.resourcePreviewFrame.removeAttribute("src"); elements.resourcePreviewFrame.srcdoc = data.previewHtml; } else { elements.resourcePreviewFrame.removeAttribute("srcdoc"); elements.resourcePreviewFrame.src = previewUrl; }
     elements.resourcePreviewModal.hidden = false;
     elements.resourcePreviewModal.classList.add("open");
