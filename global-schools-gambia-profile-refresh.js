@@ -12,7 +12,7 @@ examsDetail:[
 ],
 schools:[
 {name:"Ministry of Basic and Secondary Education (MoBSE)",type:"Basic and secondary education policy, curriculum, school information and statistics",url:"https://www.mobse-website.org/"},
-{name:"MoBSE Education Statistics Yearbook 2026",type:"Official education structure, current national statistics and assessment information",url:"https://www.mobse-website.org/documents/yearbook-2026.pdf"},
+{name:"MoBSE Statistical Yearbook 2025/2026",type:"Official education structure, current national statistics and assessment information",url:"https://www.mobse-website.org/documents/yearbook-2026.pdf"},
 {name:"West African Examinations Council — The Gambia",type:"GABECE and WASSCE examination information",url:"https://waecgambia.org/"}
 ],
 papers:[
@@ -22,7 +22,7 @@ papers:[
 ],
 sources:[
 {label:"Ministry of Basic and Secondary Education (MoBSE)",url:"https://www.mobse-website.org/"},
-{label:"MoBSE Education Statistics Yearbook 2026",url:"https://www.mobse-website.org/documents/yearbook-2026.pdf"},
+{label:"MoBSE Statistical Yearbook 2025/2026",url:"https://www.mobse-website.org/documents/yearbook-2026.pdf"},
 {label:"MoBSE Directorate of Basic and Secondary Education",url:"https://mobse-website.org/ministry/directorates/basic-and-secondary-education"},
 {label:"WAEC Gambia — WASSCE",url:"https://waecgambia.org/examinations/wassce"},
 {label:"Government of The Gambia — MoBSE",url:"https://gambia.gov.gm/ministry-of-basic-and-secondary-education/"}
@@ -44,5 +44,5 @@ seoFaqs:[
 {question:"What is the difference between GABECE and WASSCE?",answer:"GABECE is taken at the end of Grade 9 / upper basic education. WASSCE is taken at the end of Grade 12 / senior secondary education and is a regional West African examination."},
 {question:"Where can I find the official Gambian curriculum and examination information?",answer:"Use the Ministry of Basic and Secondary Education website and its publications for curriculum and school-system information, and WAEC Gambia for examination timetables, registration and subject guidance."}
 ],
-curriculumAuditStatus:"Updated 6 December 2026 using the MoBSE Education Statistics Yearbook 2026 and WAEC Gambia examination information. Examination dates, subjects and registration rules are session-specific."
+curriculumAuditStatus:"Updated 6 December 2026 using the MoBSE Statistical Yearbook 2025/2026 and WAEC Gambia examination information. Examination dates, subjects and registration rules are session-specific."
 });})();
