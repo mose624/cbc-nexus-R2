@@ -65,4 +65,73 @@ seoFaqs:[
 curriculumAuditStatus:"ten-year-compulsory-schooling-and-upper-secondary-right-confirmed; 2026-udir-circular-identifies-lk20-as-regulatory-framework; sami-curriculum-rights-qualified"
 });
 }
+
+const om=d.oman;
+if(om){
+Object.assign(om,{
+system:"Oman's Ministry of Education defines a twelve-grade school pathway. Basic education is ten years (Grades 1–10), compulsory from age six, and divided into Cycle One (Grades 1–4) and Cycle Two (Grades 5–10). Post-basic education covers Grades 11–12 and offers general and vocational/technical tracks. This current Ministry description supersedes older summaries that described a different cycle split or treated Grades 11–12 as a single undifferentiated academic route.",
+educationStages:"Early education before Grade 1; compulsory basic education (Grades 1–10: Cycle One Grades 1–4 and Cycle Two Grades 5–10); post-basic education (Grades 11–12: general and vocational/technical tracks); tertiary and specialised study.",
+curriculumFramework:"The Ministry of Education manages curriculum, schoolbooks and student assessment for Grades 1–12. The School Education Law is Royal Decree 31/2023. The official Ministry education-system guide describes the compulsory ten-year basic cycle and the two-year post-basic stage. Post-basic general education includes core and elective subjects; the vocational/technical track combines core, elective and specialist study with workplace learning. Its rollout is gradual: it began in Muscat and North Al Batinah in 2023/2024 and expanded to Al Dakhiliyah and Dhofar in 2025/2026.",
+reform2026:"The Ministry's current education-system guide confirms the 1–10 compulsory basic cycle and Grades 11–12 post-basic stage. The vocational and technical post-basic track is being expanded in phases; the Ministry identifies Muscat and North Al Batinah as the 2023/2024 launch areas and Al Dakhiliyah and Dhofar as 2025/2026 expansion areas. Do not assume that every governorate or school offers every specialisation yet.",
+instructionLanguages:"Arabic is the principal language of instruction in government schools. English is taught as a core subject. Some private and international schools use bilingual or English-medium programmes; language arrangements depend on school licensing and curriculum.",
+exams:[
+{name:"General Education Diploma and Grade 12 completion",authority:"Oman Ministry of Education",url:"https://home.moe.gov.om/en/education-system"},
+{name:"Post-basic education general and vocational/technical tracks",authority:"Oman Ministry of Education",url:"https://home.moe.gov.om/en/education-system/3"}
+],
+sources:[
+{name:"Oman Ministry of Education — current Education System guide: 12 grades, compulsory basic education, age of entry and post-basic tracks",url:"https://home.moe.gov.om/en/education-system"},
+{name:"Oman Ministry of Education — Basic Education: Grades 1–10, compulsory from age six, cycles 1–4 and 5–10",url:"https://home.moe.gov.om/en/education-system/2"},
+{name:"Oman Ministry of Education — Post-basic education: Grades 11–12, General Education Diploma and phased vocational/technical track",url:"https://home.moe.gov.om/en/education-system/3"},
+{name:"Oman School Education Law, Royal Decree 31/2023 — Ministry of Education reference",url:"https://home.moe.gov.om/en/education-system"},
+{name:"Oman Education Council — School Education in the Sultanate of Oman",url:"https://www.educouncil.gov.om/en/page.php?id=15"}
+],
+seoTitle:"Oman Education System, Grades 1–12 & General Education Diploma | CBE Nexus",
+seoDescription:"Explore Oman's compulsory Grades 1–10 basic education, Grades 11–12 post-basic tracks, General Education Diploma and vocational education reforms.",
+seoHeading:"Oman education system, curriculum and General Education Diploma",
+seoIntro:"Understand Oman's ten-year compulsory basic education, post-basic general and vocational pathways, Ministry curriculum guidance and Grade 12 completion.",
+seoTopics:["Oman education system Grades 1–12","Oman basic education Cycle One and Cycle Two","Oman post-basic education Grades 11–12","Oman General Education Diploma","Oman vocational technical education","Oman Ministry of Education curriculum"],
+seoFaqs:[
+{question:"How many years of basic education are compulsory in Oman?",answer:"Oman's Ministry of Education describes ten years of compulsory basic education, Grades 1–10, beginning at age six."},
+{question:"What are the two cycles of basic education in Oman?",answer:"Cycle One covers Grades 1–4 and Cycle Two covers Grades 5–10."},
+{question:"What happens after Grade 10 in Oman?",answer:"Students may continue to post-basic education in Grades 11–12, through general education or vocational and technical tracks."},
+{question:"Is vocational education available in all Omani governorates?",answer:"The Ministry describes a phased rollout of the post-basic vocational and technical track. Availability and specialisations should be checked with the school and local education directorate."}
+],
+curriculumAuditStatus:"current-ministry-guide-confirms-compulsory-grades-1-10-and-post-basic-11-12; vocational-technical-rollout-phased-by-governorate; legacy-cycle-descriptions-replaced"
+});
+}
+const pk=d.pakistan;
+if(pk){
+Object.assign(pk,{
+system:"Pakistan's school system commonly progresses through early childhood education, primary, middle, secondary (Grades IX–X) and higher-secondary/intermediate (Grades XI–XII). After the 18th Constitutional Amendment, provincial and territorial governments have primary responsibility for school education, curriculum implementation, textbooks and examinations within their jurisdictions. The federal National Curriculum Council Wing develops and coordinates curriculum standards within its legal remit, including Islamabad Capital Territory and federally administered institutions; a federal notification must not be described as automatic nationwide provincial implementation.",
+educationStages:"Early Childhood Education and Care (ECCE); primary (commonly Grades I–V); middle (VI–VIII); secondary/SSC (IX–X); higher secondary/HSSC or intermediate (XI–XII). Exact stage names, school-entry arrangements, examination boards and subject schemes differ among provinces, territories and school systems.",
+curriculumFramework:"Pakistan's curriculum authority is shared across federal and provincial/territorial structures. The NCC portal lists the National Curriculum of Pakistan 2022–23 and later subject curricula, schemes and notifications. A 31 July 2026 notification approved rationalised National Curriculum of Pakistan (NCP–2026) curricula in Urdu, English, Mathematics, Physics, Chemistry, Biology and Computer Science for Grades IX–XII, plus General Science for Grades IX–X. The notification specifies implementation from academic year 2027 in public and private institutions within Islamabad Capital Territory and federally administered institutions. It is not a blanket notification compelling every province to implement the same curriculum nationally. Separately, the Draft National Curriculum Framework 2026 and NNCP curriculum for ECCE–Grade V entered a public consultation process; draft documents and feedback invitations must not be presented as final adopted national curriculum.",
+reform2026:"Two distinct federal processes must be kept separate. First, the 31 July 2026 notification approved NCP–2026 rationalised subject curricula for Grades IX–XII, with implementation from academic year 2027 in ICT and federally administered institutions. Second, the NCC Wing's consultation portal invites feedback on the Draft National Curriculum Framework 2026 and NNCP for ECCE–Grade V; the portal describes this as a consultative first phase, with curriculum development underway. Provincial and territorial adoption and rollout require their own legal and administrative processes.",
+instructionLanguages:"Urdu and English are widely used in formal schooling, but language-of-instruction policy varies by province, territory, grade and school. Provincial and regional languages are important in many systems. Do not assume one uniform national medium of instruction or identical language sequencing.",
+exams:[
+{name:"Secondary School Certificate (SSC), Grades IX–X",authority:"Relevant provincial/territorial Board of Intermediate and Secondary Education or Federal Board",url:"https://www.fbise.edu.pk/"},
+{name:"Higher Secondary School Certificate (HSSC), Grades XI–XII",authority:"Relevant provincial/territorial Board of Intermediate and Secondary Education or Federal Board",url:"https://www.fbise.edu.pk/"},
+{name:"Federal curriculum notifications and national curriculum resources",authority:"National Curriculum Council Wing, Ministry of Federal Education and Professional Training",url:"https://www.ncc.gov.pk/"}
+],
+assessment:"SSC and HSSC examinations are administered by the relevant provincial or territorial examination boards, including the Federal Board in its jurisdiction. Subject combinations, practical examinations, grading and annual schedules vary by board. Consult the learner's own board rather than assuming a single national examination calendar.",
+sources:[
+{name:"National Curriculum Council Wing — official portal and curriculum notifications",url:"https://www.ncc.gov.pk/"},
+{name:"Government of Pakistan — Notification of 31 July 2026 approving NCP–2026 for Grades IX–XII, implementation in ICT and federally administered institutions from academic year 2027",url:"https://www.ncc.gov.pk/SiteImage/Misc/files/Notification%20NCP%202026%20-I.pdf"},
+{name:"National Curriculum Council Wing — Draft National Curriculum Framework 2026 and NNCP ECCE–Grade V consultation portal",url:"https://ncc.moe.gov.pk/index.html"},
+{name:"Ministry of Federal Education and Professional Training — curriculum reform FAQs and federal/provincial jurisdiction",url:"https://ncc.gov.pk/GoPInitiative"},
+{name:"Federal Board of Intermediate and Secondary Education — examinations and official notices",url:"https://www.fbise.edu.pk/"}
+],
+seoTitle:"Pakistan Education System, Curriculum, SSC & HSSC Exams | CBE Nexus",
+seoDescription:"Explore Pakistan's school stages, provincial education systems, SSC and HSSC examinations, NCP–2026 federal notification and curriculum reform.",
+seoHeading:"Pakistan education system, national curriculum and board examinations",
+seoIntro:"Understand Pakistan's primary to higher-secondary pathways, provincial and federal education responsibilities, SSC/HSSC examinations and the carefully staged 2026 curriculum reforms.",
+seoTopics:["Pakistan education system Grades 1–12","Pakistan national curriculum NCP 2026","Pakistan SSC examination Grades 9–10","Pakistan HSSC intermediate Grades 11–12","Pakistan provincial education boards","Pakistan curriculum reform 2026","Federal Board FBISE syllabus"],
+seoFaqs:[
+{question:"Does Pakistan have one curriculum implemented identically in every province?",answer:"No. Federal curriculum coordination exists, but provinces and territories have important constitutional and administrative responsibilities for school education, curriculum implementation, textbooks and examinations."},
+{question:"What did Pakistan's NCP–2026 notification approve?",answer:"The 31 July 2026 federal notification approved specified rationalised curricula for Grades IX–XII and General Science for Grades IX–X, with implementation from academic year 2027 in Islamabad Capital Territory and federally administered institutions."},
+{question:"Is the Draft National Curriculum Framework 2026 already final?",answer:"The NCC consultation portal describes the NCF 2026 and NNCP ECCE–Grade V materials as drafts open for public feedback. They should not be treated as final nationwide requirements until formally approved and adopted by the relevant authorities."},
+{question:"What are SSC and HSSC in Pakistan?",answer:"SSC usually refers to the secondary school certificate for Grades IX–X, while HSSC or intermediate refers to Grades XI–XII. Relevant provincial or territorial boards administer examinations."}
+],
+curriculumAuditStatus:"federal-31-july-2026-ncp-notification-scoped-to-ict-and-federally-administered-institutions-from-2027; draft-ecce-grade-v-nncp-consultation-not-misrepresented-as-final; provincial-and-territorial-jurisdiction-explicit"
+});
+}
 window.CBE_NEXUS_PROFILE_BATCH_NORTH_MACEDONIA_PALAU=Object.keys(P);})();
