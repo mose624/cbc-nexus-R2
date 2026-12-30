@@ -8,8 +8,8 @@ const d=window.CBE_GLOBAL_COUNTRY_DATA;
 if(!d || !d["united-arab-emirates"]) return;
 Object.assign(d["united-arab-emirates"],{
  seoHeading:"UAE Education System, School Curriculum, Grades KG–12 and 2026–2027 Assessment",
- seoTitle:"UAE Education System & School Curriculum | Grades KG–12, Exams and 2026–27 Guide | CBE Nexus",
- seoDescription:"Understand the United Arab Emirates education system, MOE curriculum, KG–Grade 12 school cycles, General and Advanced streams, private-school curricula, Arabic and English instruction, assessments and the 2026–2027 academic calendar.",
+ seoTitle:"UAE Education System, MOE Curriculum & Exams | CBE Nexus",
+ seoDescription:"Explore UAE MOE curriculum, KG–Grade 12 school cycles, General and Advanced streams, private-school curricula and assessment guidance.",
  seoIntro:"The United Arab Emirates has a diverse school system. Public schools and private schools that adopt the Ministry of Education (MOE) curriculum follow the national framework from Kindergarten to Grade 12, with three school cycles and different academic or applied pathways. Many private schools also offer international programmes such as British, American, International Baccalaureate and Indian curricula, under UAE education regulations and emirate-level oversight. The MOE has published dedicated study-plan, assessment-policy and academic-calendar guidance for 2026–2027. Families should always check the curriculum and regulator of the individual school.",
  seoTopics:[
  "UAE education system explained",
