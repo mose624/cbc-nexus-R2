@@ -52,5 +52,15 @@ seoFaqs:[
 {question:"What is the Foundational Award in New Zealand schools?",answer:"The Foundational Award is a planned qualification focused on literacy and numeracy and benchmarked at Year 11 level. It is scheduled to be introduced in 2028. Under the announced design, it is required for students to be awarded NZCE or NZACE, with transitional arrangements for early cohorts."},
 {question:"Where can students find official New Zealand curriculum and examination information?",answer:"Use the Ministry of Education and Tāhūrangi for curriculum statements, learning areas and implementation dates; NZQA for NCEA, assessment and qualification information; and the Education Review Office for school evaluation information. CBE Nexus provides supplementary study notes and practice questions and does not replace official curriculum or examination notices."}
 ],
-curriculumAuditStatus:"2026-national-curriculum-statement-and-2028-2030-ncea-replacement-timeline-verified-against-ministry-and-tahurangi; distinguish-commencement-from-full-implementation"
+curriculumAuditStatus:"2026-national-curriculum-statement-and-2028-2030-ncea-replacement-timeline-verified-against-ministry-and-tahurangi; distinguish-commencement-from-full-implementation",
+curriculumImplementationTimeline:"2026: Years 0–10 English and Mathematics and Statistics, and Māori-medium Te Reo Rangatira and Te Pāngarau, have the first implementation requirements. 2027: Years 0–8 Science, Social Sciences, Pūtaiao and Pūmanawa Tangata, and all Years 9–10 learning areas, are required. 2028: Year 11 new senior curriculum and Foundational Award. 2029: Year 12 NZCE and remaining Years 0–8 learning areas. 2030: Year 13 NZACE. Schools must follow the official learning-area and cohort implementation notices.",
+curriculumTransitionCaveat:"The National Curriculum Statement 2026 commences on 1 January 2027, but the requirements are phased by learning area and year level. The old NCEA system remains applicable in 2026; the new qualifications begin in stages from 2028. Do not describe NCEA as already abolished.",
+sources:[
+{name:"Ministry of Education — National Curriculum Statement 2026 and schedules",url:"https://www.education.govt.nz/our-work/legislation/secondary-legislation/national-curriculum-statement-2026"},
+{name:"Tāhūrangi — official Years 0–10 curriculum implementation timelines",url:"https://tahurangi.education.govt.nz/years-0-10-curriculum"},
+{name:"Ministry of Education — official revised curriculum implementation dates",url:"https://www.education.govt.nz/news/new-timeframe-years-0-8-final-national-curriculum"},
+{name:"Ministry of Education — senior qualifications transition timeline: Foundational Award, NZCE and NZACE",url:"https://www.education.govt.nz/parents-and-caregivers/schools-year-0-13/parent-portal/new-qualification-years-11-13"},
+{name:"NZQA — current NCEA secondary qualification information",url:"https://www2.nzqa.govt.nz/ncea/understanding-secondary-quals/secondary-school-and-ncea/"}
+],
+curriculumAuditStatus:"national-curriculum-statement-2026-gazetted; year-and-learning-area-implementation-timeline-specified; ncea-transition-labelled-future-during-2026"
 });})();
