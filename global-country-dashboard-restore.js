@@ -11,7 +11,8 @@
     if (!root) return;
     var name = (country && country.name) || document.getElementById("countryName")?.textContent || slug.replace(/-/g, " ").replace(/\b\w/g, function (x) { return x.toUpperCase(); });
     var query = encodeURIComponent(name);
-    var exams = (data.exams || []).filter(function (exam) { return exam && exam.name; }).slice(0, 5);
+    var examRecords = Array.isArray(data.examsDetail) ? data.examsDetail : (Array.isArray(data.exams) ? data.exams : []);
+    var exams = examRecords.filter(function (exam) { return exam && exam.name; }).slice(0, 10);
     var existing = document.getElementById("country-learning-hub");
     if (existing) existing.remove();
     ["gsHero", "gsDirectory", "gsSearchWrap"].forEach(function (id) {
