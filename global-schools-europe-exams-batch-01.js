@@ -62,7 +62,7 @@ examsDetail:[
 {name:"State Graduation Exam — elective subjects",level:"Candidates seeking subject results for progression",category:"National subject examination within the State Matura",body:"Candidates may take elective subject examinations under the current national examination rules. The National Centre publishes examination catalogues, schedules, sample tasks and results information for each session.",url:"https://www.ncvvo.hr/kategorija/drzavna-matura/ispitni-katalozi/"},
 {name:"Vocational school graduation paper / final work",level:"Final year of four-year vocational and art secondary programmes",category:"Vocational programme completion assessment",body:"The Croatian Government explains that learners in four-year vocational and art schools complete secondary education by preparing and defending a graduation paper/work. They may also sit State Graduation Exams if they intend to apply to higher education.",url:"https://www.gov.hr/en/state-graduation-exams/1036"}
 ]},
-"czech-republic":{
+"czechia":{
 exams:"The Czech Maturita is the upper-secondary school-leaving examination. It combines a common state part with a profile part determined by the school and programme. CERMAT prepares and centrally evaluates the didactic tests in the common part; school profile examinations are organised under national rules.",
 examsDetail:[
 {name:"Maturita — common state part",level:"Final year of eligible upper-secondary programmes",category:"National school-leaving examination",body:"The common part includes Czech Language and Literature and a choice between a foreign language or Mathematics, subject to current regulations. CERMAT publishes the 2026 model and examination arrangements.",url:"https://maturita.cermat.gov.cz/menu/maturitni-zkouska.html"},
