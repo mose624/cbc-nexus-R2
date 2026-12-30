@@ -7,8 +7,8 @@ const d=window.CBE_GLOBAL_COUNTRY_DATA;
 if(!d || !d["united-states"]) return;
 Object.assign(d["united-states"],{
  seoHeading:"United States Education System: K–12 Grades, State Standards, High School and Exams",
- seoTitle:"United States Education System Explained | K–12 Grades, State Standards & High School | CBE Nexus",
- seoDescription:"Understand the US education system from kindergarten through Grade 12. Explore state and district curriculum standards, Common Core, Next Generation Science Standards, school assessments, high-school graduation and SAT or ACT college admissions tests.",
+ seoTitle:"US K–12 Education, State Standards & Exams | CBE Nexus",
+ seoDescription:"Explore US K–12 education, state and district standards, Common Core, science standards, assessments and high-school graduation pathways.",
  seoIntro:"The United States has no single federal K–12 curriculum or nationwide school-leaving examination. State education agencies set academic standards and assessment systems, while local school districts and schools make many curriculum and instructional decisions. The familiar pathway is elementary school, middle or junior high school, and high school, usually ending at Grade 12; exact grade configurations, compulsory attendance ages, course credits and graduation rules vary by state and district. Common Core State Standards and the Next Generation Science Standards are influential frameworks, but adoption and implementation are not uniform across the country.",
  seoTopics:[
  "United States education system explained",
