@@ -86,4 +86,40 @@ sources:[
 curriculumAuditStatus:"established-2076-framework-and-current-cdc-guidance-retained; 2026-review-and-29-december-draft-clearly-labelled-pending-approval; grade-8-exam-role-and-local-government-responsibility-qualified"
 });
 }
+
+const nl=d.netherlands;
+if(nl){
+Object.assign(nl,{
+system:"The Netherlands has eight years of primary education (Groep 1–8), usually beginning at age four. Compulsory education applies from age five to 16; young people without a basic starting qualification generally remain subject to the qualification requirement until age 18. After primary school, pupils enter one of three main secondary pathways: VMBO (normally four years), HAVO (five years) or VWO (six years). These are distinct routes, not one uniform grade ladder. VMBO prepares mainly for MBO vocational education; HAVO for HBO higher professional education; VWO for university education.",
+educationStages:"Early childhood and primary education are generally combined in one school setting across Groep 1–8; secondary education branches into VMBO, HAVO and VWO; post-secondary pathways include MBO, HBO and research universities. Some schools offer mixed VMBO/HAVO or HAVO/VWO bridge classes during the first secondary years.",
+curriculumFramework:"The Ministry of Education, Culture and Science commissions the national curriculum framework, while SLO develops curriculum objectives and examination programmes. In 2026, revised core objectives (kerndoelen) began entering the legal framework in phases. The first statutory objectives include Dutch language, mathematics and Frisian language and culture from August 2026. Schools may prepare with additional updated objectives from the 2026/2027 school year; remaining learning areas are being formalised in stages, with all schools expected to use the new objectives across all learning areas by August 2031. Do not describe the entire revised curriculum as already compulsory in 2026.",
+nationaleCurriculum2026:"The curriculum renewal is being introduced gradually. The first revised statutory core objectives for Dutch language, mathematics and Frisian language and culture entered into force in August 2026. SLO published draft functional objectives for additional learning areas in December 2026; these are still in development and require the formal legal process before becoming binding. Schools can prepare for wider implementation from school year 2026/2027, with full nationwide use of all revised core objectives expected by August 2031.",
+exams:[
+{name:"VMBO school and central examinations",authority:"Dutch Ministry of Education, Culture and Science; examination arrangements under national rules",url:"https://www.government.nl/topics/secondary-education"},
+{name:"HAVO national leaving examination and school examination",authority:"Dutch Ministry of Education, Culture and Science",url:"https://www.government.nl/themes/education/secondary-education"},
+{name:"VWO national leaving examination and school examination",authority:"Dutch Ministry of Education, Culture and Science",url:"https://www.government.nl/themes/education/secondary-education"},
+{name:"Primary school-leaving attainment test and school advice",authority:"Dutch Ministry of Education, Culture and Science",url:"https://www.government.nl/topics/primary-education"}
+],
+instructionLanguages:"Dutch is the principal language of instruction in most schools. Frisian has a recognised role in the province of Fryslân. Bilingual, international and other language-specific programmes are available, but their language arrangements should not be generalised to all schools.",
+sources:[
+{name:"Government of the Netherlands — secondary education pathways, examinations and subject profiles",url:"https://www.government.nl/themes/education/secondary-education"},
+{name:"Government of the Netherlands — compulsory education and primary education",url:"https://www.government.nl/topics/primary-education"},
+{name:"SLO — The Dutch education system (updated 26 August 2026)",url:"https://www.slo.nl/over-slo/international/the-dutch-education-system/"},
+{name:"Government of the Netherlands — renewal of the national curriculum and phased core-objective implementation",url:"https://www.rijksoverheid.nl/themas/onderwijs/basisonderwijs/vernieuwing-van-het-landelijke-curriculum"},
+{name:"SLO — updated core objectives and December 2026 draft functional objectives",url:"https://www.slo.nl/thema/meer/actualisatie-kerndoelen-examenprogramma/actualisatie-kerndoelen/"}
+],
+seoTitle:"Netherlands Education System, VMBO, HAVO, VWO & Curriculum | CBE Nexus",
+seoDescription:"Understand the Netherlands education system: primary Groep 1–8, VMBO, HAVO, VWO, national examinations and phased 2026–2031 curriculum renewal.",
+seoHeading:"Netherlands education system, secondary pathways and national curriculum",
+seoIntro:"Explore education in the Netherlands, from primary Groep 1–8 to VMBO, HAVO and VWO secondary pathways. Learn about national examinations, MBO/HBO/university routes and the phased renewal of Dutch curriculum objectives from 2026 to 2031.",
+seoTopics:["Netherlands education system","Dutch primary education Groep 1–8","VMBO HAVO VWO explained","Netherlands secondary school examinations","Dutch curriculum core objectives 2026","SLO curriculum renewal 2031","Netherlands MBO HBO university pathways"],
+seoFaqs:[
+{question:"What are the main secondary education pathways in the Netherlands?",answer:"After primary school, pupils generally enter VMBO, HAVO or VWO. VMBO normally lasts four years, HAVO five years and VWO six years. They prepare for different further-education routes."},
+{question:"When does compulsory education start in the Netherlands?",answer:"Compulsory education generally begins at age five and continues to age 16. A qualification requirement can continue to age 18 for young people who have not obtained a basic starting qualification."},
+{question:"Is the Netherlands changing its national curriculum in 2026?",answer:"Yes. Revised core objectives are being introduced in phases. Dutch language, mathematics and Frisian language and culture were the first objectives to enter the statutory framework in August 2026. Wider implementation continues in stages, with all learning areas expected to be covered by August 2031."},
+{question:"Are all new Dutch curriculum objectives already compulsory?",answer:"No. The legal implementation is phased. Some objectives are already statutory, while other objectives and draft functional objectives are still moving through development and formalisation."}
+],
+curriculumAuditStatus:"eight-year-primary-and-three-distinct-secondary-pathways-confirmed; 2026-core-objective-renewal-described-as-phased; draft-functional-objectives-not-misrepresented-as-law"
+});
+}
 window.CBE_NEXUS_PROFILE_BATCH_MYANMAR_NETHERLANDS=Object.keys(P);})();
