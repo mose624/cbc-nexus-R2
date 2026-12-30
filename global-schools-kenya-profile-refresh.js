@@ -31,8 +31,8 @@ sources:[
 {label:"Teachers Service Commission",url:"https://www.tsc.go.ke/"},
 {label:"Basic Education Act, 2013",url:"https://www.kenyalaw.org/lex/actview.xql?actid=No.%2014%20of%202013"}
 ],
-seoTitle:"Kenya CBC & CBE Education System, Curriculum, KJSEA and Senior School | CBE Nexus",
-seoDescription:"Understand Kenya's CBC and Competency-Based Education (CBE): PP1 to Grade 12 structure, KJSEA and KPSEA assessments, 2026 Senior School pathways, curriculum designs, subject choices and learning resources.",
+seoTitle:"Kenya CBC & CBE Curriculum, KJSEA & Senior School | CBE Nexus",
+seoDescription:"Explore Kenya's CBC and CBE system, PP1–Grade 12 structure, KPSEA and KJSEA assessments, Senior School pathways and curriculum resources.",
 seoHeading:"Kenya CBC and CBE Education System: Curriculum, Grades, KJSEA and Senior School",
 seoIntro:"Find reliable education guidance for Kenya's Competency-Based Curriculum (CBC) and Competency-Based Education (CBE). Explore the PP1–Grade 12 structure, learning areas, curriculum designs, KPSEA and KJSEA assessments, the 2026 Senior School transition, STEM, Social Sciences, Arts and Sports Science pathways, and resources for parents, learners and teachers.",
 seoTopics:["CBC in Kenya","What is CBE in education in Kenya","What does CBE stand for in Kenya","CBC vs CBE difference","Kenya Competency-Based Curriculum","Kenya education system PP1 to Grade 12","Kenya CBC curriculum designs","KJSEA 2026","KPSEA Grade 6 assessment","Kenya Grade 10 Senior School 2026","Senior School pathways Kenya","STEM pathway Kenya","Social Sciences pathway Kenya","Arts and Sports Science pathway","Kenya Grade 10 subject combinations","KICD curriculum designs","KNEC examination resources","CBC notes and revision questions Kenya","Kenya school assessment","CBE learning resources"],
