@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-const countries=(window.CBE_GLOBAL_COUNTRIES||[]).slice().sort((a,b)=>String(a&&a.name||"").localeCompare(String(b&&b.name||""),undefined,{sensitivity:"base"})), details=window.CBE_GLOBAL_COUNTRY_DATA||{}, officialLanguageReference=window.CBE_GLOBAL_OFFICIAL_LANGUAGES||{};
+const countries=(window.CBE_GLOBAL_COUNTRIES||[]).slice().sort((a,b)=>(a&&a.specialRegion?-1:0)-(b&&b.specialRegion?-1:0)||String(a&&a.name||"").localeCompare(String(b&&b.name||""),undefined,{sensitivity:"base"})), details=window.CBE_GLOBAL_COUNTRY_DATA||{}, officialLanguageReference=window.CBE_GLOBAL_OFFICIAL_LANGUAGES||{};
 const $=id=>document.getElementById(id);
 function text(el,value){if(el)el.textContent=value==null?"":String(value);}
 function setSeoMeta(selector,key,value){let el=document.querySelector(selector);if(!el){el=document.createElement("meta");el.setAttribute(key,selector.includes("property=")?selector.match(/property="([^"]+)"/)[1]:selector.match(/name="([^"]+)"/)[1]);document.head.appendChild(el);}el.setAttribute("content",value);}
@@ -25,7 +25,7 @@ function renderCountries(filter){
  const grid=$("countryGrid");grid.replaceChildren();
  const q=String(filter||"").trim().toLowerCase();
  const matches=countries.filter(c=>!q||c.name.toLowerCase().includes(q)||c.slug.includes(q)||c.code.toLowerCase()===q);
- text($("countryCount"),matches.length+" countries shown · "+countries.length+" country routes in registry");
+ text($("countryCount"),matches.filter(c=>!c.specialRegion).length+" countries + "+matches.filter(c=>c.specialRegion).length+" special regions shown · "+countries.length+" destination routes");
  // Snapshot counts are sourced from the public vacancy indexes checked 27 Oct 2026.
  // They are labelled as directory snapshots, not guaranteed open jobs; the employer advert is authoritative.
  const taaCounts={
@@ -36,7 +36,7 @@ function renderCountries(filter){
  };
  matches.forEach(c=>{
   const card=node("div","gs-country");
-  card.setAttribute("role","link");card.setAttribute("tabindex","0");card.setAttribute("aria-label","Open the "+c.name+" country dashboard");card.title="Open "+c.name+" country dashboard";
+  card.setAttribute("role","link");card.setAttribute("tabindex","0");card.setAttribute("aria-label",c.specialRegion?"Open the "+c.name+" special-region education and research guide":"Open the "+c.name+" country dashboard");card.title=c.specialRegion?"Open "+c.name+" special-region guide":"Open "+c.name+" country dashboard";
   card.dataset.countryUrl=c.url;
   card.addEventListener("click",event=>{const interactive=event.target.closest("a,button,input,select,textarea");if(interactive){if(interactive.classList.contains("gs-country-name"))return;return;}if(c.url)window.location.assign(c.url);});
   card.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){if(event.target===card||event.target.closest(".gs-country-body")){event.preventDefault();if(c.url)window.location.assign(c.url);}}});
@@ -45,7 +45,7 @@ function renderCountries(filter){
   const body=node("span","gs-country-body");
   const nameLink=node("a","gs-country-name");nameLink.href=c.url;nameLink.style.color="inherit";nameLink.style.textDecoration="none";nameLink.setAttribute("aria-label","Open "+c.name+" country dashboard");
   const name=node("strong");name.textContent=c.name;nameLink.append(name);
-  const small=node("small");small.textContent="Vacancy indexes checked 27 Oct 2026 · verify each employer advert";
+  const small=node("small");small.textContent=c.specialRegion?"Special region · no sovereign national education ministry or national school curriculum":"Vacancy indexes checked 27 Oct 2026 · verify each employer advert";
   const snapshot=node("small","gs-vacancy-snapshot");
   const counts=[];
   if(taaCounts[c.slug])counts.push("Teach Abroad Agencies: "+taaCounts[c.slug]);
@@ -59,8 +59,8 @@ function renderCountries(filter){
    {label:"Skolbera",url:"https://skolbera.com/teaching-jobs"},
    {label:"ISS",url:"https://www.iss.edu/for-individuals/find-a-job/current-openings/"}
   ];
-  sourceLinks.forEach(source=>{const a=node("a");a.href=safeUrl(source.url);a.textContent=source.label;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Search "+c.name+" teaching vacancies on "+source.label);links.appendChild(a);});
-  const openProfile=node("a","gs-country-open-profile");openProfile.href=c.url;openProfile.textContent="Open country page →";openProfile.setAttribute("aria-label","Open "+c.name+" dedicated education page");body.append(nameLink,small,snapshot,openProfile,links);card.append(flag,ordinal,body);grid.appendChild(card);
+  if(!c.specialRegion)sourceLinks.forEach(source=>{const a=node("a");a.href=safeUrl(source.url);a.textContent=source.label;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Search "+c.name+" teaching vacancies on "+source.label);links.appendChild(a);});
+  const openProfile=node("a","gs-country-open-profile");openProfile.href=c.url;openProfile.textContent="Open country page →";openProfile.setAttribute("aria-label","Open "+c.name+" dedicated education page");if(c.specialRegion){snapshot.textContent="Antarctic Treaty System · scientific research · environmental protection";}body.append(nameLink,small,...(c.specialRegion?[]:[snapshot]),openProfile,...(c.specialRegion?[]:[links]));card.append(flag,ordinal,body);grid.appendChild(card);
  });
  if(!matches.length){const p=node("p","gs-empty");p.textContent="No matching country found. Try another spelling.";grid.appendChild(p);}
 }
