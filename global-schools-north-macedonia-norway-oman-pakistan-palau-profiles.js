@@ -43,7 +43,7 @@ instructionLanguages:"Norwegian is the main language of instruction, with writte
 exams:[
 {name:"Lower-secondary final assessment and certificate",authority:"Norwegian Directorate for Education and Training (Udir)",url:"https://www.udir.no/"},
 {name:"Upper-secondary subject examinations and final assessment",authority:"Norwegian Directorate for Education and Training and county authorities",url:"https://www.udir.no/"},
-{name:"Vocational trade and journeyman's examinations",authority:"County authorities and relevant trade examination boards",url:"https://www.udir.no/}
+{name:"Vocational trade and journeyman's examinations",authority:"County authorities and relevant trade examination boards",url:"https://www.udir.no/"}
 ],
 sources:[
 {name:"Udir — 2026 subject and hour distribution circular, confirming LK20 as the regulatory curriculum",url:"https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/udir-1-2026/vedlegg-1/1-hele-grunnopplaringen/1.1-lareplanverket/"},
