@@ -8,8 +8,8 @@ if(!d || !d.uganda) return;
 const u=d.uganda;
 Object.assign(u,{
  seoHeading:"Uganda Education System, Competency-Based Curriculum, PLE, UCE and UACE",
- seoTitle:"Uganda Curriculum, PLE, UCE & UACE: School System and Study Resources | CBE Nexus",
- seoDescription:"Understand Uganda's P1–P7 primary curriculum, NCDC competency-based lower secondary S1–S4, A-level S5–S6, PLE, UCE and UACE examinations.",
+ seoTitle:"Uganda Curriculum, PLE, UCE & UACE Exams | CBE Nexus",
+ seoDescription:"Explore Uganda's P1–P7 primary curriculum, competency-based lower secondary, A-level and PLE, UCE and UACE examinations.",
  seoIntro:"Uganda's mainstream school pathway is seven years of primary education (P1–P7), four years of lower secondary (S1–S4) and two years of upper secondary (S5–S6). The National Curriculum Development Centre (NCDC) develops curricula and learning materials, while the Uganda National Examinations Board (UNEB) administers national assessments. Primary P1–P3 uses a thematic curriculum, P4 is a transition year and P5–P7 is subject-based. Lower secondary uses a competency-based curriculum, with continuous assessment and project work contributing to certification. Use the current NCDC and UNEB guidance for the learner's examination cohort.",
  seoTopics:[
  "Uganda education system 7-4-2",
