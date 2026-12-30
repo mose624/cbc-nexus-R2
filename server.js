@@ -40,11 +40,16 @@ async function getCountrySeoProfiles(){
     countrySeoProfilesPromise=(async()=>{
       const page=await fs.readFile(path.join(ROOT,"global-schools.html"),"utf8");
       const scriptPaths=[...page.matchAll(/<script\b[^>]*\bsrc=["']\/([^"']+)["'][^>]*>/gi)].map(match=>match[1].split(/[?#]/,1)[0]);
-      const profileFiles=[...new Set(scriptPaths.filter(name=>/^global-schools-(?:first10-seo|countries-11-20|countries-\d+-\d+-seo|countries-remaining-\d+-seo|language-countries-\d+-\d+|[a-z0-9-]+-profiles)\.js$/i.test(name)))];
+      // Mirror the page's actual script order and load every country-profile
+      // enrichment script, including standalone SEO and profile-refresh bundles.
+      // The older filename allowlist silently skipped newer country updates on
+      // server-rendered pages, causing crawler/browser profile mismatches.
+      const profileFiles=[...new Set(scriptPaths.filter(name=>/^global-schools-[a-z0-9-]+\\.js$/i.test(name)))];
       const profiles={};
       for(const filename of profileFiles){
         try{
           const source=await fs.readFile(path.join(ROOT,filename),"utf8");
+          if(!source.includes("CBE_GLOBAL_COUNTRY_DATA"))continue;
           vm.runInNewContext(source,{window:{CBE_GLOBAL_COUNTRY_DATA:profiles}},{timeout:1000,filename});
         }catch(error){console.warn("Country SEO profile load skipped:",filename,error.message||error);}
       }
