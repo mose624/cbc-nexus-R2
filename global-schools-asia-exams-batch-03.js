@@ -1,0 +1,88 @@
+/* CBE Nexus — Asia examinations batch 03 (10 countries)
+ * Distinguishes school-leaving credentials, official assessments and admission tests.
+ * Source review: 30 December 2026. Current-session rules must be checked against
+ * the responsible authority's latest notice; access and jurisdiction can vary.
+ */
+(function(){
+"use strict";
+var d=window.CBE_GLOBAL_COUNTRY_DATA||(window.CBE_GLOBAL_COUNTRY_DATA={});
+var P={
+"laos":{
+exams:"Laos awards the Baccalauréat II after upper-secondary education. Lower-secondary completion is associated with the DEPCEN credential. University selection may use school results, aptitude testing and the National University of Laos entrance examination; admission tests are not school-leaving certificates.",
+examsDetail:[
+{name:"Diplôme d’Études du Premier Cycle d’Études Nationales (DEPCEN)",level:"End of lower-secondary education",category:"Lower-secondary completion credential",body:"The DEPCEN is the credential associated with completion of the three-year lower-secondary cycle. The precise current examination arrangements should be confirmed with the Ministry of Education and Sports.",url:"https://moes.gov.la/"},
+{name:"Baccalauréat II",level:"End of upper-secondary education",category:"National upper-secondary leaving qualification",body:"Students completing the three-year upper-secondary cycle are awarded the Baccalauréat II, which provides access to higher education. Subject and sitting arrangements are subject to Ministry guidance.",url:"https://moes.gov.la/"},
+{name:"National University of Laos Entrance Examination",level:"Applicants to National University of Laos",category:"University admission test — not a school-leaving examination",body:"The National University of Laos entrance examination is an alternative route for applicants seeking university admission. Selection may also depend on provincial quotas, upper-secondary results and aptitude testing.",url:"https://www.nuol.edu.la/"}
+]},
+"lebanon":{
+exams:"Lebanon's established national credentials include the Brevet (intermediate certificate) and the Lebanese Baccalaureate. Important 2026 exception: the government cancelled the 2025–2026 Lebanese Baccalaureate examinations and replaced them with school continuous-assessment grades; do not assume the usual external examination took place. Brevet arrangements were also subject to exceptional cancellation/assessment decisions.",
+examsDetail:[
+{name:"Brevet — Intermediate Education Certificate",level:"End of Grade 9",category:"National intermediate certificate; 2026 session subject to cancellation/alternative assessment",body:"The Brevet is the established intermediate certificate administered under the Ministry of Education and Higher Education. For the 2025–2026 school year, reports recorded cancellation of the official Brevet examinations and use of school assessment grades; check current Ministry circulars before treating an external sitting as available.",url:"https://www.mehe.gov.lb/"},
+{name:"Lebanese Baccalaureate",level:"End of Grade 12",category:"National general secondary leaving qualification; 2025–2026 external session cancelled",body:"The Lebanese Baccalaureate is the national general secondary certificate. The Cabinet cancelled the 2025–2026 external baccalaureate examinations on 25 June 2026 and substituted school continuous-assessment grades because of security and access disruption. The cancellation is session-specific, not proof that the qualification has been permanently abolished.",url:"https://www.mehe.gov.lb/"},
+{name:"French Baccalauréat Général (in French-curriculum schools)",level:"Upper-secondary completion",category:"International/national foreign qualification — not Lebanon's national Baccalaureate",body:"Some Lebanese schools offer the French curriculum and French Baccalauréat. It is awarded under the French education system and must not be confused with the Lebanese Baccalaureate.",url:"https://www.education.gouv.fr/"}
+]},
+"malaysia":{
+exams:"Malaysia's main national secondary pathway includes the SPM at the end of Form 5 and STPM after Form Six. Vocational College learners may earn SVM, while lower-secondary UASA is a school-level end-of-session assessment rather than a national school-leaving certificate.",
+examsDetail:[
+{name:"Sijil Pelajaran Malaysia (SPM)",level:"Form 5 / upper-secondary",category:"National secondary school-leaving examination",body:"SPM is Malaysia's principal national examination at the end of Form 5. The Ministry of Education publishes candidate and examination information; confirm the current-year timetable and subject rules.",url:"https://www.moe.gov.my/"},
+{name:"Sijil Tinggi Persekolahan Malaysia (STPM)",level:"Form Six / pre-university",category:"National pre-university examination",body:"The Malaysian Examinations Council conducts STPM. The assessment is organised in three semesters and is a recognised pathway to higher education.",url:"https://www.mpm.edu.my/en/"},
+{name:"Malaysian Vocational Certificate (SVM)",level:"Vocational College programme",category:"National vocational qualification",body:"Vocational College students may earn the SVM, alongside relevant skills certification and progression routes. It is a vocational pathway, not an additional general academic examination.",url:"https://www.moe.gov.my/"},
+{name:"Ujian Akhir Sesi Akademik (UASA)",level:"Lower secondary, Forms 1–3",category:"School-based end-of-academic-session assessment",body:"UASA is the lower-secondary end-of-session assessment described in Malaysia's government education portal. It is not equivalent to the national SPM leaving examination.",url:"https://www.malaysia.gov.my/en/categories/school--education/secondary-school"}
+]},
+"maldives":{
+exams:"The Maldives Department of Public Examinations administers national-curriculum SSC and HSC examinations alongside internationally examined pathways such as Cambridge O Level/IGCSE and Edexcel or Cambridge A Level. These qualifications have different syllabuses and awarding arrangements.",
+examsDetail:[
+{name:"Secondary School Certificate (SSC) Examination",level:"Grade 10, National Curriculum",category:"National-curriculum secondary certificate examination",body:"Students completing Grade 10 under the National Curriculum sit the SSC in specified subjects including Dhivehi, Arabic, Islamic studies and Qur’aan. The Department of Public Examinations prepares papers, marks scripts and issues results.",url:"https://dpe.edu.mv/ssc-exams"},
+{name:"Higher Secondary School Certificate (HSC) Examination",level:"Grade 12, National Curriculum",category:"National-curriculum higher-secondary certificate examination",body:"Students completing Grade 12 under the National Curriculum sit HSC subjects including Dhivehi, Islamic studies and Adabiyyaathu. The Department of Public Examinations manages the examination and results.",url:"https://dpe.edu.mv/hsc-exams"},
+{name:"Cambridge International O Level / IGCSE and A Level",level:"Grades 10 and 12 in schools offering these pathways",category:"International external qualifications",body:"Maldivian students may take Cambridge O Level/IGCSE and Cambridge or Pearson Edexcel A Level examinations. These are international awarding-body qualifications, separate from the national SSC and HSC.",url:"https://education.gov.mv/en/"}
+]},
+"mongolia":{
+exams:"Mongolia's Education Evaluation Center organises nationwide university entrance examinations and develops assessment tasks, including state-examination items and national learning assessments. The General Entrance Examination is primarily an admission test, not the secondary school-leaving certificate itself.",
+examsDetail:[
+{name:"General Entrance Examination (GEE / Элсэлтийн ерөнхий шалгалт)",level:"Upper-secondary graduates applying to universities and colleges",category:"National higher-education admission examination",body:"The Education Evaluation Center organises nationwide university entrance examinations. Applicants select subject tests according to intended study; the result is used for higher-education admission.",url:"https://eec.mn/en/"},
+{name:"General Secondary Education State Examination",level:"Basic and complete secondary education stages",category:"State examination / school-cycle assessment",body:"Mongolia's Education Evaluation Center develops standard assessment tasks and examination items for basic and secondary education. Exact subjects, grades and implementation should be taken from the current year's Ministry and EEC notices.",url:"https://eec.mn/en/?page_id=1382"},
+{name:"National Learning Achievement Assessment",level:"School-age learners across education levels",category:"System-level national assessment — not an individual leaving certificate",body:"The Education Evaluation Center conducts monitoring, assessment and research on learning achievement and education quality. These system-level assessments should not be described as a universal individual school-leaving examination.",url:"https://eec.mn/en/?page_id=1382"}
+]},
+"myanmar":{
+exams:"Myanmar's established Grade 12 Matriculation Examination is administered through the Department of Myanmar Examinations. The 2025 sitting was publicly announced for March. Because conflict and territorial control affect schooling and examination access, availability and recognition may differ by location and education authority.",
+examsDetail:[
+{name:"Matriculation Examination",level:"End of Grade 12",category:"National senior-secondary school-leaving examination",body:"The Department of Myanmar Examinations administers the Matriculation Examination. Myanmar state media reported the 2025 examination dates and nationwide centre arrangements; actual access may be disrupted in conflict-affected areas.",url:"https://www.myanmarexam.org/"},
+{name:"Basic Education Grade 9 / lower-secondary completion assessment",level:"Lower-secondary stage",category:"School-cycle assessment; current national arrangements vary",body:"Lower-secondary progression and assessment are part of the basic education system, but a single current nationwide external Grade 9 examination with uniform access could not be verified from the sources reviewed. Check local education-authority notices and identify the administering authority for the learner's location.",url:"https://www.moe.gov.mm/"},
+{name:"School-based end-of-year examinations",level:"Grades below Matriculation",category:"School-based assessment — not a separate national leaving qualification",body:"Schools use grade-level examinations and continuous assessment for progression below the Matriculation stage. Formats and access can vary between government, ethnic education and other providers; do not present these as one uniform national certificate.",url:"https://www.moe.gov.mm/"}
+]},
+"nepal":{
+exams:"Nepal's National Examinations Board (NEB) administers the Secondary Education Examination (SEE) at Grade 10 and Grade 12 examinations. Grade 8 Basic Level Examinations are generally organised by local governments, so administration and schedules can vary by municipality.",
+examsDetail:[
+{name:"Secondary Education Examination (SEE)",level:"Grade 10",category:"National secondary examination",body:"The SEE is the Grade 10 examination administered through the National Examinations Board. It replaced the former School Leaving Certificate (SLC) terminology for this stage.",url:"https://see.gov.np/"},
+{name:"NEB Grade 12 Annual Examination",level:"Grade 12",category:"National upper-secondary leaving examination",body:"The National Examinations Board conducts the Grade 12 annual examination for general and technical subject groups. Annual notices specify the timetable, centres and candidate procedures.",url:"https://neb.gov.np/"},
+{name:"Basic Level Examination (BLE)",level:"Grade 8",category:"Local-government basic education examination",body:"The Grade 8 Basic Level Examination is administered by local levels under Nepal's federal education arrangements. Dates, registration and operational details may differ by municipality; consult the relevant local education section.",url:"https://cehrd.gov.np/"}
+]},
+"north-korea":{
+exams:"Publicly verifiable information on the Democratic People's Republic of Korea's current school examination system is limited. UNESCO reports that university applicants who complete general education may sit an entry test; independent reporting describes preliminary university entrance testing in some localities. These sources do not establish a transparent, uniform nationwide calendar or a publicly documented three-exam national school-leaving framework.",
+examsDetail:[
+{name:"University Entrance / Preliminary Entrance Examination",level:"Graduating general-education students seeking university or vocational-college admission",category:"Higher-education admission test; local implementation may vary",body:"UNESCO's education profile describes an entry test for citizens who have completed general education and seek university admission. Independent reporting in 2025 described preliminary entrance testing in Pyongsong. Public details on national syllabus, dates and nationwide coverage remain limited.",url:"https://gem-report-education-profiles.unesco.org/node/855.html"},
+{name:"General-education school achievement assessment",level:"During general education",category:"School achievement assessment; detailed national exam format not publicly verified",body:"UNESCO's profile states that student achievement is assessed by combining test scores with usual academic performance. It does not provide enough detail to identify a separate named, current nationwide school-leaving examination.",url:"https://gem-report-education-profiles.unesco.org/node/855.html"}
+]},
+"oman":{
+exams:"Oman's post-basic education covers Grades 11–12 and leads to the General Education Diploma (GED). The Ministry of Education publishes past papers and answer keys. Equivalent vocational, Islamic studies and private-school pathways are administered under their respective arrangements.",
+examsDetail:[
+{name:"General Education Diploma (GED)",level:"Post-basic education, Grades 11–12",category:"National upper-secondary leaving examination",body:"The Ministry of Education administers the GED and equivalent examinations. It publishes past examination papers and answer keys by subject, grade, school year and term.",url:"https://home.moe.gov.om/en/zawity/200"},
+{name:"General Vocational and Technical Education Diploma",level:"Post-basic vocational and technical track",category:"National vocational upper-secondary diploma examination",body:"Oman's post-basic pathway includes vocational and technical education. The Ministry reports GED-equivalent examination sessions for vocational and technical diploma candidates; consult current notices for the specific qualification and subjects.",url:"https://home.moe.gov.om/en/education-system"},
+{name:"General Education Diploma — Islamic Studies / equivalent streams",level:"Post-basic education, Grades 11–12",category:"Specialised national diploma examination stream",body:"The Ministry's GED examinations include specialised streams such as Islamic Studies and recognised equivalents. These are streams within the national diploma examination system, not separate general school-leaving qualifications.",url:"https://home.moe.gov.om/en/zawity/200"}
+]},
+"pakistan":{
+exams:"Pakistan's school examinations are administered by multiple Boards of Intermediate and Secondary Education (BISE), including the Federal Board, with jurisdiction varying by province and region. SSC and HSSC are the main school-leaving stages. MDCAT is a separate medical and dental university admission test.",
+examsDetail:[
+{name:"Secondary School Certificate (SSC / Matriculation)",level:"Grades 9–10",category:"Board-administered secondary school-leaving examination",body:"BISE boards and the Federal Board conduct SSC Part I and Part II examinations. Syllabuses, dates and procedures vary by board and jurisdiction; candidates should use their own board's official notices.",url:"https://www.fbise.edu.pk/"},
+{name:"Higher Secondary School Certificate (HSSC / Intermediate)",level:"Grades 11–12",category:"Board-administered higher-secondary leaving examination",body:"BISE boards and the Federal Board conduct HSSC examinations across academic and technical groups. The Federal Board's jurisdiction also includes designated institutions overseas; provincial boards operate within their respective territories.",url:"https://www.fbise.edu.pk/"},
+{name:"Medical and Dental College Admission Test (MDCAT)",level:"Applicants seeking undergraduate medical and dental admission",category:"Nationally regulated professional-course admission test — not a school-leaving exam",body:"PM&DC sets the regulatory framework and uniform syllabus, while nominated universities conduct the test for their assigned provinces and regions. The 2026 test was conducted by five nominated universities; check PM&DC and the relevant admitting university for the current session.",url:"https://pmdc.pk/"}
+]}
+};
+Object.keys(P).forEach(function(slug){
+ var current=d[slug]||(d[slug]={});
+ current.exams=P[slug].exams;
+ current.examsDetail=P[slug].examsDetail;
+ current.examAuthorityBatch="Asia batch 03 — official-source review 30 December 2026; check annual notices, local jurisdictions and session-specific exceptions";
+});
+window.CBE_NEXUS_ASIA_EXAMS_BATCH_03=Object.keys(P);
+})();
