@@ -393,6 +393,9 @@ function renderCountry(){
  linkList("curriculumLinks",d.curriculumSources,null);
  // Country-specific official references: prefer explicitly curated official sources, then curriculum, examination and supporting country sources.
  const officialReferenceCandidates=[...(Array.isArray(d.officialSources)?d.officialSources:[]),...(Array.isArray(d.curriculumSources)?d.curriculumSources:[]),...(Array.isArray(d.exams)?d.exams:[]),...(Array.isArray(d.examsDetail)?d.examsDetail:[]),...(Array.isArray(d.sources)?d.sources:[])];
+ // Legacy country profiles store their primary government reference as a single source URL.
+ if(typeof d.source==="string"&&/^https?:\/\//i.test(d.source))officialReferenceCandidates.push({name:d.authority||"National education authority",url:d.source});
+ if(typeof d.curriculumSource==="string"&&/^https?:\/\//i.test(d.curriculumSource))officialReferenceCandidates.push({name:"Official curriculum guidance",url:d.curriculumSource});
  const officialReferenceSeen=new Set();
  const officialReferenceItems=officialReferenceCandidates.filter(item=>{if(!item||!item.url||!(item.name||item.label))return false;const key=String(item.url).trim().toLowerCase();if(!key||officialReferenceSeen.has(key))return false;officialReferenceSeen.add(key);return true;}).map(item=>Object.assign({},item,{name:item.name||item.label}));
  linkList("officialReferenceLinks",officialReferenceItems,"officialReferenceEmpty","No country-specific official reference links have been verified for this profile yet. See the UNESCO-IBE and UNESCO country-profile directories above as interim research starting points.");
