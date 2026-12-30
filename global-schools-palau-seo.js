@@ -43,3 +43,24 @@ seoFaqs:[
 curriculumAuditStatus:"official-moe-school-structure-and-bci-duties-crosschecked;current-calendar-and-school-specific-graduation-rules-require-live-ministry-confirmation"
 });
 })();
+/* Assessment and official-source clarification checked against Ministry and regional sources, Dec 2026. */
+(()=>{"use strict";
+const n=(window.CBE_GLOBAL_COUNTRY_DATA||{}).palau;if(!n)return;
+Object.assign(n,{
+assessmentFramework:"The Ministry's Bureau of Curriculum and Instruction includes a Division of School Testing and Data Collection responsible for maintaining student-testing information and administering standardised student-performance testing. Palau's National Student Assessment Policy Framework (2018) and School Handbook (revised 2019) provide assessment and grading guidance. Palau also participates in the Pacific Islands Literacy and Numeracy Assessment (PILNA), a regional assessment reported by REL Pacific as an annual student assessment. These measures should not be confused with a single national high-stakes school-leaving examination; current graduation credits and school-level assessment rules must be confirmed with the Ministry and the relevant school.",
+assessment:"School assessment includes Ministry-administered standardised student-performance testing, school-based grading under the School Handbook and regional PILNA participation. Do not label PILNA as a national Grade 12 exit examination. Ask Palau Ministry of Education or the school for current grade-level testing and graduation-credit requirements.",
+sources:[
+{name:"Palau Ministry of Education — Schools: official grade structure and compulsory-age information",url:"https://www.palaumoe.net/?p=Schools"},
+{name:"Palau Ministry of Education — Bureau of Curriculum and Instruction: curriculum development, teacher training and school testing responsibilities",url:"https://www.palauschools.org/?p=bci"},
+{name:"Palau Government — Ministry of Education and its curriculum and standards mandate",url:"https://www.palaugov.pw/executive-branch/ministries/education/"},
+{name:"UNESCO GEM Education Profiles — Palau National Student Assessment Policy Framework and School Handbook curriculum",url:"https://gem-report-education-profiles.unesco.org/es/node/1596.html"},
+{name:"REL Pacific / Institute of Education Sciences — Palau Ministry educators discuss PILNA and current teaching priorities",url:"https://ies.ed.gov/learn/blog/voices-region-conversation-chief-orrukem-and-instructional-specialists-palauan-ministry-education"},
+{name:"Palau Ministry of Education — School Handbook (2019 revision, Pacific Data Hub)",url:"https://pacificdata.org/data/publications/school-handbook"}
+],
+seoFaqs:[
+{question:"What assessment system is used in Palau schools?",answer:"The Ministry's Bureau of Curriculum and Instruction administers standardised student-performance testing and maintains student-testing data. Schools also use handbook-based grading, and Palau participates in the regional Pacific Islands Literacy and Numeracy Assessment (PILNA). These are not the same as a single national Grade 12 exit examination."},
+{question:"Does Palau have one national school-leaving examination?",answer:"The Ministry's public descriptions focus on school-based graduation requirements and standardised student-performance testing rather than a single national exit examination equivalent to A-levels. Confirm current Grade 12 credits and graduation rules with Palau High School or the relevant chartered school."}
+],
+curriculumAuditStatus:"official-moe-k-12-structure-and-bci-curriculum-testing-functions-verified; 2019-school-handbook-and-2018-assessment-framework-identified; pilna-distinguished-from-national-exit-exam; current-school-graduation-rules-require-direct-confirmation"
+});
+})();
