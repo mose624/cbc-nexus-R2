@@ -60,7 +60,7 @@ Object.assign(d["united-arab-emirates"],{
   {name:"MOE — Study Plan for the 2026–2027 Academic Year",url:"https://www.moe.gov.ae/en/guides/Pages/Study-Plan-for-the-2026-2027-Academic-Year-Ministry-Curriculum.aspx"},
   {name:"MOE — Student Assessment Policy Guide 2026–2027",url:"https://www.moe.gov.ae/en/guides/Pages/Student-Assessment-Policy-Guide-2026-2027.aspx"},
   {name:"MOE — Academic Calendar 2026–2027",url:"https://moe.gov.ae/en/guides/Pages/Academic-calendar-2026-2027.aspx"},
-  {name:"UAE Legislation — governance of the national educational curriculum",url:"https://uaelegislation.gov.ae/en/news/test-edu"}
+  {name:"UAE Legislation — governance of the national educational curriculum",url:"https://uaelegislation.gov.ae/en/legislations/3966/download"}
  ],
  seoFaqs:[
   {question:"How does the education system work in the United Arab Emirates?",answer:"The UAE has public and private schools. Public schools and private schools that use the Ministry of Education (MOE) curriculum follow a Kindergarten-to-Grade-12 framework organised into three cycles. Other private schools may teach an approved British, American, IB, Indian, French or other international curriculum. Federal and emirate-level authorities regulate schools, so the exact programme depends on the school and emirate."},
