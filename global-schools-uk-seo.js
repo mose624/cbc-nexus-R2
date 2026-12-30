@@ -7,8 +7,8 @@ const d=window.CBE_GLOBAL_COUNTRY_DATA;
 if(!d || !d["united-kingdom"]) return;
 Object.assign(d["united-kingdom"],{
  seoHeading:"United Kingdom Education System: England, Scotland, Wales and Northern Ireland",
- seoTitle:"UK Education System Explained | England, Scotland, Wales & Northern Ireland | CBE Nexus",
- seoDescription:"Compare education in the United Kingdom's four nations. Explore England's National Curriculum and GCSEs, Scotland's Curriculum for Excellence and Highers, Wales's Curriculum for Wales, and Northern Ireland's curriculum and qualifications.",
+ seoTitle:"UK Education: England, Scotland, Wales & NI | CBE Nexus",
+ seoDescription:"Compare education across England, Scotland, Wales and Northern Ireland, including curricula, school stages, GCSEs, Highers and qualifications.",
  seoIntro:"The United Kingdom does not have one unified school curriculum. Education is devolved, so England, Scotland, Wales and Northern Ireland set distinct curriculum, assessment and qualification arrangements. England uses the National Curriculum and Key Stages; Scotland uses Curriculum for Excellence and National Qualifications; Wales uses Curriculum for Wales; and Northern Ireland has its own statutory curriculum and Key Stages. This guide explains the differences and directs learners to the relevant national authorities.",
  seoTopics:[
  "United Kingdom education system explained",
