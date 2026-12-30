@@ -16,6 +16,7 @@ sources:[
 {name:"Niger National Institute of Statistics — 2021–2025 statistical yearbook, education structure",url:"https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/annuaire_statistique_ins_2021_2025_vf.pdf"},
 {name:"UNICEF Innocenti — Niger school system and learning performance (2023)",url:"https://www.unicef.org/innocenti/media/3146/file/UNICEF-DMS-Niger-Unpacking-Factors-Influencing-School-Performance-2023-FR.pdf"},
 {name:"Ministry of National Education — official portal",url:"https://info.education.gouv.ne/"},
+{name:"Ministry of National Education — curriculum reform and competency framework",url:"https://info.education.gouv.ne/curricula_onglet/"},
 {name:"Ministry education resources portal",url:"https://ressources.dela.education.gouv.ne/"},
 {name:"Global Partnership for Education — Niger education sector partnership and priorities",url:"https://www.globalpartnership.org/where-we-work/niger"},
 {name:"Niger National Institute of Statistics",url:"https://www.stat-niger.org/"},
