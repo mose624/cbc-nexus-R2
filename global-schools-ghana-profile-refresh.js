@@ -22,7 +22,7 @@ papers:[
 {name:"NaCCA — Development of the Ghanaian Curriculum",type:"Official 2-6-3-3 structure, curriculum phases and curriculum reform information",url:"https://nacca.gov.gh/curriculum/"},
 {name:"NaCCA — New Standards-Based Curriculum (2019)",type:"Primary curriculum learning areas and subject resources",url:"https://nacca.gov.gh/learning-areas-subjects/new-standards-based-curriculum-2019/"},
 {name:"WAEC Ghana — Timetables and examination notices",type:"Current BECE and WASSCE schedules and candidate guidance",url:"https://waecgh.org/timetable/"},
-{name:"Pre-Tertiary Education Act, 2020 (Act 1049)",type:"Legal basis for basic and secondary education structure and free compulsory universal basic education",url:"https://eskwai.kwame.ai/archives/gh/legislation/pretertiary-education-act-2020-act-1049"}
+{name:"Ghana TVET Service — establishment under the Pre-Tertiary Education Act, 2020",type:"Official agency explanation of the TVET Service mandate; consult the Ghana Gazette for authoritative statutory text",url:"https://gtvets.gov.gh/about/"}
 ],
 sources:[
 {label:"NaCCA — Development of the Ghanaian Curriculum",url:"https://nacca.gov.gh/curriculum/"},
