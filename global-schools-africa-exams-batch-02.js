@@ -1,0 +1,80 @@
+/* CBE Nexus — Africa national examinations batch 02
+ * Ten country profiles; examination routes are distinguished from assessments
+ * and professional licensing. Official authority links are supplied per record.
+ */
+(function(){
+"use strict";
+var d=window.CBE_GLOBAL_COUNTRY_DATA||(window.CBE_GLOBAL_COUNTRY_DATA={});
+var P={
+"nigeria":{
+ exams:"Nigeria's national examination routes include NECO's National Common Entrance Examination (NCEE), the Basic Education Certificate Examination (BECE), NECO Senior School Certificate Examination (SSCE), and WAEC's regional WASSCE. NCEE is an admission-selection examination; BECE is at the end of junior secondary; SSCE and WASSCE are senior-secondary qualifications. State authorities administer BECE for their candidates, while NECO administers it for Federal Unity Colleges and allied institutions.",
+ examsDetail:[
+ {name:"National Common Entrance Examination (NCEE)",level:"Final year of primary — admission selection",category:"Admission examination",body:"NECO-administered selection examination for admission into Federal Unity Colleges. It is an admission test, not a primary leaving certificate.",url:"https://neco.gov.ng/"},
+ {name:"Basic Education Certificate Examination (BECE)",level:"End of Junior Secondary — JSS 3",category:"Junior-secondary examination",body:"Taken at the end of junior secondary education. State examination authorities conduct it for their candidates; NECO conducts it for Federal Unity Colleges and allied institutions. Confirm the candidate's responsible authority.",url:"https://neco.gov.ng/exams/bece"},
+ {name:"Senior School Certificate Examination (SSCE) — Internal",level:"End of Senior Secondary — SSS 3",category:"Senior-secondary qualification",body:"NECO's school-candidate senior-secondary certificate examination. NECO also publishes separate external-candidate arrangements.",url:"https://neco.gov.ng/"},
+ {name:"West African Senior School Certificate Examination (WASSCE)",level:"Senior Secondary — school and private candidate routes",category:"Regional senior-secondary qualification",body:"Regional senior-secondary certificate examination conducted by WAEC in Nigeria and other participating West African countries. Subject rules and timetables vary by series.",url:"https://www.waecnigeria.org/"}
+ ]},
+"kenya":{
+ exams:"Kenya's competency-based assessment and certification pathway includes KPSEA at the end of primary school, KJSEA at the end of junior school, and the Kenya Certificate of Secondary Education (KCSE) for the senior-school examination pathway during the transition period. Check KNEC and Ministry of Education notices for the applicable learner cohort and current transition arrangements.",
+ examsDetail:[
+ {name:"Kenya Primary School Education Assessment (KPSEA)",level:"End of Grade 6 — primary education",category:"National assessment",body:"KNEC assessment at the end of primary school under the competency-based education pathway. Consult KNEC for current assessment regulations and learner registration.",url:"https://www.knec.ac.ke/"},
+ {name:"Kenya Junior School Education Assessment (KJSEA)",level:"End of Grade 9 — junior school",category:"National assessment",body:"KNEC assessment at the end of junior school in the competency-based pathway. It informs progression and placement; consult current Ministry and KNEC guidance for the cohort.",url:"https://www.knec.ac.ke/"},
+ {name:"Kenya Certificate of Secondary Education (KCSE)",level:"Secondary-school examination pathway",category:"National certificate examination",body:"National secondary-school certificate examination administered by KNEC. Its use continues for the relevant cohorts during the transition to the competency-based senior-school pathway.",url:"https://www.knec.ac.ke/"}]},
+"ghana":{
+ exams:"Ghana's main school examinations include BECE at the end of junior high school and WASSCE at the end of senior high school. WAEC conducts WASSCE for school candidates and private candidates in separate examination series. The National Teaching Council Licensure Examination is a separate professional teacher-licensing assessment, not a school-leaving examination.",
+ examsDetail:[
+ {name:"Basic Education Certificate Examination (BECE)",level:"End of Junior High School — JHS 3",category:"National school examination",body:"WAEC examination used for certification and selection or placement into senior high and technical institutions. Check WAEC Ghana for current registration and placement notices.",url:"https://waecgh.org/"},
+ {name:"West African Senior School Certificate Examination (WASSCE) — School Candidates",level:"End of Senior High School",category:"Regional senior-secondary qualification",body:"WAEC examination for final-year senior high school candidates in Ghana and other participating countries.",url:"https://waecgh.org/"},
+ {name:"WASSCE — Private Candidates",level:"Private-candidate examination series",category:"Regional senior-secondary qualification",body:"WAEC examination route for eligible private candidates. It is a separate candidate series of the WASSCE qualification; registration windows and subject options are announced by WAEC.",url:"https://waecgh.org/"},
+ {name:"National Teaching Council Licensure Examination",level:"Teacher professional entry",category:"Professional licensing examination — not a school exam",body:"Professional examination administered by Ghana's National Teaching Council for teacher licensure. It is included as a professional pathway, not as a school-leaving qualification.",url:"https://ntc.gov.gh/"}]},
+"gambia":{
+ exams:"The Gambia's school assessment pathway includes the National Assessment Test (NAT) at selected basic-education grades, GABECE at the end of upper basic education, and WAEC WASSCE at the end of senior secondary education. NAT is a system-monitoring assessment rather than a leaving certificate.",
+ examsDetail:[
+ {name:"National Assessment Test (NAT)",level:"Grades 3, 5 and 8",category:"National learning assessment",body:"Assessment used to monitor learning outcomes at key stages of basic education. It is not a school-leaving certificate.",url:"https://www.mobse-website.org/"},
+ {name:"Gambia Basic Education Certificate Examination (GABECE)",level:"End of Upper Basic — Grade 9",category:"National school examination",body:"Terminal examination at the end of upper basic education. WAEC conducts the examination; confirm the current session's timetable and subject requirements.",url:"https://waecgambia.org/"},
+ {name:"West African Senior School Certificate Examination (WASSCE)",level:"End of Senior Secondary — Grade 12",category:"Regional senior-secondary qualification",body:"WAEC regional examination for senior-secondary school candidates and private candidates in separate series.",url:"https://waecgambia.org/examinations/wassce"}]},
+"south-africa":{
+ exams:"South Africa's national assessment and certification system includes the National Senior Certificate (NSC) matric examinations, the amended Senior Certificate examination route for eligible adult and out-of-school candidates, and Annual National Assessments (ANA) used for system monitoring. ANA is an assessment programme, not a separate leaving certificate.",
+ examsDetail:[
+ {name:"National Senior Certificate (NSC) — Matric Examinations",level:"End of Grade 12",category:"National school-leaving qualification",body:"The NSC examinations mark the culmination of twelve years of formal schooling. The Department of Basic Education publishes examination information, past papers and timetables.",url:"https://www.education.gov.za/Curriculum/NationalSeniorCertificate%28NSC%29Examinations.aspx"},
+ {name:"Senior Certificate (as amended)",level:"Adult and eligible out-of-school candidates",category:"Alternative senior-certificate examination route",body:"A senior certificate route based on CAPS subjects for eligible adult candidates, generally including candidates aged 21 and older who meet the published entry requirements. It is a distinct candidate route, not a second school-leaver examination.",url:"https://www.education.gov.za/Curriculum/SeniorCertificate.aspx"},
+ {name:"Annual National Assessments (ANA)",level:"Foundation, Intermediate and Senior Phases",category:"National learning assessment — not a leaving certificate",body:"Standardised national assessments in literacy/languages and mathematics, historically covering Grades 1–9. The Department's page provides assessment exemplars and diagnostic resources; check current implementation notices.",url:"https://www.education.gov.za/Curriculum/AnnualNationalAssessments.aspx"}]},
+"uganda":{
+ exams:"Uganda's national school examination pathway is administered by the Uganda National Examinations Board (UNEB): PLE at the end of primary education, UCE at the end of lower secondary, and UACE at the end of advanced secondary. Assessment formats and transition arrangements are being aligned with the competency-based curriculum.",
+ examsDetail:[
+ {name:"Primary Leaving Examination (PLE)",level:"End of Primary 7",category:"National school examination",body:"UNEB examination at the end of primary education. UNEB publishes registration guidance, examination information and past papers.",url:"https://uneb.ac.ug/"},
+ {name:"Uganda Certificate of Education (UCE)",level:"End of lower secondary — Senior 4",category:"National certificate examination",body:"UNEB lower-secondary examination and certification. The competency-based curriculum has introduced revised assessment formats and continuous-assessment requirements for relevant cohorts.",url:"https://uneb.ac.ug/"},
+ {name:"Uganda Advanced Certificate of Education (UACE)",level:"End of advanced secondary — Senior 6",category:"National certificate examination",body:"UNEB advanced-level examination for candidates completing the upper-secondary cycle. Check UNEB's current registration and subject guidance.",url:"https://uneb.ac.ug/"}]},
+"tanzania":{
+ exams:"Tanzania's National Examinations Council (NECTA) administers the Primary School Leaving Examination (PSLE), Certificate of Secondary Education Examination (CSEE), and Advanced Certificate of Secondary Education Examination (ACSEE). These are distinct examinations at primary, ordinary-secondary and advanced-secondary levels.",
+ examsDetail:[
+ {name:"Primary School Leaving Examination (PSLE)",level:"End of Standard 7",category:"National primary examination",body:"NECTA examination for pupils completing primary education. It assesses primary-level learning and supports selection or progression to secondary education.",url:"https://www.necta.go.tz/pages/psle"},
+ {name:"Certificate of Secondary Education Examination (CSEE)",level:"End of four years of secondary education — Form 4",category:"National secondary certificate examination",body:"NECTA achievement examination for candidates completing four years of secondary education. Results support progression to advanced secondary education or training.",url:"https://necta.go.tz/pages/csee"},
+ {name:"Advanced Certificate of Secondary Education Examination (ACSEE)",level:"End of advanced secondary — Form 6",category:"National advanced-secondary qualification",body:"NECTA examination for candidates who have completed two years of advanced-level secondary education and meet the published CSEE credit requirements.",url:"https://www.necta.go.tz/pages/acsee"}]},
+"rwanda":{
+ exams:"Rwanda's National Examination and School Inspection Authority (NESA) administers national examinations at the end of Primary Six (P6), Senior Three (S3) and Senior Six (S6), alongside examinations for technical and vocational pathways. These three school-cycle examinations support certification and progression.",
+ examsDetail:[
+ {name:"Primary Leaving Examination (PLE)",level:"End of Primary Six — P6",category:"National primary examination",body:"NESA national examination at the end of primary education. Registration and eligibility are set out in NESA's annual national examination guidelines.",url:"https://www.nesa.gov.rw/"},
+ {name:"Ordinary Level National Examination",level:"End of Senior Three — S3",category:"National lower-secondary examination",body:"NESA examination at the end of the lower-secondary cycle. Results are used in the placement process for the next education stage.",url:"https://www.nesa.gov.rw/"},
+ {name:"Advanced Level National Examination",level:"End of Senior Six — S6",category:"National upper-secondary examination",body:"NESA national examination at the end of upper secondary education, including General Education and applicable technical pathways.",url:"https://www.nesa.gov.rw/"}]},
+"botswana":{
+ exams:"Botswana Examinations Council (BEC) administers three main school qualifications: Primary School Leaving Examination (PSLE), Junior Certificate Examination (JCE), and Botswana General Certificate of Secondary Education (BGCSE). BEC publishes syllabuses, candidate guidance and examination resources.",
+ examsDetail:[
+ {name:"Primary School Leaving Examination (PSLE)",level:"After seven years of primary education",category:"National primary examination",body:"BEC examination for candidates who have completed seven years of primary education or equivalent. The official examination page provides subject and candidate guidance.",url:"https://www.bec.co.bw/index.php/component/sppagebuilder/?id=88&view=page"},
+ {name:"Junior Certificate Examination (JCE)",level:"After three years of secondary schooling",category:"National junior-secondary examination",body:"BEC examination for candidates completing three years of full-time secondary schooling or equivalent. School and private-candidate arrangements are published by BEC.",url:"https://www.bec.co.bw/index.php/component/sppagebuilder/?id=89&view=page"},
+ {name:"Botswana General Certificate of Secondary Education (BGCSE)",level:"After two years of senior secondary education",category:"National senior-secondary qualification",body:"BEC qualification for candidates completing two years of senior secondary education or equivalent. It includes written, oral, coursework and practical assessment options.",url:"https://www.bec.co.bw/index.php/component/sppagebuilder/?id=90&view=page"}]},
+"zambia":{
+ exams:"The Examinations Council of Zambia (ECZ) administers the Grade 7 Composite Examination, School Certificate (Grade 12) Examination and General Certificate of Education (GCE). The Grade 9 Junior Secondary examinations were discontinued after the 2025 session under the 2023 curriculum framework; they must not be advertised as current 2026 examinations.",
+ examsDetail:[
+ {name:"Grade 7 Composite Examination",level:"End of primary education — Grade 7",category:"National primary examination",body:"ECZ examination at the end of primary education. The Council publishes the current timetable and examination guidance.",url:"https://www.exams-council.org.zm/grade-7/"},
+ {name:"School Certificate Examination",level:"End of secondary education — Grade 12",category:"National school-leaving qualification",body:"ECZ School Certificate examination for candidates completing the senior secondary cycle. Consult ECZ for the current curriculum, subjects and timetable.",url:"https://www.exams-council.org.zm/grade-12/"},
+ {name:"General Certificate of Education (GCE) Examination",level:"Eligible candidates — alternative examination route",category:"National examination / alternative candidate route",body:"ECZ GCE examination route for eligible candidates seeking the relevant subject certificates. The Grade 9 Junior Secondary Leaving and External examinations ceased after 2025 and are not current 2026 exams.",url:"https://www.exams-council.org.zm/gce/"}]}
+};
+Object.keys(P).forEach(function(slug){
+ var current=d[slug]||(d[slug]={});
+ current.exams=P[slug].exams;
+ current.examsDetail=P[slug].examsDetail;
+ current.examAuthorityBatch="Africa batch 02 — official authority links checked 30 December 2026";
+});
+window.CBE_NEXUS_AFRICA_EXAMS_BATCH_02=Object.keys(P);
+})();
