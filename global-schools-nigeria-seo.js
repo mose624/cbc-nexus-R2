@@ -14,7 +14,7 @@ Object.assign(data.nigeria,{
  instructionLanguages:"English is the main language of formal instruction in most Nigerian schools. National policy recognises the language of the immediate environment for early childhood and early primary learning, with transition arrangements to English; implementation depends on state, locality, available teachers and the school's approved programme. Confirm the actual language policy with the school and State Ministry of Education.",
  curriculumSources:[
   {name:"NERDC — Basic Education Curriculum",url:"https://www.nerdc.gov.ng/content_manager/curriculum.html",body:"Official Primary 1–3, Primary 4–6 and Junior Secondary School 1–3 curriculum materials."},
-  {name:"NERDC — e-Curriculum Portal",url:"https://www.nerdc.org.ng/CurriculumStructure.aspx",body:"Official curriculum structure and subject information for basic and senior secondary education."},
+  {name:"NERDC — e-Curriculum Portal",url:"https://nerdc.gov.ng/content_manager/new_senior_curriculum_home.html",body:"Official curriculum structure and subject information for basic and senior secondary education."},
   {name:"Federal Ministry of Education — Revised curriculum announcement",url:"https://fmino.gov.ng/fg-unveils-future-ready-curriculum-for-basic-senior-secondary-and-technical-education/",body:"Government announcement of the 2025 review of basic, senior-secondary and technical education curricula."},
   {name:"Federal Ministry of Education — Approved Operational Guidelines 2026",url:"https://education.gov.ng/wp-content/uploads/2026/11/FME-APPROVED-GUIDELINES.pdf",body:"Official 2026 operational guidelines covering education reform, national learning assessment, examination bodies, teacher registration and implementation guidance."},
   {name:"Universal Basic Education Commission (UBEC)",url:"https://ubec.gov.ng/",body:"Official UBE policy, programmes and state implementation information."}
@@ -26,13 +26,12 @@ Object.assign(data.nigeria,{
  revisedCurriculum2025_26:"The revised national curriculum commenced in the 2025/2026 academic year. The 2026 approved subject list specifies Primary 1–3: minimum 9 and maximum 10 subjects; Primary 4–6: 11–13 subjects; JSS 1–3: 12–14 subjects; Senior Secondary: 8–9 subjects. Nigerian History is compulsory from Primary 1 through junior secondary. At senior secondary, Citizenship and Heritage Studies combines Nigerian History, Civic Education and Social Studies. Students follow a balanced senior-secondary offer across Humanities, Sciences and Business, alongside a trade subject and compulsory general courses. For exact subject titles and approved lists, use the latest NERDC / Federal Ministry document.",
  seoTopics:["Nigeria education system","Nigeria national curriculum","NERDC curriculum Nigeria","revised Nigerian curriculum 2025","Nigeria 12-year basic education reform","Nigeria primary school curriculum","Nigeria junior secondary school curriculum","Nigeria senior secondary school curriculum","WAEC Nigeria WASSCE","NECO SSCE Nigeria","NECO BECE Nigeria","National Common Entrance Examination Nigeria","NABTEB examinations","Nigeria teacher registration TRCN","Universal Basic Education Commission UBEC","Nigeria school subjects Mathematics Biology Chemistry Physics"],
  sources:[
-  {label:"Federal Ministry of Education — mandate and reforms",url:"https://www.ministryedu.ng/about"},
+  {label:"Federal Ministry of Education — mandate and reforms",url:"https://education.gov.ng/about-us/"},
   {label:"NERDC — Basic Education Curriculum",url:"https://www.nerdc.gov.ng/content_manager/curriculum.html"},
-  {label:"NERDC — e-Curriculum Portal",url:"https://www.nerdc.org.ng/CurriculumStructure.aspx"},
+  {label:"NERDC — e-Curriculum Portal",url:"https://nerdc.gov.ng/content_manager/new_senior_curriculum_home.html"},
   {label:"Federal Ministry of Education — National Curriculum Review (2026)",url:"https://education.gov.ng/national-curriculum-review/"},
   {label:"Federal Ministry / NERDC — Approved subject offerings and 2026 operational guidelines",url:"https://education.gov.ng/wp-content/uploads/2026/11/FME-APPROVED-GUIDELINES.pdf"},
   {label:"Federal Ministry of Education — Revised curriculum announcement (2025)",url:"https://education.gov.ng/wp-content/uploads/2025/09/FG-OVERHAULS-CURRICULUM.pdf"},
-  {label:"Federal Ministry of Education — Approved Operational Guidelines 2026",url:"https://education.gov.ng/wp-content/uploads/2026/11/FME-APPROVED-GUIDELINES.pdf"},
   {label:"NECO — Examinations",url:"https://neco.gov.ng/"},
   {label:"WAEC Nigeria",url:"https://www.waecnigeria.org/"},
   {label:"Universal Basic Education Commission",url:"https://ubec.gov.ng/"},
