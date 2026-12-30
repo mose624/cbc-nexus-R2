@@ -3513,7 +3513,14 @@ async function serveStatic(req,res,url){
       const faqContent=profileFaqs.length?"<h3>Frequently asked questions about education in "+escapeHtml(country.name)+"</h3>"+profileFaqs.map(item=>"<h4>"+escapeHtml(item.question)+"</h4><p>"+escapeHtml(item.answer)+"</p>").join(""):"";
       const countryIntroHtml=String(countryProfile.seoIntro||"").trim()? "<p>"+escapeHtml(countryProfile.seoIntro)+"</p>":"<p>Explore "+escapeHtml(country.name)+" education information for learners, parents, teachers and schools. This country guide brings together the curriculum and school-stage information currently held in the CBE Nexus country profile. Confirm current syllabuses, grade structures, admissions, registration rules and examination timetables with the responsible national or regional authority.</p>";
       const sourceRows=Array.isArray(countryProfile.officialSources)?countryProfile.officialSources:(Array.isArray(countryProfile.sources)?countryProfile.sources:[]);
-      const officialSourceRows=sourceRows.filter(item=>item&&typeof (item.name||item.label)==="string"&&typeof item.url==="string"&&/^https?:\\/\\//i.test(item.url));
+      const seenOfficialSourceUrls=new Set();
+      const officialSourceRows=sourceRows.filter(item=>{
+        if(!item||typeof (item.name||item.label)!=="string"||typeof item.url!=="string"||!/^https?:\\/\\//i.test(item.url))return false;
+        const normalizedUrl=item.url.trim().replace(/\\/$/,"").toLowerCase();
+        if(seenOfficialSourceUrls.has(normalizedUrl))return false;
+        seenOfficialSourceUrls.add(normalizedUrl);
+        return true;
+      });
       const sourceReviewNote=countryProfile.verifiedAt
         ?"The country profile records a source review date of "+escapeHtml(countryProfile.verifiedAt)+". Check each source directly for the latest policy, curriculum and examination notices."
         :"These education and examination references are provided for further verification. Check each source directly for the latest policy, curriculum and examination notices.";
