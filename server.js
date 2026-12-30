@@ -44,7 +44,7 @@ async function getCountrySeoProfiles(){
       // enrichment script, including standalone SEO and profile-refresh bundles.
       // The older filename allowlist silently skipped newer country updates on
       // server-rendered pages, causing crawler/browser profile mismatches.
-      const profileFiles=[...new Set(scriptPaths.filter(name=>/^global-schools-[a-z0-9-]+\\.js$/i.test(name)))];
+      const profileFiles=[...new Set(scriptPaths.filter(name=>/^global-schools-[a-z0-9-]+\.js$/i.test(name)))];
       const profiles={};
       for(const filename of profileFiles){
         try{
