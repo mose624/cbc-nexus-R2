@@ -391,6 +391,11 @@ function renderCountry(){
  text($("countryAuthority"),d.authority||"Not yet curated. The responsible national or subnational education authority must be identified and linked before this field is marked verified.");
  text($("countryCurriculum"),d.curriculum||"Not yet verified for this country. The curriculum name, responsible authority, grade coverage and approved international programmes need country-specific sources.");
  linkList("curriculumLinks",d.curriculumSources,null);
+ // Country-specific official references: prefer explicitly curated official sources, then curriculum, examination and supporting country sources.
+ const officialReferenceCandidates=[...(Array.isArray(d.officialSources)?d.officialSources:[]),...(Array.isArray(d.curriculumSources)?d.curriculumSources:[]),...(Array.isArray(d.exams)?d.exams:[]),...(Array.isArray(d.sources)?d.sources:[])];
+ const officialReferenceSeen=new Set();
+ const officialReferenceItems=officialReferenceCandidates.filter(item=>{if(!item||!item.url||!item.name)return false;const key=String(item.url).trim().toLowerCase();if(!key||officialReferenceSeen.has(key))return false;officialReferenceSeen.add(key);return true;});
+ linkList("officialReferenceLinks",officialReferenceItems,"officialReferenceEmpty","No country-specific official reference links have been verified for this profile yet. See the UNESCO-IBE and UNESCO country-profile directories above as interim research starting points.");
  linkList("examLinks",d.exams,"examEmpty","The supplied country examination list does not include this country.");
  text($("countryTerms"),d.termCalendar||"Not yet verified for this country. No start dates, closing dates or academic-year dates are supplied until a current official calendar is located.");
  text($("countryQualifications"),d.qualificationRequirements||"Not yet verified for this country. Confirm the minimum academic qualification, teacher-training award, registration/licence, subject grades, language rules and work authorisation with the relevant regulator and employer.");
