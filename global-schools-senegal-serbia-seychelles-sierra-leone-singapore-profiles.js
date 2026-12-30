@@ -37,4 +37,61 @@ Object.assign(d["senegal"],{
  curriculumSource:"https://www.education.sn/ ; https://orientation.education.sn/SousRubrique/8",
  curriculumExamination:"CFEE at end of elementary; BFEM at end of moyen; Baccalauréat at end of lycée. Decree 2026-1112 abolishes separate concours d'entrée en Sixième.",
  curriculumAuditStatus:"official-6-4-3-structure-and-compulsory-ages-6-16-verified; decree-2026-1112-cfee-and-abolition-of-sixieme-entrance-competition-verified; national-curriculum-revision-ongoing; 2027-baccalaureate-reform-not-yet-finalised"
-});})();
+});
+Object.assign(d["serbia"],{
+ countryName:"Serbia",
+ system:"Serbia has eight years of compulsory primary education followed by non-compulsory secondary education. Primary is divided into Grades 1–4 and Grades 5–8. Secondary schools include gymnasiums, vocational schools, art schools and mixed schools, with programmes commonly lasting three or four years.",
+ educationStages:"Preschool includes a compulsory preparatory programme; Primary: eight years, Grades 1–8, in two cycles (1–4 and 5–8); Secondary: three- or four-year gymnasium, vocational, art or mixed-school programmes; Higher education follows secondary completion.",
+ curriculumFramework:"The national curriculum uses national standards and subject programmes. Grades 1–4 are mainly class-based; Grades 5–8 use subject-based teaching. Secondary pathways differ by school and programme. Serbian is the principal instructional language; recognised national-minority language provision is available in relevant schools and localities.",
+ assessmentFramework:"At the end of Grade 8, pupils take the national završni ispit (mala matura): Serbian or mother tongue, Mathematics and a combined test covering selected natural and social sciences. Results and school achievement contribute to secondary admission. Specialised gymnasiums and art schools may require additional entrance tests. Secondary final examinations depend on programme; state-matura reform must not be presented as fully implemented uniformly nationwide.",
+ instructionLanguages:"Serbian in Cyrillic is the principal language. Recognised minority-language provision includes Hungarian, Bosnian, Slovak, Croatian, Romanian, Rusyn, Albanian and others in authorised schools and localities.",
+ subjects:["Serbian language and literature","Mathematics","Nature and society / Science","History","Geography","Biology","Physics","Chemistry","Informatics and computing","Foreign languages","Arts","Music","Physical education","Technical education and technology"],
+ qualifications:"Primary-school completion and Grade 8 završni ispit; secondary certificates and programme-specific final examinations; vocational qualifications; higher-education awards.",
+ curriculumAuthority:"Ministry of Education of the Republic of Serbia; Institute for the Improvement of Education and Upbringing; Institute for Education Quality and Evaluation",
+ curriculumDescription:"Eight-year compulsory primary education (Grades 1–8) in two cycles, followed by three- or four-year secondary programmes including gymnasium, vocational, art and mixed schools.",
+ curriculumLanguages:"Serbian (Cyrillic); recognised national-minority languages in authorised schools and localities.",
+ curriculumSource:"https://www.srbija.gov.rs/tekst/en/129719/primary-education.php ; https://www.srbija.gov.rs/tekst/en/129769/secondary-education.php ; https://prosveta.gov.rs/wp-content/uploads/2026/05/Strucno-uputstvo-za-zavrsni-ispit-skolske_2025_2026.pdf",
+ curriculumExamination:"National završni ispit / mala matura at the end of Grade 8: Serbian or mother tongue, Mathematics and a combined test. Secondary examination arrangements depend on programme and current Ministry implementation.",
+ curriculumAuditStatus:"official-eight-year-primary-and-two-cycle-structure-verified; 2025-2026-grade-eight-final-exam-instructions-verified; state-matura-reform-not-misrepresented-as-universally-implemented",
+ seoHeading:"Serbia education system, school curriculum and examinations",
+ seoTitle:"Serbia Education System, Curriculum and Grade 8 Final Exam | CBE Nexus",
+ seoDescription:"Explore Serbia's primary education, secondary school pathways, national curriculum, Grade 8 final examination and official education references.",
+ seoIntro:"Serbia provides eight years of compulsory primary education followed by general, vocational, art and mixed secondary pathways. This guide distinguishes the national Grade 8 final examination from secondary matura arrangements.",
+ seoTopics:["Serbia education system","Serbia national curriculum","Grades 1–8","završni ispit","mala matura","gymnasium","vocational education"],
+ seoFaqs:[
+  {question:"How many years is primary education in Serbia?",answer:"Eight years, divided into Grades 1–4 and Grades 5–8."},
+  {question:"What examination is taken at the end of Grade 8?",answer:"The national završni ispit (mala matura), with Serbian or mother tongue, Mathematics and a combined subject test."},
+  {question:"Is secondary education compulsory in Serbia?",answer:"No. Primary education is compulsory; public secondary education is generally free but not compulsory."},
+  {question:"Is a uniform state matura already used by every secondary school?",answer:"Secondary final examinations depend on programme and current implementation. Check current Ministry instructions before assuming a uniform state matura is fully implemented."}
+ ],
+ sources:["https://www.srbija.gov.rs/tekst/en/129719/primary-education.php","https://www.srbija.gov.rs/tekst/en/129769/secondary-education.php","https://prosveta.gov.rs/wp-content/uploads/2026/05/Strucno-uputstvo-za-zavrsni-ispit-skolske_2025_2026.pdf","https://www.obrazovanje.rs/en/education-system/primary-education/final-exam"]
+});
+Object.assign(d["seychelles"],{
+ countryName:"Seychelles",
+ system:"Seychelles provides early childhood, primary, secondary, post-secondary and tertiary education. The established structure includes Primary 1–6 and Secondary 1–5. A phased K–12 secondary reform began in January 2026 at Praslin and La Digue, with Lower Secondary (S1–S2), Middle Secondary (S3–S4) and Upper Secondary (S5–S6); expansion to Mahé is planned from January 2027 subject to evaluation.",
+ educationStages:"Early childhood: crèche and early learning; Primary: Primary 1–6; established secondary structure: Secondary 1–5; 2026 reform pilot at Praslin and La Digue: Lower Secondary S1–S2, Middle Secondary S3–S4 and Upper Secondary S5–S6. Wider rollout to Mahé is planned from January 2027 subject to review. Confirm each school's cohort arrangements during the transition.",
+ curriculumFramework:"The Ministry's national curriculum resources include English, French, Kreol, Mathematics, Science, Geography, Social Studies, ICT, Health and Physical Education, and Personal, Social and Citizenship Education. The Curriculum, Pedagogy and Assessment Division oversees curriculum development, pedagogical support and assessment. The reform aims to strengthen differentiated academic, technical and vocational pathways.",
+ assessmentFramework:"The Ministry's Assessment Section coordinates school-based and national assessment. Published documentation identifies key-stage assessment points including Primary 4, Primary 6, Secondary 3 and Secondary 5. Cambridge IGCSE subjects are also followed in state and private schools, and DELF Scolaire B1 has been coordinated for French learners at the end of S5. Verify the applicable assessment stage with the school during the phased reform.",
+ instructionLanguages:"Seychellois Creole (Kreol), English and French are used in the education system. The Ministry publishes curriculum materials in all three; subject-language arrangements depend on programme and school.",
+ subjects:["English","French","Kreol","Mathematics","Science","Geography","Social Studies","Information and Communications Technology","Health and Physical Education","Personal, Social and Citizenship Education","Agriculture and Fisheries","Technical and vocational pathway subjects"],
+ qualifications:"National key-stage assessments; Cambridge IGCSE subjects where offered; DELF Scolaire B1 for eligible French-language learners; Seychelles Qualifications Framework awards and post-secondary technical, vocational and academic qualifications.",
+ curriculumAuthority:"Ministry of Education and Human Resource Development; Curriculum, Pedagogy and Assessment Division; Assessment Section; Seychelles Qualifications Authority",
+ curriculumDescription:"Established structure: Primary 1–6 and Secondary 1–5. A phased K–12 secondary reform began in January 2026 at Praslin and La Digue with Lower (S1–S2), Middle (S3–S4) and Upper (S5–S6) divisions; planned Mahé expansion is from January 2027 subject to review.",
+ curriculumLanguages:"Seychellois Creole (Kreol), English and French; subject-language arrangements depend on curriculum and school.",
+ curriculumSource:"https://edu.gov.sc/curriculum/ ; https://edu.gov.sc/curriculum-pedagogy-and-assessment-division/ ; https://www.finance.gov.sc/wp-content/uploads/2025/10/VNR_SEYCHELLES_2025-1.pdf",
+ curriculumExamination:"Ministry-coordinated key-stage assessments including published assessment points at Primary 4, Primary 6, Secondary 3 and Secondary 5; Cambridge IGCSE subjects and DELF Scolaire B1 are available through relevant school pathways. Verify cohort arrangements during the 2026–2027 K–12 transition.",
+ curriculumAuditStatus:"official-national-curriculum-and-assessment-division-verified; 2026-praslin-la-digue-k12-pilot-and-planned-2027-mahe-expansion-qualified; key-stage-assessment-and-igcse-delf-pathways-qualified",
+ seoHeading:"Seychelles education system, national curriculum and school assessments",
+ seoTitle:"Seychelles Education System, Curriculum and School Assessments | CBE Nexus",
+ seoDescription:"Explore Seychelles primary and secondary school stages, national curriculum subjects, key-stage assessments, IGCSE pathways and phased K–12 reform.",
+ seoIntro:"Seychelles is implementing a phased secondary-school reform. This guide separates the established Primary 1–6 and Secondary 1–5 structure from the K–12 pilot introduced at Praslin and La Digue in January 2026.",
+ seoTopics:["Seychelles education system","Seychelles national curriculum","Primary 1–6","Secondary 1–5","K–12 reform","national assessments","Cambridge IGCSE"],
+ seoFaqs:[
+  {question:"What is the established school structure in Seychelles?",answer:"The established structure includes Primary 1–6 followed by Secondary 1–5, alongside early childhood and post-secondary pathways."},
+  {question:"Has Seychelles introduced a K–12 secondary structure?",answer:"A phased reform began in January 2026 at Praslin and La Digue, with Lower S1–S2, Middle S3–S4 and Upper S5–S6 divisions. Wider rollout to Mahé is planned from January 2027 subject to evaluation."},
+  {question:"Which subjects are included in the national curriculum?",answer:"Ministry resources include English, French, Kreol, Mathematics, Science, Geography, Social Studies, ICT, Health and Physical Education, and other learning areas."},
+  {question:"Which examinations are used in Seychelles schools?",answer:"The Ministry coordinates national key-stage assessments. Cambridge IGCSE subjects and DELF Scolaire B1 are also available through relevant school pathways; the applicable route depends on the learner's cohort and school."}
+ ],
+ sources:["https://edu.gov.sc/curriculum/","https://edu.gov.sc/curriculum-pedagogy-and-assessment-division/","https://www.finance.gov.sc/wp-content/uploads/2025/10/VNR_SEYCHELLES_2025-1.pdf","https://statehouse.gov.sc/news/7336/ministry-of-education-today-launches-five-year-strategic-plan-and-revised-open-and-distance-learning-policy-for-a-stronger-education-system"]
+});
+})();
