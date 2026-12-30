@@ -22,12 +22,12 @@ async function getGlobalCountryRegistry(){
           const rows=source.slice(start+'const rows="'.length,end).split("\\n");
           for(const line of rows){
             const [name,code,slug]=line.split("|");
-            if(name&&code&&slug&&!registry.has(slug))registry.set(slug,{name,code,slug,url:"/global-schools/"+slug});
+            if(name&&code&&slug&&!registry.has(slug))registry.set(slug,{name,code,slug,url:"/global-schools/"+slug,...(slug==="antarctica"?{flag:"❄️",specialRegion:true}:{})});
           }
           if(!registry.has("kosovo"))registry.set("kosovo",{name:"Kosovo",code:"XK",slug:"kosovo",url:"/global-schools/kosovo"});
         }
       }catch(error){console.warn("Fallback country registry could not be loaded:",error.message||error);}
-      return [...registry.values()].sort((a,b)=>String(a.name||"").localeCompare(String(b.name||""),undefined,{sensitivity:"base"}));
+      return [...registry.values()].sort((a,b)=>(a&&a.specialRegion?-1:0)-(b&&b.specialRegion?-1:0)||String(a.name||"").localeCompare(String(b.name||""),undefined,{sensitivity:"base"}));
     })().catch(error=>{globalCountryRegistryPromise=null;throw error;});
   }
   return globalCountryRegistryPromise;
@@ -3422,6 +3422,24 @@ async function serveStatic(req,res,url){
     let html=await fs.readFile(path.join(ROOT,"global-schools.html"),"utf8");
     const canonical=seo.base(req)+(country?country.url:"/global-schools");
     const countryProfile=country?{...(globalSchools.countryData&&globalSchools.countryData[country.slug]||{}),...(await getCountrySeoProfiles())[country.slug]||{}}:{};
+    if(country&&country.slug==="antarctica"){
+      Object.assign(countryProfile,{
+        seoTitle:"Antarctica Education & Research Resources | CBE Nexus",
+        seoDescription:"Explore Antarctic research, environmental science, polar education and the Antarctic Treaty System. Antarctica is a continent, not a sovereign country.",
+        seoHeading:"Antarctica: education, scientific research and the Antarctic Treaty System",
+        seoIntro:"Antarctica is a continent governed through the Antarctic Treaty System, not a sovereign country with a national education ministry or school curriculum. This special-region guide connects learners and educators to authoritative information about polar science, environmental protection, research stations and international cooperation.",
+        curriculum:"There is no single national school curriculum or national education authority for Antarctica. Education and training for people working on the continent are organised through their home-country institutions, research programmes and specialist scientific organisations.",
+        system:"Antarctica has no permanent resident population or sovereign national government. Scientific stations are operated by national Antarctic programmes under the framework of the Antarctic Treaty System.",
+        authority:"No national education ministry. Regional governance is addressed through the Antarctic Treaty System and its Secretariat.",
+        instructionLanguages:"Varies by national research programme and station; English is widely used for international scientific cooperation.",
+        officialSources:[
+          {name:"Secretariat of the Antarctic Treaty — The Antarctic Treaty",url:"https://www.ats.aq/e/antarctictreaty.html"},
+          {name:"Australian Antarctic Program — Who owns Antarctica?",url:"https://www.antarctica.gov.au/about-antarctica/people-in-antarctica/who-owns-antarctica/"},
+          {name:"Scientific Committee on Antarctic Research (SCAR)",url:"https://scar.org/"},
+          {name:"Council of Managers of National Antarctic Programs (COMNAP)",url:"https://www.comnap.aq/"}
+        ]
+      });
+    }
     const indexNames=country&&Array.isArray(countryExamSeoIndex[country.slug])?countryExamSeoIndex[country.slug]:[];
     const examDetails=Array.isArray(countryProfile.exams)?countryProfile.exams.filter(item=>item&&typeof item==="object"):[];
     const curatedNames=examDetails.map(item=>item.name).filter(Boolean);
