@@ -26,14 +26,6 @@ function renderCountries(filter){
  const q=String(filter||"").trim().toLowerCase();
  const matches=countries.filter(c=>!q||c.name.toLowerCase().includes(q)||c.slug.includes(q)||c.code.toLowerCase()===q);
  text($("countryCount"),matches.filter(c=>!c.specialRegion).length+" countries + "+matches.filter(c=>c.specialRegion).length+" special regions shown · "+countries.length+" destination routes");
- // Snapshot counts are sourced from the public vacancy indexes checked 27 Oct 2026.
- // They are labelled as directory snapshots, not guaranteed open jobs; the employer advert is authoritative.
- const taaCounts={
-  "egypt":30,"poland":25,"indonesia":24,"japan":21,"malaysia":21,"germany":17,"china":13,"kenya":13,"kuwait":12,"romania":12,"spain":12,"hong-kong":9,"italy":8,"pakistan":8,"saudi-arabia":7,"thailand":7,"bahrain":5,"bangladesh":5,"vietnam":4,"gibraltar":3,"jersey":3,"morocco":3,"sri-lanka":3,"cayman-islands":2,"czechia":2,"hungary":2,"iraq":2,"israel":2,"jordan":2,"south-korea":2,"ukraine":2,"bermuda":1,"malawi":1,"singapore":1,"sweden":1,"switzerland":1,"taiwan":1,"united-arab-emirates":1
- };
- const skolberaCounts={
-  "brazil":418,"united-arab-emirates":411,"thailand":331,"malaysia":266,"vietnam":210,"germany":184,"philippines":101,"italy":79,"spain":69,"portugal":60,"switzerland":57,"kazakhstan":54,"france":47,"netherlands":45,"cambodia":44,"belgium":37,"cyprus":37,"czechia":37,"ecuador":32,"romania":30,"hungary":30,"latvia":28,"mauritius":26,"turkiye":26,"greece":25,"nepal":23,"argentina":22,"azerbaijan":22,"lithuania":21,"uzbekistan":18,"austria":17,"chile":17,"serbia":17,"norway":15,"armenia":15,"senegal":15,"slovakia":11,"denmark":10,"estonia":10,"croatia":10,"kyrgyzstan":10,"sweden":9,"ireland":9,"laos":9,"luxembourg":8,"gabon":8,"bulgaria":7,"cote-divoire":6,"slovenia":6,"namibia":5,"rwanda":5,"uruguay":5,"paraguay":4,"finland":4,"seychelles":3,"bermuda":2,"bosnia-and-herzegovina":2,"brunei":1,"malta":1
- };
  matches.forEach(c=>{
   const card=node("div","gs-country");
   card.setAttribute("role","link");card.setAttribute("tabindex","0");card.setAttribute("aria-label",c.specialRegion?"Open the "+c.name+" special-region education and research guide":"Open the "+c.name+" country dashboard");card.title=c.specialRegion?"Open "+c.name+" special-region guide":"Open "+c.name+" country dashboard";
@@ -45,12 +37,9 @@ function renderCountries(filter){
   const body=node("span","gs-country-body");
   const nameLink=node("a","gs-country-name");nameLink.href=c.url;nameLink.style.color="inherit";nameLink.style.textDecoration="none";nameLink.setAttribute("aria-label","Open "+c.name+" country dashboard");
   const name=node("strong");name.textContent=c.name;nameLink.append(name);
-  const small=node("small");small.textContent=c.specialRegion?"Special region · no sovereign national education ministry or national school curriculum":"Vacancy indexes checked 27 Oct 2026 · verify each employer advert";
+  const small=node("small");small.textContent=c.specialRegion?"Special region · no sovereign national education ministry or national school curriculum":"Teaching vacancy links are search starting points; confirm current openings with employers.";
   const snapshot=node("small","gs-vacancy-snapshot");
-  const counts=[];
-  if(taaCounts[c.slug])counts.push("Teach Abroad Agencies: "+taaCounts[c.slug]);
-  if(skolberaCounts[c.slug])counts.push("Skolbera: "+skolberaCounts[c.slug]);
-  snapshot.textContent=counts.length?counts.join(" · ")+" listed":"Open vacancy searches below";
+  snapshot.textContent="Listings change frequently; use the live vacancy search links and verify each advert.";
   const links=node("span","gs-country-vacancy-sources");
   const qCountry=encodeURIComponent(c.name);
   const sourceLinks=[
