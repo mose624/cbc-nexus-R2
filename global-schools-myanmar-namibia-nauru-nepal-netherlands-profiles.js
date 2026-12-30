@@ -43,4 +43,47 @@ sources:[
 curriculumAuditStatus:"four-school-phases-corrected-from-ministry-emis-statistics; 2026-nied-senior-primary-textbook-catalogue-added; 2026-school-standards-framework-distinguished-from-curriculum; 2029-nsscas-review-labelled-future"
 });
 }
+
+const nr=d.nauru;
+if(nr){
+Object.assign(nr,{
+system:"Nauru's school pathway is commonly described as six years of primary education (Years 1–6), three years of middle/lower-secondary education (Years 7–9) and three years of upper-secondary education (Years 10–12). The 2019 mini-census education-system classification records this 6+3+3 structure. It is a useful structural reference, but should not be treated as a current year-by-year curriculum or examination specification.",
+educationStages:"Early childhood education (playschool, pre-school and preparatory school); primary (Years 1–6); middle/lower secondary (Years 7–9); upper secondary (Years 10–12). Post-secondary opportunities include technical and vocational training and regional tertiary pathways.",
+instructionLanguages:"English is used as the formal language of instruction in the national system; Nauruan is the national language and may support explanation and learning. Confirm the language policy for the individual school and programme.",
+curriculumFramework:"The Department of Education is the national authority responsible for education and training. UNESCO-UNEVOC's country profile describes Nauru's Education and Training Reform Package, including a Nauruan-based curriculum with life skills, culture and language, TVET, English, mathematics, science and social sciences. The public Department page sets out access, equity, literacy and numeracy priorities but does not publish a complete current subject-by-year syllabus; learners and teachers should confirm current curriculum documents with the Department.",
+exams:[{name:"School and secondary assessment arrangements",authority:"Department of Education, Government of Nauru",url:"https://www.nauru.gov.nr/government/departments/department-of-education"}],
+postSecondary:"Nauru's post-secondary pathways include TVET and regional tertiary options, including the University of the South Pacific. Availability and entry requirements vary by programme; check the provider and current scholarship notices.",
+sources:[
+{name:"Government of Nauru — Department of Education: mission, responsibilities and national education priorities",url:"https://www.nauru.gov.nr/government/departments/department-of-education"},
+{name:"Asian Development Bank / Pacific Community — Education and Economic Activity in Nauru (2019 mini-census analysis), system structure Years 1–12",url:"https://spccfpstore1.blob.core.windows.net/digitallibrary-docs/files/a5/a5354ee793c6ba83271fd471aab2848a.pdf"},
+{name:"UNESCO-UNEVOC — Nauru TVET country profile and education/training reform context",url:"https://connect.unevoc.unesco.org/home/Dynamic%2BTVET%2BCountry%2BProfiles/country%3DNRU?section=section-2-2"},
+{name:"Nauru Education Act 2011 — statutory education framework",url:"https://media.unesco.org/sites/default/files/webform/r2e002/a868721af1f953fbd0344fef4946e96165f7705e.pdf"}
+],
+curriculumAuditStatus:"6-plus-3-plus-3-school-structure-supported-by-2019-mini-census-analysis; current-subject-sequence-and-exam-qualification-details-not-asserted-without-current-departmental-document"
+});
+}
+const np=d.nepal;
+if(np){
+Object.assign(np,{
+system:"Nepal's established National Curriculum Framework for School Education 2076 (2019) defines basic education as Grades 1–8 and secondary education as Grades 9–12, with early childhood development and education before Grade 1. The Curriculum Development Centre develops the national curriculum; local governments have important responsibilities for basic-level school management and examinations. Grade 10 SEE and Grade 12 examinations are national-level milestones, while basic-level examination arrangements include local-government responsibilities.",
+educationStages:"Early Childhood Development and Education; basic education (Grades 1–8); secondary education (Grades 9–12). Secondary education includes general, technical/vocational and traditional streams. Check the current CDC curriculum and the relevant local authority for grade-specific subject and assessment requirements.",
+instructionLanguages:"Nepali is widely used in school instruction, while Nepal's constitutional and education framework recognises mother-tongue and multilingual education. The medium of instruction and availability of local-language materials vary by province, municipality and school.",
+curriculumFramework:"The National Curriculum Framework for School Education 2076 (2019; second edition 2079) remains the published framework referenced by the CDC's official guidance listings. In 2026 the CDC invited public feedback on a review, and a task force's revised framework draft was reported as submitted to the National Curriculum Development and Evaluation Council on 29 December 2026. That draft is not yet an approved, nationwide replacement. Do not treat proposed changes—including the proposed revised basic-level structure—as already in force unless the Ministry formally approves and publishes them.",
+reform2026:"The CDC's 2026 review process sought public feedback on the 2076 framework. A report dated 29 December 2026 says the task force submitted a revised draft to the National Curriculum Development and Evaluation Council. The draft proposes changes to learning areas, practical and vocational skills, multilingual learning, digital literacy and responsible AI use. These are draft proposals pending formal approval, not confirmed current curriculum requirements.",
+exams:[
+{name:"Secondary Education Examination (SEE), Grade 10",authority:"National Examination Board (NEB)",url:"https://neb.gov.np/"},
+{name:"Grade 12 national examination",authority:"National Examination Board (NEB)",url:"https://neb.gov.np/"},
+{name:"Basic Level Examination (BLE), including Grade 8",authority:"Relevant local government, with national guidance and standardisation support",url:"https://neb.gov.np/"}
+],
+assessment:"The NEB's Grade 8 assessment framework describes the two-level school system, Grade 1–8 basic education and Grade 9–12 secondary education, and the role of local governments in basic-level examinations. Specific BLE arrangements and schedules should be confirmed with the municipality or rural municipality.",
+sources:[
+{name:"Curriculum Development Centre — official guidelines, including National Curriculum Framework 2076 (second edition 2079) and 2083 assessment guidance",url:"https://moecdc.gov.np/category/guidelines/?page=1"},
+{name:"National Examination Board — Grade 8 assessment framework and responsibilities for school examinations",url:"https://neb.gov.np/download-notice-file/Notices-202610011501406408.pdf"},
+{name:"Ministry of Education, Science and Technology — official portal",url:"https://moest.gov.np/"},
+{name:"National Examination Board — official portal for SEE and Grade 12 notices",url:"https://neb.gov.np/"},
+{name:"Curriculum Development Centre — official portal",url:"https://moecdc.gov.np/"}
+],
+curriculumAuditStatus:"established-2076-framework-and-current-cdc-guidance-retained; 2026-review-and-29-december-draft-clearly-labelled-pending-approval; grade-8-exam-role-and-local-government-responsibility-qualified"
+});
+}
 window.CBE_NEXUS_PROFILE_BATCH_MYANMAR_NETHERLANDS=Object.keys(P);})();
