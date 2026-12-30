@@ -60,7 +60,7 @@ function renderCountries(filter){
    {label:"ISS",url:"https://www.iss.edu/for-individuals/find-a-job/current-openings/"}
   ];
   if(!c.specialRegion)sourceLinks.forEach(source=>{const a=node("a");a.href=safeUrl(source.url);a.textContent=source.label;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label","Search "+c.name+" teaching vacancies on "+source.label);links.appendChild(a);});
-  const openProfile=node("a","gs-country-open-profile");openProfile.href=c.url;openProfile.textContent="Open country page →";openProfile.setAttribute("aria-label","Open "+c.name+" dedicated education page");if(c.specialRegion){snapshot.textContent="Antarctic Treaty System · scientific research · environmental protection";}body.append(nameLink,small,...(c.specialRegion?[]:[snapshot]),openProfile,...(c.specialRegion?[]:[links]));card.append(flag,ordinal,body);grid.appendChild(card);
+  const openProfile=node("a","gs-country-open-profile");openProfile.href=c.url;openProfile.textContent=c.specialRegion?"Open special-region guide →":"Open country page →";openProfile.setAttribute("aria-label","Open "+c.name+" dedicated education page");if(c.specialRegion){snapshot.textContent="Antarctic Treaty System · scientific research · environmental protection";}body.append(nameLink,small,...(c.specialRegion?[]:[snapshot]),openProfile,...(c.specialRegion?[]:[links]));card.append(flag,ordinal,body);grid.appendChild(card);
  });
  if(!matches.length){const p=node("p","gs-empty");p.textContent="No matching country found. Try another spelling.";grid.appendChild(p);}
 }
