@@ -77,3 +77,5 @@ Disallow: /upload.html
 Disallow: /backend-data/
 
 Sitemap: https://cbenexus.com/sitemap.xml
+Sitemap: https://cbenexus.com/sitemap-index.xml
+Sitemap: https://cbenexus.com/sitemap-notes.xml
