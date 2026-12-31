@@ -2295,7 +2295,7 @@ async function handleApi(req,res,url){
       let lastError=null;
       for(let attempt=0;attempt<3;attempt++){
         try{
-          let query=supabase.from("resources").select("*").eq("status","approved").order("created_at",{ascending:false});
+          let query=supabase.from("resources").select("*").in("status",["approved","published","active","live","available"]).order("created_at",{ascending:false});
           if(requestedInternational)query=query.eq("grade",requestedInternational);
           else query=query.not("grade","in","(IGCSE,IB,O Level,A Level,Pearson)");
           const {data,error}=await query;
@@ -2320,6 +2320,7 @@ async function handleApi(req,res,url){
       return true;
     }
     let local=await readJsonStore("resources.json");
+    local=local.filter(r=>["approved","published","active","live","available"].includes(String(r.status||"approved").trim().toLowerCase()));
     if(requestedInternational)local=local.filter(r=>String(r.grade||"").trim()===requestedInternational);
     else local=local.filter(r=>!internationalCurricula.includes(String(r.grade||"").trim()));
     sendJson(res,200,{ok:true,resources:local,curriculum,storage:"local"});
@@ -3633,6 +3634,7 @@ if((isSecondaryDomain||isWwwPrimaryDomain)&&(req.method==="GET"||req.method==="H
   res.end();
   return;
 }
+if(req.method==="GET"||req.method==="HEAD"){const resourcePath=url.pathname.match(/^\/resource\/([A-Za-z0-9_-]{1,160})\/?$/);if(resourcePath){const params=new URLSearchParams(url.searchParams);params.set("resource",resourcePath[1]);res.writeHead(301,{"Location":"/resource-category.html?"+params.toString(),"Cache-Control":"public, max-age=3600"});res.end();return;}}
 if(url.pathname==="/kenya-universities-colleges.html"&&(req.method==="GET"||req.method==="HEAD")){
   res.writeHead(301,{"Location":"/university-resources.html"+url.search,"Cache-Control":"public, max-age=3600"});
   res.end();

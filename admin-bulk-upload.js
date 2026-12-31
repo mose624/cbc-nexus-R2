@@ -80,7 +80,7 @@
     const resourceResponse=await fetch("/api/resources",{
       method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({
-        id:resourceId,role:"admin",title,grade:ctx.grade,curriculum:ctx.curriculum,subject,type:ctx.type,
+        id:resourceId,role:"admin",title,grade:ctx.grade,curriculum:ctx.curriculum,country:ctx.country,subject,type:ctx.type,
         description,notes:ctx.notes,price:ctx.price,discount:ctx.discount,term:ctx.term,
         isFreeSample:ctx.freeSample,popularity:1,fileName:file.name,
         r2Key:uploadData.r2Key||uploadData.key,previewKey:uploadData.previewKey||""
@@ -88,7 +88,7 @@
     });
     const resourceData=await resourceResponse.json().catch(()=>({}));
     if(!resourceResponse.ok||!resourceData.ok)throw new Error(resourceData.error||"File uploaded but resource details could not be saved. Check storage before retrying.");
-    const saved=resourceData.saved||{...(resourceData.resource||{}),id:resourceId,title,grade:ctx.grade,subject,type,description,price:ctx.price,discount:ctx.discount,term:ctx.term,isFreeSample:ctx.freeSample,fileName:file.name,r2Key:uploadData.r2Key||uploadData.key,fileSize:file.size};
+    const saved=resourceData.saved||{...(resourceData.resource||{}),id:resourceId,title,grade:ctx.grade,country:ctx.country,subject,type,description,price:ctx.price,discount:ctx.discount,term:ctx.term,isFreeSample:ctx.freeSample,fileName:file.name,r2Key:uploadData.r2Key||uploadData.key,fileSize:file.size};
     try{const list=JSON.parse(localStorage.getItem("cbeResources")||"[]");localStorage.setItem("cbeResources",JSON.stringify([...list.filter(r=>String(r.id)!==String(saved.id)),saved]));}catch{}
     return {file:file.name,subject,status:"success",title};
   }
@@ -97,11 +97,12 @@
     if(files.length<=1)return originalSubmit.call(window,event);
     event.preventDefault();
     const curriculum=q("adminCurriculumInput")?.value||"CBC/CBE";
+    const country=String(q("adminCountryInput")?.value||"").trim();
     let grade=q("adminGradeInput")?.value||"";
     if(["IGCSE","Cambridge International","IB","O Level","A Level","Pearson"].includes(curriculum))grade=curriculum;
     const title=q("titleInput")?.value.trim()||"";
     const ctx={
-      curriculum,grade,subject:q("adminSubjectInput")?.value||"",type:q("adminTypeInput")?.value||"",
+      curriculum,country,grade,subject:q("adminSubjectInput")?.value||"",type:q("adminTypeInput")?.value||"",
       description:q("descriptionInput")?.value.trim()||"",
       notes:q("notesContentInput")?.value.trim()||"",
       price:Number(q("priceInput")?.value||0),discount:Number(q("discountInput")?.value||0),

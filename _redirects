@@ -1,3 +1,5 @@
 # Consolidate the duplicate homepage URL under the root canonical URL
 /index.html / 301
 /index / 301
+# Route legacy resource detail URLs to the exact item in the resource viewer
+/resource/* /resource-category.html?resource=:splat 301
