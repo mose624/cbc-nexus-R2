@@ -1,5 +1,95 @@
 [
   {
+    "slug": "how-to-set-goals-for-2027",
+    "title": "How to Set Goals for 2027: Step-by-Step Guide",
+    "category": "Health & Wellbeing",
+    "excerpt": "Learn how to set goals for 2027 with a practical step-by-step process, SMART goal examples, monthly tracking and realistic ways to stay consistent.",
+    "keywords": "how to set goals for 2027, how to make 2027 goals, 2027 goal setting, SMART goals examples, personal goals for 2027, 2027 action plan, goal tracking template",
+    "image": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1000&q=82",
+    "imageAlt": "Notebook and pen prepared for writing a 2027 goals plan",
+    "intro": "Set clear priorities, turn them into SMART goals, schedule small actions and review your progress monthly. This practical guide includes examples and a simple tracker.",
+    "sections": [
+      {
+        "heading": "Reflect and choose priorities",
+        "body": "Review your experiences and select two or three areas that matter most, such as health, learning, career, relationships, finances or personal growth."
+      },
+      {
+        "heading": "Write SMART goals",
+        "body": "Make goals specific, measurable, achievable, relevant and time-bound. Define what you will do and how you will recognise progress."
+      },
+      {
+        "heading": "Create an action plan",
+        "body": "Break yearly ambitions into monthly milestones and weekly actions. Put realistic actions on your calendar and protect time for rest."
+      },
+      {
+        "heading": "Track and review progress",
+        "body": "Record actions you control, review monthly, identify obstacles and adjust goals when circumstances change."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take to set goals for 2027?",
+        "answer": "A first draft can take 30 to 60 minutes. Allow more time if you need to research options or discuss shared priorities."
+      },
+      {
+        "question": "How many goals should I set for 2027?",
+        "answer": "Start with two or three important goals that you can review and act on consistently."
+      },
+      {
+        "question": "What is the fastest way to start achieving a goal?",
+        "answer": "Choose one small next action, decide when you will do it and put it on your calendar."
+      },
+      {
+        "question": "Can I change my goals during the year?",
+        "answer": "Yes. Review goals and revise them when your needs, resources or responsibilities change."
+      }
+    ],
+    "sources": [
+      {
+        "title": "CDC: Physical activity",
+        "url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/index.html"
+      },
+      {
+        "title": "WHO: Mental health",
+        "url": "https://www.who.int/health-topics/mental-health"
+      },
+      {
+        "title": "Consumer Financial Protection Bureau: Budgeting",
+        "url": "https://www.consumerfinance.gov/consumer-tools/budgeting/"
+      }
+    ],
+    "related": [
+      {
+        "title": "2027 Health and Life Goals",
+        "url": "/2027-health-and-life-goals.html"
+      },
+      {
+        "title": "Free AI Training",
+        "url": "/ai-training.html"
+      },
+      {
+        "title": "Education Hub",
+        "url": "/blog.html"
+      }
+    ],
+    "lastReviewed": "2027-01-01",
+    "seo": {
+      "primaryKeyword": "how to set goals for 2027",
+      "secondaryKeywords": [
+        "how to make 2027 goals",
+        "2027 goal setting",
+        "SMART goals examples",
+        "personal goals for 2027",
+        "2027 action plan",
+        "goal tracking template"
+      ],
+      "searchIntent": "Informational",
+      "contentCluster": "Health, wellbeing and personal development",
+      "metaTitle": "How to Set Goals for 2027: Step-by-Step Guide | CBE Nexus",
+      "metaDescription": "Learn how to set goals for 2027 with a step-by-step plan, SMART goal examples, a monthly tracker and practical ways to stay consistent."
+    }
+  },
+  {
     "slug": "2027-health-and-life-goals",
     "title": "2027 Health and Life Goals: A Practical Guide",
     "category": "Health & Wellbeing",
