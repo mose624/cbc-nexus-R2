@@ -110,7 +110,7 @@
       ...rows.map(row => [row.name,row.slug,row.url,row.score,row.grade,row.priority,row.issues.length,
         row.issues.filter(x => x.severity === "high").length,
         row.issues.filter(x => x.severity === "medium").length,
-        row.issues.filter(x => x.severity === "low").length].map(csvCell).join(","))].join("\\n");
+        row.issues.filter(x => x.severity === "low").length].map(csvCell).join(","))].join("\n");
     const payload = format === "csv" ? csv : JSON.stringify(result, null, 2);
     const blob = new Blob([payload], { type: format === "csv" ? "text/csv;charset=utf-8" : "application/json;charset=utf-8" });
     const link = document.createElement("a");
