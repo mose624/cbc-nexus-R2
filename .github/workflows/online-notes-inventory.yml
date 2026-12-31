@@ -36,6 +36,10 @@ jobs:
         run: node --check country-online-notes-afghanistan-comprehensive.js
       - name: Runtime-test Afghanistan grade and subject coverage
         run: node scripts/test-afghanistan-notes-pack.js
+      - name: Validate Afghanistan Phase 2 language pack syntax
+        run: node --check country-online-notes-afghanistan-language-phase-2.js
+      - name: Runtime-test Afghanistan Phase 2 language coverage
+        run: node scripts/test-afghanistan-language-phase-2.js
       - name: Validate Afghanistan Biology source pack syntax
         run: node --check country-online-notes-asia-batch-01-learning-studio.js
       - name: Validate Ireland mathematics data merge syntax
