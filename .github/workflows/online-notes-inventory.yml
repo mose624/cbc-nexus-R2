@@ -1,0 +1,59 @@
+name: Online notes inventory audit
+
+on:
+  push:
+    branches:
+      - seo/global-online-notes-hub
+    paths:
+      - 'scripts/audit-online-notes-inventory.js'
+      - 'country-online-notes.html'
+      - 'country-online-notes*.js'
+      - '.github/workflows/online-notes-inventory.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'scripts/audit-online-notes-inventory.js'
+      - 'country-online-notes.html'
+      - 'country-online-notes*.js'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate Afghanistan notes pack syntax
+        run: node --check country-online-notes-afghanistan-comprehensive.js
+      - name: Runtime-test Afghanistan grade and subject coverage
+        run: node scripts/test-afghanistan-notes-pack.js
+      - name: Validate Afghanistan Phase 2 language pack syntax
+        run: node --check country-online-notes-afghanistan-language-phase-2.js
+      - name: Runtime-test Afghanistan Phase 2 language coverage
+        run: node scripts/test-afghanistan-language-phase-2.js
+      - name: Validate Afghanistan Biology source pack syntax
+        run: node --check country-online-notes-asia-batch-01-learning-studio.js
+      - name: Validate Ireland mathematics data merge syntax
+        run: node --check country-online-notes-ireland-leaving-certificate-mathematics-current-syllabus-learning-studio.js
+      - name: Validate Ireland English data merge syntax
+        run: node --check country-online-notes-ireland-leaving-certificate-english-current-syllabus-learning-studio.js
+      - name: Run country notes inventory
+        run: node scripts/audit-online-notes-inventory.js
+      - name: Upload inventory reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: online-notes-inventory
+          path: |
+            reports/online-notes-inventory.json
+            reports/online-notes-inventory.md
+          if-no-files-found: warn
