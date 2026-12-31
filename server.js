@@ -3348,7 +3348,8 @@ async function serveStatic(req,res,url){
   if(req.method==="GET"&&globalExamRoute){
     const countrySlug=globalExamRoute[1].toLowerCase();
     const examSlug=globalExamRoute[2].toLowerCase();
-    const country=(globalSchools.countries||[]).find(c=>c.slug===countrySlug);
+    const countryRegistry=await getGlobalCountryRegistry();
+    const country=countryRegistry.find(c=>c.slug===countrySlug);
     const examSlugify=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
     // Use the same merged country profile as the country-page renderer.
     // Otherwise the page can generate a detailed exam slug that this route handler
