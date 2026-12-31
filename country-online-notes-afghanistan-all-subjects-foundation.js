@@ -161,7 +161,8 @@ for(const [subject,spec] of ranges){
     {q:"Write a short explanation of the topic for a younger learner.",a:"Use accurate simple language, define the main idea, give a suitable example and avoid removing an important condition or qualification.",marks:4},
     {q:"Evaluate the limitation of using only one example to understand this topic.",a:"One example may not represent different conditions or experiences. Compare further examples and identify what evidence is still missing.",marks:3},
     {q:"Create a labelled concept map showing how the chapter's main ideas connect.",a:"Place the central idea at the centre, connect the key terms with meaningful labelled links and check that each relationship is accurate.",marks:4},
-    {q:"State one way to check whether your own answer is accurate and complete.",a:"Compare the response with the task, check key facts or calculations against a trusted source or method, and confirm that each part of the question is answered.",marks:3}
+    {q:"State one way to check whether your own answer is accurate and complete.",a:"Compare the response with the task, check key facts or calculations against a trusted source or method, and confirm that each part of the question is answered.",marks:3},
+    {q:"Create one new question that tests the chapter idea and provide a model answer.",a:"Write a focused question that requires learners to explain or apply the central idea, then give an accurate answer with the reasoning or evidence needed to support it.",marks:3}
    ];
    list.push({
     id,title:u.title,lessons:grade+" • "+subject+" • Afghanistan supplementary unit",
