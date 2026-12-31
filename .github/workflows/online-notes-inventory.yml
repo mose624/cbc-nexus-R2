@@ -1,0 +1,45 @@
+name: Online notes inventory audit
+
+on:
+  push:
+    branches:
+      - seo/global-online-notes-hub
+    paths:
+      - 'scripts/audit-online-notes-inventory.js'
+      - 'country-online-notes.html'
+      - 'country-online-notes*.js'
+      - '.github/workflows/online-notes-inventory.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'scripts/audit-online-notes-inventory.js'
+      - 'country-online-notes.html'
+      - 'country-online-notes*.js'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run country notes inventory
+        run: node scripts/audit-online-notes-inventory.js
+      - name: Upload inventory reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: online-notes-inventory
+          path: |
+            reports/online-notes-inventory.json
+            reports/online-notes-inventory.md
+          if-no-files-found: warn
