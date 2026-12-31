@@ -75,5 +75,12 @@ The first generated inventory artifact exposed a runtime issue in the new pack: 
 - The post-fix inventory artifact reports Afghanistan with 16 levels and the following loaded chapter-entry counts: Biology 30, Chemistry 21, Physics 21 and Mathematics 51. These are reader data-entry counts, not proof that every chapter is complete or curriculum-verified.
 - The repository-wide inventory still reports 31 script load errors in other packs; those remain a separate remediation queue. Afghanistan's new pack passes its standalone runtime test and is loaded in the inventory diagnostics.
 
+
+### Final Phase 1 verification (31 Dec 2026)
+- GitHub Actions run #38 passed all checks: Afghanistan pack syntax, standalone runtime coverage test, Afghanistan Biology source syntax, Ireland mathematics merge syntax, Ireland English merge syntax and the full notes inventory generator.
+- The inventory confirms 16 Afghanistan levels with 30 Biology, 21 Chemistry, 21 Physics and 51 Mathematics entries (all four core subjects present). It counts reader-loaded entries, not fully audited curriculum chapters.
+- Repository inventory scope: 368 local scripts discovered, 336 loaded, 29 script-load errors and zero missing files. None of the reported load errors is the Afghanistan comprehensive pack or the Afghanistan Biology pack.
+- Workflow run: https://github.com/mose624/cbc-nexus-R2/actions/runs/52942610063
+
 ## Completion standard
 A grade/subject pathway is complete only when all planned chapters have full teaching explanations, grade-appropriate examples, diagrams or other meaningful visual explanations, practice questions and worked answers, and has been checked against the correct current textbook/syllabus edition and Dari/Pashto terminology. A course index, country landing page, generic global unit or chapter title alone does not count as completed notes.
