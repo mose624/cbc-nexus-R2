@@ -22,99 +22,100 @@ const courses={
 ["Addition and subtraction within the first number range","Addition combines groups; subtraction removes objects or compares two quantities. Use stones, seeds, sticks or drawn marks to show each step before writing a number sentence. The order of the objects may change, but the total remains the same when the same groups are combined."],
 ["Shapes, position and measurement","Recognise circles, triangles, squares and rectangles by their properties rather than colour or size. Describe position using words such as above, below, beside and between. Compare length, mass and capacity using direct comparison and non-standard units before introducing standard units."],
 ["Patterns, time and everyday number use","A pattern repeats or changes according to a rule. Identify what repeats, predict the next item and explain the rule. Read familiar daily time routines, sort objects into groups and interpret simple picture records."]
-],
+]},
 "Grade 2":{
 "Mathematics":[
 ["Place value and number relationships","Tens and ones describe the value of digits in a two-digit number. A bundle of ten sticks represents one ten; loose sticks represent ones. Compare numbers by tens first and then ones, and explain why 46 is greater than 39."],
 ["Addition and subtraction with regrouping","Regroup ten ones as one ten when adding, and exchange one ten for ten ones when subtracting. Write each place-value column carefully and estimate before calculating to catch an answer that is too large or too small."],
 ["Multiplication, sharing and fractions","Multiplication is equal groups or repeated addition. Division can mean sharing equally or finding how many equal groups fit. Halves and quarters describe equal parts of a whole; unequal pieces are not equal fractions."],
 ["Measurement, money and data","Measure length with a suitable ruler, compare mass and capacity, and record the unit. Use Afghan afghani amounts in simple buying and change problems without assuming prices are fixed. Sort data into categories and compare the number in each category."]
-],
+]},
 "Grade 3":{
 "Mathematics":[
 ["Three-digit place value and operations","Hundreds, tens and ones organise three-digit numbers. Add and subtract by aligning place values; regroup ten ones as one ten and ten tens as one hundred. Use inverse operations to check subtraction and addition."],
 ["Multiplication and division strategies","Build multiplication facts from arrays, equal groups and distributive reasoning. For example, 6×7 can be split into 6×5 plus 6×2. Division checks multiplication and a remainder must be smaller than the divisor."],
 ["Fractions, geometry and measurement","A fraction names equal parts of a whole or set. Identify numerator and denominator, compare simple fractions with the same denominator, and connect halves, thirds and quarters to shapes and measures. Describe right angles and common polygons."],
 ["Time, money, tables and graphs","Solve elapsed-time problems using hours and minutes, and use afghani values in practical calculations. Read a simple table or bar chart, identify the most and least frequent category and state what the data do not show."]
-],
+]},
 "Grade 4":{
 "Mathematics":[
 ["Large numbers and place value","Read, write, compare and order larger whole numbers. Explain the value of each digit and use expanded form to show how a number is composed. Rounding gives an estimate, not an exact replacement for the original value."],
 ["Four operations and factors","Use written methods for addition, subtraction, multiplication and division, showing place-value alignment. Factors divide a number exactly; multiples are products of that number. Check calculations using estimation and inverse operations."],
 ["Fractions and decimals","Equivalent fractions name the same quantity. Find equivalence by multiplying or dividing numerator and denominator by the same non-zero number. Connect tenths and hundredths to decimal notation and money."],
 ["Geometry, perimeter, area and data","Classify angles and quadrilaterals by properties. Perimeter is the distance around a shape; area measures the surface covered. Use square units for area and linear units for perimeter. Interpret a bar chart with a labelled scale."]
-],
+]},
 "Grade 5":{
 "Mathematics":[
 ["Operations with whole numbers and divisibility","Use efficient written and mental strategies with larger numbers. Divisibility tests help identify factors, while prime numbers have exactly two positive factors. Distinguish a factor from a multiple when solving grouping problems."],
 ["Fractions, decimals and percentages","Compare and calculate fractions using common denominators, convert familiar fractions to decimals and interpret percentages as parts per hundred. Explain why 25% is one quarter and use this relationship in price and quantity examples."],
 ["Ratio, measurement and unit conversion","A ratio compares quantities in the same order and can be simplified by dividing each term by a common factor. Convert between related metric units and preserve units through every step of a calculation."],
 ["Angles, area, volume and statistics","Measure angles with a protractor and classify triangles and quadrilaterals. Calculate area of rectangles and related shapes from dimensions. Distinguish volume from surface area and describe the centre and spread of a small data set."]
-],
+]},
 "Grade 6":{
 "Mathematics":[
 ["Integers, factors and number operations","Represent positive and negative integers on a number line. Addition and subtraction depend on direction and distance from zero. Use common factors and multiples to simplify fractions and solve repeated-cycle problems."],
 ["Fractions, decimals, percentages and ratio","Perform the four operations with fractions and decimals, explaining each conversion. Use percentages to compare part with whole, and scale ratios while keeping equivalent relationships."],
 ["Introductory algebra and geometry","Use a letter to represent an unknown quantity. Translate a verbal relationship into an expression, substitute values and solve simple one-step equations. Calculate perimeter and area and identify angle relationships in common figures."],
 ["Data, probability and practical measurement","Collect data with a clear question and consistent categories. Calculate mean in simple cases, compare frequencies and describe chance using likely, unlikely and equally likely. Record measurement precision and units."]
-],
+]},
 "Grade 7":{
 "Mathematics":[
 ["Rational numbers and operations","Rational numbers include integers, fractions and terminating or recurring decimals. Use a common denominator for fraction addition and subtraction; multiply numerators and denominators for multiplication; divide by multiplying by the reciprocal. Explain sign rules rather than memorising them."],
 ["Algebraic expressions and linear equations","Collect like terms, use the distributive law and substitute values carefully. Solve a linear equation by applying inverse operations to both sides, preserving equality at each step. Check a solution in the original equation."],
 ["Ratio, proportion, percentage and commercial arithmetic","Use equivalent ratios to scale recipes, maps and quantities. Solve direct proportion problems using a constant multiplier. Calculate percentage increase, decrease, discount and simple profit while stating the original amount used as the base."],
 ["Geometry, measurement and statistics","Classify triangles and quadrilaterals, use angle sums and calculate perimeter and area. Interpret coordinates and simple transformations. Summarise data with mean, median, mode and range, choosing a measure appropriate to the distribution."]
-],
+]},
 "Grade 8":{
 "Mathematics":[
 ["Indices, roots and standard form","Apply index laws to products and quotients with the same base and explain restrictions on zero and negative powers. Estimate square roots, simplify exact roots where possible and use standard form for very large or small quantities."],
 ["Linear equations, inequalities and graphs","Solve equations with brackets and variables on both sides. Represent inequalities on a number line and interpret the effect of reversing an inequality when multiplying or dividing by a negative number. Plot linear relationships and identify gradient and intercept."],
 ["Pythagoras, congruence and similarity","Use Pythagoras' theorem in right-angled triangles and identify the hypotenuse before substitution. Congruent shapes have equal corresponding sides and angles; similar shapes have equal corresponding angles and proportional sides."],
 ["Statistics, probability and coordinate geometry","Calculate and interpret averages, range and simple probability. Plot points in four quadrants and find horizontal and vertical distances. Distinguish experimental probability from theoretical probability and explain sampling limitations."]
-],
+]},
 "Grade 9":{
 "Mathematics":[
 ["Algebraic manipulation and simultaneous equations","Expand and factorise expressions, solve linear equations and solve pairs of simultaneous linear equations by substitution or elimination. Interpret the solution as the intersection of two lines and verify it in both equations."],
 ["Quadratic relationships and sequences","Recognise quadratic expressions and factorise simple cases. Solve factorisable quadratic equations and connect roots to graph intercepts. Describe arithmetic sequences using a common difference and derive a term rule."],
 ["Trigonometry, mensuration and coordinate methods","Use sine, cosine and tangent in right-angled triangles, identifying opposite, adjacent and hypotenuse relative to the chosen angle. Apply area and volume formulae with units and use coordinate geometry to describe gradients and distances."],
 ["Probability, statistics and mathematical modelling","Use sample spaces and tree diagrams for simple compound events. Compare distributions using suitable averages and range. Form an equation from a real situation, state assumptions and assess whether the answer is sensible."]
-],
+]},
 "Grade 10":{
 "Mathematics":[
 ["Functions, equations and inequalities","Define a function as a rule assigning one output to each allowed input. Use notation, domain and range; solve linear and quadratic equations and interpret roots graphically. State restrictions when denominators or square roots are involved."],
 ["Polynomials, indices and logarithms","Expand and factorise polynomial expressions, use remainder/factor ideas where appropriate and apply laws of indices. Interpret logarithms as inverse powers and solve basic exponential relationships while checking domain restrictions."],
 ["Trigonometry, vectors and coordinate geometry","Use trigonometric ratios and identities appropriate to the course, work with angles in degrees and radians where required, and represent vectors by components. Calculate gradient, midpoint and distance and explain geometric meaning."],
 ["Sequences, probability and statistics","Model arithmetic and geometric sequences, calculate terms and sums for suitable finite cases, and apply probability rules. Interpret grouped data and use statistical evidence carefully, noting bias and sample limitations."]
-],
+]},
 "Grade 11":{
 "Mathematics":[
 ["Advanced functions and transformations","Analyse polynomial, rational, exponential and logarithmic functions through domain, range, intercepts, asymptotes and transformations. Explain how changing a parameter affects the graph rather than relying only on plotting."],
 ["Differentiation and applications","Interpret the derivative as an instantaneous rate of change and gradient of a tangent. Differentiate standard polynomial forms, find stationary points and use the first or second derivative appropriately to classify behaviour."],
 ["Integration and area","Interpret an integral as accumulated change and area under a curve in suitable cases. Integrate simple polynomial functions, include a constant of integration for indefinite integrals and evaluate definite integrals using limits."],
 ["Probability, statistics and vectors","Use counting principles and probability models, interpret expectation in simple discrete settings and work with vector magnitude and direction. Communicate assumptions and distinguish mathematical probability from observed frequency."]
-],
+]},
 "Grade 12":{
 "Mathematics":[
 ["Calculus: limits, derivatives and optimisation","Use limits to explain continuity and derivative definitions. Differentiate composite or product forms where included in the course, model rates of change and solve optimisation problems by defining a variable, forming a function and checking endpoints and stationary points."],
 ["Integral calculus and differential models","Evaluate definite and indefinite integrals using appropriate methods, interpret area and accumulated quantity, and solve introductory differential equations when prescribed. Include constants and units and verify results by differentiation."],
 ["Advanced algebra, trigonometry and complex numbers","Manipulate algebraic identities, solve trigonometric equations over stated intervals and represent complex numbers in Cartesian form. Explain conjugates and modulus and check solutions against the original conditions."],
 ["Statistics, probability and mathematical reasoning","Select suitable probability distributions and statistical measures for the problem level, interpret parameters and assess model fit. Present a complete argument with definitions, assumptions, calculations and a conclusion linked to evidence."]
-]
-},
+]}
+};
+const integratedCourses={
 "Grade 4":{
 "Integrated Science":[
 ["Living things and their environments","Classify familiar organisms by observable features and explain basic needs: water, nutrients, air, suitable temperature and habitat. Distinguish living organisms from non-living things using growth, reproduction, response and cellular organisation at an age-appropriate level."],
 ["Materials, mixtures and changes","Describe solids, liquids and gases by observable properties. Compare materials used in homes and communities and investigate which dissolve in water. Separate simple mixtures by sieving, settling or filtration, and distinguish reversible physical changes from changes that form new substances."],
 ["Forces, energy and simple machines","A force is a push or pull that can change motion or shape. Observe friction, gravity and magnetic attraction. Identify sources and uses of light, heat and sound, and explain how simple machines can change the direction or size of an applied force."],
 ["Earth, water, weather and health","Describe the water cycle and the importance of safe water. Record daily weather using observations and simple instruments. Explain how hygiene, sanitation and balanced nutrition reduce common health risks."]
-],
+]},
 "Grade 5":{
 "Integrated Science":[
 ["Cells, body systems and plant structure","Introduce the cell as the basic unit of living organisms and compare major plant and animal cell features. Relate roots, stems and leaves to absorption, support and food production. Describe how major human body systems work together rather than as isolated parts."],
 ["Matter, solutions and physical change","Compare particles in solids, liquids and gases using a simple model. Explain dissolving as mixing at particle scale and distinguish a solution from a suspension. Investigate evaporation, condensation and melting while recording controlled observations."],
 ["Energy, electricity and motion","Identify energy transfers in everyday devices. Build a safe low-voltage circuit using a cell, wires and bulb, and distinguish conductors from insulators. Describe how a force affects speed or direction and use fair tests to compare friction on surfaces."],
 ["Ecosystems, resources and environmental care","Construct food chains using producer, consumer and decomposer roles. Explain how water, soil and vegetation support livelihoods in Afghanistan and how erosion, waste and habitat loss affect ecosystems. Propose practical conservation actions."]
-],
+]},
 "Grade 6":{
 "Integrated Science":[
 ["Scientific investigation and measurement","Frame a testable question, identify variables and choose a fair method. Use standard units, repeat measurements, organise results in tables and draw a conclusion that refers to evidence. Distinguish accuracy, precision and reliability in simple investigations."],
@@ -248,9 +249,9 @@ function addCourse(grade,subject,chapterSpecs){
 }
 
 // Primary Mathematics: Grades 1–6; lower and upper secondary Mathematics: Grades 7–12.
-for(let g=1;g<=12;g++){const grade="Grade "+g;addCourse(grade,"Mathematics",courses[grade].Mathematics.map((t,i)=>["Unit "+(i+1),t.split(" and ")[0],t.split(". ").length>1?t.split(". "):[t,t,t]]));}
+for(let g=1;g<=12;g++){const grade="Grade "+g;addCourse(grade,"Mathematics",mathCourses[grade].Mathematics.map((t,i)=>["Unit "+(i+1),t.split(" and ")[0],t.split(". ").length>1?t.split(". "):[t,t,t]]));}
 // Integrated Science in primary grades 4–6.
-for(let g=4;g<=6;g++){const grade="Grade "+g;addCourse(grade,"Integrated Science",courses[grade]["Integrated Science"].map((t,i)=>["Unit "+(i+1),t.split(" and ")[0],t.split(". ").length>1?t.split(". "):[t,t,t]]));}
+for(let g=4;g<=6;g++){const grade="Grade "+g;addCourse(grade,"Integrated Science",integratedCourses[grade]["Integrated Science"].map((t,i)=>["Unit "+(i+1),t.split(" and ")[0],t.split(". ").length>1?t.split(". "):[t,t,t]]));}
 // Separate Biology, Chemistry and Physics pathways in Grades 7–12.
 for(const subject of Object.keys(upper)){for(let g=7;g<=12;g++){const grade="Grade "+g;addCourse(grade,subject,upper[subject][grade].map((c,i)=>[ "Unit "+(i+1),c[0],c.slice(1) ]));}}
 
