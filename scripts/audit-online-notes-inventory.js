@@ -28,7 +28,7 @@ function read(file) {
 }
 function localScriptSources(html) {
   const sources = [];
-  for (const match of html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/gi)) {
+  for (const match of html.matchAll(/<script\b[^>]*\b(?:src|data-cbe-src)=["']([^"']+)["'][^>]*>/gi)) {
     const raw = match[1];
     if (/^https?:\/\//i.test(raw)) continue;
     const clean = raw.split("?")[0].split("#")[0].replace(/^\//, "");
