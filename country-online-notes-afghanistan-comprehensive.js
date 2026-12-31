@@ -249,9 +249,9 @@ function addCourse(grade,subject,chapterSpecs){
 }
 
 // Primary Mathematics: Grades 1–6; lower and upper secondary Mathematics: Grades 7–12.
-for(let g=1;g<=12;g++){const grade="Grade "+g;addCourse(grade,"Mathematics",mathCourses[grade].Mathematics.map((t,i)=>["Unit "+(i+1),t.split(" and ")[0],t.split(". ").length>1?t.split(". "):[t,t,t]]));}
+for(let g=1;g<=12;g++){const grade="Grade "+g;addCourse(grade,"Mathematics",mathCourses[grade].Mathematics.map((t,i)=>["Unit "+(i+1),t[0],[t[0],"Worked method for "+t[0],"Afghanistan application of "+t[0],t[1]]]));}
 // Integrated Science in primary grades 4–6.
-for(let g=4;g<=6;g++){const grade="Grade "+g;addCourse(grade,"Integrated Science",integratedCourses[grade]["Integrated Science"].map((t,i)=>["Unit "+(i+1),t.split(" and ")[0],t.split(". ").length>1?t.split(". "):[t,t,t]]));}
+for(let g=4;g<=6;g++){const grade="Grade "+g;addCourse(grade,"Integrated Science",integratedCourses[grade]["Integrated Science"].map((t,i)=>["Unit "+(i+1),t[0],[t[0],"Investigation method for "+t[0],"Afghanistan application of "+t[0],t[1]]]));}
 // Separate Biology, Chemistry and Physics pathways in Grades 7–12.
 for(const subject of Object.keys(upper)){for(let g=7;g<=12;g++){const grade="Grade "+g;addCourse(grade,subject,upper[subject][grade].map((c,i)=>[ "Unit "+(i+1),c[0],c.slice(1) ]));}}
 
