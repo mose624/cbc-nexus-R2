@@ -38,8 +38,10 @@ jobs:
         run: node scripts/test-afghanistan-notes-pack.js
       - name: Validate Afghanistan Biology source pack syntax
         run: node --check country-online-notes-asia-batch-01-learning-studio.js
-      - name: Validate Afghanistan Biology source pack syntax
-        run: node --check country-online-notes-asia-batch-01-learning-studio.js
+      - name: Validate Ireland mathematics data merge syntax
+        run: node --check country-online-notes-ireland-leaving-certificate-mathematics-current-syllabus-learning-studio.js
+      - name: Validate Ireland English data merge syntax
+        run: node --check country-online-notes-ireland-leaving-certificate-english-current-syllabus-learning-studio.js
       - name: Run country notes inventory
         run: node scripts/audit-online-notes-inventory.js
       - name: Upload inventory reports
