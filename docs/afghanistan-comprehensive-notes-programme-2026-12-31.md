@@ -84,3 +84,25 @@ The first generated inventory artifact exposed a runtime issue in the new pack: 
 
 ## Completion standard
 A grade/subject pathway is complete only when all planned chapters have full teaching explanations, grade-appropriate examples, diagrams or other meaningful visual explanations, practice questions and worked answers, and has been checked against the correct current textbook/syllabus edition and Dari/Pashto terminology. A course index, country landing page, generic global unit or chapter title alone does not count as completed notes.
+
+
+## Phase 2 — Dari, Pashto and English language pathways
+File: `country-online-notes-afghanistan-language-phase-2.js`
+
+- Added a separate deferred reader pack after the Phase 1 Afghanistan pack.
+- Dari: four learning units per grade, Grades 1–12 (48 units).
+- Pashto: four learning units per grade, Grades 1–12 (48 units).
+- English: four learning units per grade, Grades 4–12 (36 units).
+- **Phase 2 total: 132 grade-specific language units.**
+- Units cover progressive listening, speaking, script/orthography awareness, vocabulary, grammar, reading comprehension, literary response, research, composition, academic writing and communication.
+- The content is original supplementary instruction in English. It does not reproduce official textbooks or assert a verified current grade-by-grade Ministry sequence.
+- Dari and Pashto examples, spelling, grammar terminology and regional usage require native-speaker/teacher editorial review before being described as authoritative language instruction. Schools must confirm the learner's language-of-instruction stream and current prescribed textbook.
+- The phase 2 loader is registered in `country-online-notes.html` using the existing deferred `data-cbe-src` mechanism.
+
+Validation status at documentation update: GitHub Actions inventory run #43 was triggered by the latest reader-loader commit and was still in progress. Do not treat syntax/runtime validation as passed until that run completes successfully.
+
+## Current staged coverage
+- Phase 1: 114 mathematics and science units.
+- Phase 2: 132 Dari, Pashto and English language units.
+- Combined authored units: 246 across the above pathways only.
+- Remaining subject programme is still substantial: religious studies/Quran/Tajweed/Tafsir where applicable, Life Skills, Social Studies, History, Geography, Civic Education, Computer Studies, Professional Skills, Art/handwriting, Arabic and applicable regional-language options. The 246-unit count is not a claim that Afghanistan's full Grades 1–12 curriculum is complete.
