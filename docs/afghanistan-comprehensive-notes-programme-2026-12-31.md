@@ -26,6 +26,13 @@ The pack is loaded by `country-online-notes.html` after the Asia batch 01 pack. 
 
 Each added course has four original teaching sections per chapter, objectives, worked applications, Afghanistan-relevant contexts, practice questions with suggested answers, common misconceptions, review tasks and curriculum caveats. These are first authored units within each pathway, not a claim that every chapter in every subject has been completed.
 
+
+### Quantified Phase 1 content
+- Mathematics: 12 grades × 4 units = 48 units.
+- Integrated Science: Grades 4–6 × 4 units = 12 units.
+- Biology, Chemistry and Physics: 3 subjects × Grades 7–12 × 3 units = 54 units.
+- **Total new Phase 1 content: 114 grade-specific units**, each with four teaching sections, two worked applications, three practical/transfer tasks and six original review questions with suggested answers.
+
 ### Existing Afghanistan Grade 10 Biology pathway retained
 The pre-existing dedicated Grade 10 Biology textbook pathway remains in place. Its repository completion register reports Chapters 1–2 complete and Chapters 3–9 pending full completion; these statuses still require automated and editorial verification.
 
@@ -44,8 +51,8 @@ These subjects must not be forced into one uniform pathway: language of instruct
 
 ## Validation status
 - New script and reader loader committed to the isolated review branch.
-- A GitHub Actions check was added to run `node --check country-online-notes-afghanistan-comprehensive.js` before the inventory generator.
-- Workflow execution and inventory results are pending; do not claim successful syntax or runtime validation until the run completes.
+- GitHub Actions run #11 passed `node --check country-online-notes-afghanistan-comprehensive.js` and the online-notes inventory generator.
+- Inventory artifact `online-notes-inventory` was produced. The artifact contents have not yet been reviewed here, so no whole-repository country totals are claimed from it.
 - No production merge or deployment performed.
 - No payment, authentication, database, checkout or account code changed.
 
