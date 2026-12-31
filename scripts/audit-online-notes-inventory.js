@@ -76,6 +76,7 @@ const scriptSources = localScriptSources(html);
 const missingFiles = [];
 const loadErrors = [];
 const loadedPacks = [];
+const afghanistanPackDiagnostics = [];
 const sandbox = makeSandbox();
 
 for (const source of scriptSources.filter(isNotesPack)) {
@@ -91,6 +92,12 @@ for (const source of scriptSources.filter(isNotesPack)) {
       displayErrors: true
     });
     loadedPacks.push(source);
+    const af = sandbox.window.CBE_COUNTRY_NOTES && sandbox.window.CBE_COUNTRY_NOTES.Afghanistan;
+    if (af) {
+      const levels = af.levels && typeof af.levels === "object" ? af.levels : {};
+      const counts = Object.fromEntries(["Biology", "Chemistry", "Physics", "Mathematics", "Integrated Science"].map(subject => [subject, Object.values(levels).reduce((sum, level) => sum + (Array.isArray(level && level[subject]) ? level[subject].length : 0), 0)]));
+      afghanistanPackDiagnostics.push({ source, levelCount: Object.keys(levels).length, counts });
+    }
   } catch (error) {
     loadErrors.push({ file: source, error: String(error && error.message || error) });
   }
@@ -139,6 +146,8 @@ const summary = {
   notesPacksLoaded: loadedPacks.length,
   missingScriptFiles: missingFiles,
   scriptLoadErrors: loadErrors,
+  loadedPacks,
+  afghanistanPackDiagnostics,
   countriesWithNoCountedCoreSubjectNotes: countryRows.filter(row => row.status === "no-counted-core-subject-notes").map(row => row.country),
   partialCoverageCountries: countryRows.filter(row => row.status === "partial-core-subject-coverage").map(row => row.country),
   fullFourSubjectCountries: countryRows.filter(row => row.status === "four-core-subjects-present").map(row => row.country),
