@@ -3083,6 +3083,48 @@
  .nexus-quick-link{font-size:7px!important;padding:4px 2px!important}
 }
 </style>
+
+<style id="cbe-mobile-country-grade-compact-v1">
+/* Smaller country directory and grade selectors on phones: retain all 196 links. */
+@media screen and (max-device-width:760px), screen and (pointer:coarse) and (max-width:1300px){
+ #dashboard.portal-dashboard>.portal-rightbar.country-resource-panel{
+   padding:3px!important;border-radius:5px!important;min-width:0!important;
+ }
+ .country-resource-heading{padding:5px 4px!important;margin:-3px -3px 4px!important;border-bottom-width:1px!important}
+ .country-resource-heading .eyebrow{font-size:6px!important;letter-spacing:.025em!important;margin:0 0 2px!important}
+ .country-resource-heading h2{font-size:clamp(8px,1.35vw,11px)!important;line-height:1.12!important;margin:0 0 3px!important}
+ .country-resource-heading p:not(.eyebrow){font-size:clamp(6px,1vw,8px)!important;line-height:1.2!important}
+ .country-resource-count{font-size:6px!important;margin-top:3px!important;padding:2px 4px!important;letter-spacing:0!important}
+ .country-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:2px!important}
+ .country-resource-button{
+   min-height:20px!important;height:auto!important;gap:2px!important;
+   padding:2px 3px!important;border-radius:3px!important;border-left-width:2px!important;
+   font-size:clamp(6px,.95vw,8px)!important;font-weight:650!important;line-height:1.08!important;
+   box-shadow:none!important;
+ }
+ .country-resource-flag{font-size:clamp(7px,1.1vw,9px)!important}
+ #dashboard.portal-dashboard>.portal-sidebar{padding:3px!important}
+ #dashboard.portal-dashboard>.portal-sidebar .grade-toggle,
+ #dashboard.portal-dashboard>.portal-sidebar .subject-dropdown,
+ #dashboard.portal-dashboard>.portal-sidebar .portal-menu-group>strong,
+ #dashboard.portal-dashboard>.portal-sidebar .subject-dropdown-label{
+   font-size:clamp(7px,1vw,9px)!important;line-height:1.12!important;
+ }
+ #dashboard.portal-dashboard>.portal-sidebar select,
+ #dashboard.portal-dashboard>.portal-sidebar button,
+ #dashboard.portal-dashboard>.portal-sidebar .grade-toggle,
+ #dashboard.portal-dashboard>.portal-sidebar .subject-dropdown{
+   min-height:20px!important;height:auto!important;padding:3px 4px!important;
+   margin:2px 0!important;border-radius:3px!important;
+ }
+ #dashboard.portal-dashboard>.portal-sidebar .portal-menu-group{gap:2px!important;margin:2px 0!important}
+}
+@media screen and (max-device-width:420px), screen and (pointer:coarse) and (max-width:420px){
+ .country-resource-button{font-size:6px!important;min-height:18px!important;padding:2px!important}
+ .country-resource-flag{font-size:7px!important}
+ .country-resource-heading h2{font-size:8px!important}
+}
+</style>
 </body>
 </html>
 
