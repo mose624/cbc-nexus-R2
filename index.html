@@ -3125,6 +3125,28 @@
  .country-resource-heading h2{font-size:8px!important}
 }
 </style>
+
+<style id="cbe-mobile-country-directory-quarter-scroll-v1">
+/* Keep roughly the first quarter of the 196-country list visible; scroll for the rest. */
+@media screen and (max-device-width:760px), screen and (pointer:coarse) and (max-width:1300px){
+ #dashboard.portal-dashboard>.portal-rightbar.country-resource-panel{
+   height:auto!important;min-height:0!important;max-height:none!important;
+   overflow:visible!important;
+ }
+ #dashboard.portal-dashboard .country-resource-grid{
+   display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+   max-height:min(58vh,500px)!important;
+   overflow-y:auto!important;overflow-x:hidden!important;
+   overscroll-behavior:contain!important;
+   scrollbar-width:thin!important;
+   -webkit-overflow-scrolling:touch!important;
+   padding-right:2px!important;
+ }
+ #dashboard.portal-dashboard .country-resource-grid .country-resource-button{
+   min-width:0!important;
+ }
+}
+</style>
 </body>
 </html>
 
