@@ -60,6 +60,8 @@ jobs:
           assert.equal(units.length, 420, 'Expected 420 supplementary units across 105 provisional grade-subject pathways');
           for (const { grade, subject, chapter } of units) {
             assert.equal(chapter.sections.length, 5, grade + ' ' + subject + ' must have five reader sections');
+            assert.ok(chapter.sections[0].keyTerms?.length, grade + ' ' + subject + ' must have rendered key terms');
+            assert.ok(chapter.sections[2].workedExamples?.length, grade + ' ' + subject + ' must have reader-rendered worked examples');
             assert.equal(chapter.questions.length, 15, grade + ' ' + subject + ' must have 15 formative questions');
             assert.equal(chapter.diagramGallery.length, 2, grade + ' ' + subject + ' must have two diagrams');
             for (const diagram of chapter.diagramGallery) {
