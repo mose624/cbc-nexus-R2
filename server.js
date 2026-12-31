@@ -2326,6 +2326,48 @@ async function handleApi(req,res,url){
     return true;
   }
   if(req.method==="POST"&&url.pathname==="/api/resources"){const payload=JSON.parse((await readBody(req))||"{}"),isAdmin=verifyAdminSession(req),sellerUsername=String(payload.sellerUsername||"").trim().toLowerCase(),authenticatedSeller=verifySellerSession(req),isSeller=Boolean(authenticatedSeller);if((payload.role==="admin"&&!isAdmin)||(payload.role==="seller"&&!isSeller)){sendJson(res,401,{ok:false,error:"Authorized account required."});return true;}if(!["admin","seller"].includes(payload.role)){sendJson(res,400,{ok:false,error:"Resource role is required."});return true;}if(supabaseConfigured){try{let sellerId=null;if(payload.role==="seller"){const username=authenticatedSeller||sellerUsername,{data:seller,error:sellerError}=await supabase.from("sellers").select("id,status").eq("username",username).maybeSingle();if(sellerError)throw sellerError;if(!seller||!["approved","pending"].includes(String(seller.status||"").toLowerCase())){sendJson(res,403,{ok:false,error:"An active seller account is required to upload resources."});return true;}sellerId=seller.id;}let previewKey=String(payload.previewKey||"").trim();if(!previewKey&&/\.pdf$/i.test(String(payload.fileName||""))&&payload.r2Key){try{const preview=await createPdfPreview(payload.r2Key,3);previewKey=preview.previewKey;}catch(error){console.error("PDF preview generation error:",error);}}const row=resourceRowFromPayload(payload,sellerId,previewKey);if(payload.role==="seller")row.status="pending";if(!row.title||!row.grade||!row.subject||!row.resource_type||!row.r2_key){sendJson(res,400,{ok:false,error:"Resource title, grade, subject, type and R2 file are required."});return true;}const {data,error}=await supabase.from("resources").insert(row).select("*").single();if(error)throw error;if(["approved","published","active","live","available"].includes(String(data.status||"").toLowerCase()))setImmediate(()=>sendResourceUpdateEmails(data).catch(e=>console.error("Resource update notification job failed:",e.message||e)));const savedResource=resourcePayloadFromRow(data);if(!savedResource.id||savedResource.r2Key!==row.r2_key||!savedResource.fileName){throw new Error("Saved resource metadata did not pass verification.");}publishedResourcesLastKnownGood.set(String(savedResource.curriculum||"CBC/CBE"),[savedResource,...(publishedResourcesLastKnownGood.get(String(savedResource.curriculum||"CBC/CBE"))||[]).filter(item=>String(item.id)!==String(savedResource.id))]);sendJson(res,201,{ok:true,saved:savedResource,storage:"supabase",verified:true});return true;}catch(error){console.error("Supabase resource save error:",error);sendJson(res,500,{ok:false,error:"Resource could not be saved and verified in the permanent resource database."});return true;}}sendJson(res,503,{ok:false,error:"Permanent resource storage is not configured. The paper was not accepted; configure Supabase and Cloudflare R2, then retry."});return true;}
+  if(req.method==="POST"&&url.pathname==="/api/ai/certification-paystack/checkout"){
+    try{
+      if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Secure international certification checkout requires Supabase."});return true;}
+      const secret=String(process.env.PAYSTACK_SECRET_KEY||"").trim();
+      if(!secret){sendJson(res,503,{ok:false,error:"International certification checkout is not configured yet."});return true;}
+      const p=JSON.parse((await readBody(req))||"{}");
+      const learnerName=String(p.learnerName||"").trim(),email=String(p.email||"").trim().toLowerCase(),phone=String(p.phone||"").trim(),courseSlug=String(p.courseSlug||"").trim(),courseTitle=String(p.courseTitle||"").trim(),finalScore=Number(p.finalScore),moduleScores=Array.isArray(p.moduleScores)?p.moduleScores.map(Number):[],project=p.project&&typeof p.project==="object"?p.project:{};
+      if(learnerName.length<2||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||!courseSlug||!courseTitle||!Number.isFinite(finalScore)||finalScore<70||moduleScores.length!==6||moduleScores.some(v=>!Number.isFinite(v)||v<70)||String(project.title||"").trim().length<3||String(project.evidence||"").trim().length<80){
+        sendJson(res,400,{ok:false,error:"Enter a valid email and complete all six modules, pass the final assessment with at least 70%, and submit the final project."});return true;
+      }
+      const requestId="AIR-"+Date.now()+"-"+crypto.randomBytes(4).toString("hex").toUpperCase(),reference="CBENAI-"+crypto.randomBytes(18).toString("hex"),amount=2;
+      const origin=String(process.env.PUBLIC_SITE_URL||"https://cbenexus.com").replace(/\/$/,"");
+      const response=await fetch("https://api.paystack.co/transaction/initialize",{method:"POST",headers:{"Authorization":"Bearer "+secret,"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email,amount:amount*100,currency:"USD",reference,callback_url:origin+"/ai-certificate.html?ai_cert_payment_reference="+encodeURIComponent(reference),metadata:{product:"cbe_nexus_ai_certificate",certification_request_id:requestId,course_slug:courseSlug,amount_usd:"2.00"}})});
+      const result=await response.json().catch(()=>({}));
+      if(!response.ok||!result.status||!result.data?.authorization_url){console.error("AI certification Paystack initialize response:",result.message||response.status);sendJson(res,502,{ok:false,error:"Paystack could not start the international certificate payment. Please try again."});return true;}
+      const row={id:requestId,learner_name:learnerName,email,phone,course_slug:courseSlug,course_title:courseTitle,final_score:Math.round(finalScore),module_scores:moduleScores,project_title:String(project.title||"").trim().slice(0,200),project_evidence:String(project.evidence||"").trim().slice(0,10000),mpesa_receipt:"",payment_number:"Paystack",certification_fee:amount,status:"pending_payment_verification",payment_reference:reference,payment_provider:"paystack",customer_email:email,currency:"USD",created_at:new Date().toISOString()};
+      const {error}=await supabase.from("ai_certification_requests").insert(row);
+      if(error)throw error;
+      sendJson(res,200,{ok:true,authorizationUrl:result.data.authorization_url,reference,amount,currency:"USD"});return true;
+    }catch(error){console.error("AI certification Paystack checkout error:",error);sendJson(res,500,{ok:false,error:"International certification checkout could not be prepared securely."});return true;}
+  }
+  if(req.method==="GET"&&url.pathname==="/api/ai/certification-paystack/verify"){
+    try{
+      if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Certification payment verification is temporarily unavailable."});return true;}
+      const secret=String(process.env.PAYSTACK_SECRET_KEY||"").trim(),reference=String(url.searchParams.get("reference")||"").trim();
+      if(!secret){sendJson(res,503,{ok:false,error:"Paystack verification is not configured."});return true;}
+      if(!/^CBENAI-[a-f0-9]{36}$/i.test(reference)){sendJson(res,400,{ok:false,error:"Invalid certification payment reference."});return true;}
+      const {data:request,error}=await supabase.from("ai_certification_requests").select("*").eq("payment_reference",reference).maybeSingle();
+      if(error)throw error;
+      if(!request||String(request.payment_provider||"").toLowerCase()!=="paystack"||String(request.currency||"").toUpperCase()!=="USD"||Number(request.certification_fee)!==2){sendJson(res,404,{ok:false,error:"No matching international certification order was found."});return true;}
+      if(["paid_verified","certificate_issued"].includes(String(request.status||""))){sendJson(res,200,{ok:true,paid:true,requestId:request.id,courseSlug:request.course_slug,amount:2,currency:"USD"});return true;}
+      const response=await fetch("https://api.paystack.co/transaction/verify/"+encodeURIComponent(reference),{headers:{"Authorization":"Bearer "+secret,"Accept":"application/json"}});
+      const result=await response.json().catch(()=>({})),tx=result.data||{};
+      if(!response.ok||!result.status){sendJson(res,502,{ok:false,error:"Paystack could not verify this payment yet. Please retry shortly."});return true;}
+      if(tx.status!=="success"||Number(tx.amount)!==200||String(tx.currency||"").toUpperCase()!=="USD"||String(tx.reference||"")!==reference||String(tx.customer?.email||"").toLowerCase()!==String(request.customer_email||request.email||"").toLowerCase()||String(tx.metadata?.product||"")!=="cbe_nexus_ai_certificate"||String(tx.metadata?.certification_request_id||"")!==String(request.id)){
+        sendJson(res,200,{ok:true,paid:false,status:String(tx.status||"pending"),message:"Payment is not yet verified. Certificate issuance remains locked."});return true;
+      }
+      const {error:updateError}=await supabase.from("ai_certification_requests").update({status:"paid_verified",payment_verified_at:new Date().toISOString(),payment_verified_by:"paystack"}).eq("id",request.id).eq("payment_reference",reference);
+      if(updateError)throw updateError;
+      sendJson(res,200,{ok:true,paid:true,requestId:request.id,courseSlug:request.course_slug,amount:2,currency:"USD"});return true;
+    }catch(error){console.error("AI certification Paystack verification error:",error);sendJson(res,500,{ok:false,error:"Certification payment could not be verified securely."});return true;}
+  }
   if(req.method==="POST"&&url.pathname==="/api/ai/certification-request"){
     const p=JSON.parse((await readBody(req))||"{}");
     const learnerName=String(p.learnerName||"").trim(),email=String(p.email||"").trim().toLowerCase(),phone=String(p.phone||"").trim(),courseSlug=String(p.courseSlug||"").trim(),courseTitle=String(p.courseTitle||"").trim(),finalScore=Number(p.finalScore),moduleScores=Array.isArray(p.moduleScores)?p.moduleScores.map(Number).slice(0,6):[],project=typeof p.project==="object"&&p.project?p.project:{},receipt=String(p.mpesaReceipt||"").trim().toUpperCase();
@@ -2345,8 +2387,34 @@ async function handleApi(req,res,url){
     const p=JSON.parse((await readBody(req))||"{}"),id=String(p.id||"").trim(),status=String(p.status||"").trim().toLowerCase();
     if(!id||!["paid_verified","rejected"].includes(status)){sendJson(res,400,{ok:false,error:"Request ID and status paid_verified or rejected are required."});return true;}
     const patch={status,payment_verified_at:new Date().toISOString(),payment_verified_by:"admin"};
-    if(supabaseConfigured){try{const {data,error}=await supabase.from("ai_certification_requests").update(patch).eq("id",id).select("*").single();if(error)throw error;sendJson(res,200,{ok:true,request:data});return true;}catch(error){console.error("AI certification payment update error:",error);sendJson(res,500,{ok:false,error:"Certification payment status could not be updated."});return true;}}
-    const rows=await readJsonStore("ai-certification-requests.json"),found=rows.find(x=>String(x.id)===id);if(!found){sendJson(res,404,{ok:false,error:"Certification request not found."});return true;}Object.assign(found,patch);await fs.writeFile(path.join(DATA_DIR,"ai-certification-requests.json"),JSON.stringify(rows,null,2));sendJson(res,200,{ok:true,request:found});return true;
+    if(supabaseConfigured){try{
+      const {data:existing,error:lookupError}=await supabase.from("ai_certification_requests").select("id,payment_provider").eq("id",id).maybeSingle();
+      if(lookupError)throw lookupError;
+      if(!existing){sendJson(res,404,{ok:false,error:"Certification request not found."});return true;}
+      if(String(existing.payment_provider||"").toLowerCase()==="paystack"){sendJson(res,409,{ok:false,error:"Paystack payments must be verified directly with Paystack. They cannot be approved through the M-Pesa receipt workflow."});return true;}
+      const {data,error}=await supabase.from("ai_certification_requests").update(patch).eq("id",id).select("*").single();
+      if(error)throw error;sendJson(res,200,{ok:true,request:data});return true;
+    }catch(error){console.error("AI certification payment update error:",error);sendJson(res,500,{ok:false,error:"Certification payment status could not be updated."});return true;}}
+    const rows=await readJsonStore("ai-certification-requests.json"),found=rows.find(x=>String(x.id)===id);
+    if(!found){sendJson(res,404,{ok:false,error:"Certification request not found."});return true;}
+    if(String(found.payment_provider||"").toLowerCase()==="paystack"){sendJson(res,409,{ok:false,error:"Paystack payments must be verified directly with Paystack. They cannot be approved through the M-Pesa receipt workflow."});return true;}
+    Object.assign(found,patch);await fs.writeFile(path.join(DATA_DIR,"ai-certification-requests.json"),JSON.stringify(rows,null,2));sendJson(res,200,{ok:true,request:found});return true;
+  }
+  if(req.method==="POST"&&url.pathname==="/api/admin/ai-certification-eligibility"){
+    if(!verifyAdminSession(req)){sendJson(res,401,{ok:false,error:"Admin login required."});return true;}
+    const p=JSON.parse((await readBody(req))||"{}"),id=String(p.id||"").trim();
+    if(!id){sendJson(res,400,{ok:false,error:"Certification request ID is required."});return true;}
+    if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Eligibility review requires the permanent certification database."});return true;}
+    try{
+      const {data:request,error}=await supabase.from("ai_certification_requests").select("id,status,payment_provider,module_scores,final_score,project_title,project_evidence").eq("id",id).maybeSingle();
+      if(error)throw error;
+      if(!request||String(request.payment_provider||"").toLowerCase()!=="paystack"||request.status!=="paid_verified"){sendJson(res,404,{ok:false,error:"A Paystack-paid certification request was not found."});return true;}
+      const scores=Array.isArray(request.module_scores)?request.module_scores.map(Number):[];
+      if(scores.length!==6||scores.some(v=>!Number.isFinite(v)||v<70)||!Number.isFinite(Number(request.final_score))||Number(request.final_score)<70||String(request.project_title||"").trim().length<3||String(request.project_evidence||"").trim().length<80){sendJson(res,400,{ok:false,error:"The saved assessment evidence does not meet the certification requirements. Do not approve eligibility."});return true;}
+      const {data,error:updateError}=await supabase.from("ai_certification_requests").update({eligibility_verified_at:new Date().toISOString(),eligibility_verified_by:"admin"}).eq("id",id).eq("status","paid_verified").select("id,eligibility_verified_at").single();
+      if(updateError)throw updateError;
+      sendJson(res,200,{ok:true,request:data,message:"Assessment eligibility approved. The learner may now generate the certificate."});return true;
+    }catch(error){console.error("AI certification eligibility review error:",error);sendJson(res,500,{ok:false,error:"Eligibility review could not be saved."});return true;}
   }
   if(req.method==="POST"&&url.pathname==="/api/ai/certificates"){
     const p=JSON.parse((await readBody(req))||"{}"),requestId=String(p.requestId||"").trim();
@@ -2354,7 +2422,8 @@ async function handleApi(req,res,url){
     let request=null;
     if(supabaseConfigured){try{const {data,error}=await supabase.from("ai_certification_requests").select("*").eq("id",requestId).eq("status","paid_verified").maybeSingle();if(error)throw error;request=data;}catch(error){console.error("AI certificate request lookup error:",error);sendJson(res,500,{ok:false,error:"Certification payment verification could not be checked."});return true;}}
     else request=(await readJsonStore("ai-certification-requests.json")).find(x=>String(x.id)===requestId&&x.status==="paid_verified");
-    if(!request){sendJson(res,403,{ok:false,error:"Certificate issuance is locked. The KSh 250 payment must be verified by CBE Nexus first."});return true;}
+    if(!request){sendJson(res,403,{ok:false,error:"Certificate issuance is locked. The certification payment must be verified by CBE Nexus first."});return true;}
+    if(String(request.payment_provider||"").toLowerCase()==="paystack"&&!request.eligibility_verified_at){sendJson(res,403,{ok:false,error:"Payment is verified. Certificate issuance is pending CBE Nexus review of your assessment scores and final project."});return true;}
     const certificateId="CBEN-AI-"+new Date().getFullYear()+"-"+crypto.randomBytes(5).toString("hex").toUpperCase(),issuedAt=new Date().toISOString();
     const avg=Math.round(Number(request.module_scores.reduce((a,b)=>a+Number(b),0))/6),grade=Number(request.final_score)>=80?"A":Number(request.final_score)>=70?"B":"C";
     const competencies=Array.isArray(p.competencies)?p.competencies.map(String).slice(0,20):["AI literacy","Applied AI workflows","Critical evaluation","Responsible AI","Practical problem solving"];
