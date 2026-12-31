@@ -34,6 +34,10 @@ jobs:
           node-version: 20
       - name: Validate Afghanistan notes pack syntax
         run: node --check country-online-notes-afghanistan-comprehensive.js
+      - name: Runtime-test Afghanistan grade and subject coverage
+        run: node scripts/test-afghanistan-notes-pack.js
+      - name: Validate Afghanistan Biology source pack syntax
+        run: node --check country-online-notes-asia-batch-01-learning-studio.js
       - name: Validate Afghanistan Biology source pack syntax
         run: node --check country-online-notes-asia-batch-01-learning-studio.js
       - name: Run country notes inventory
