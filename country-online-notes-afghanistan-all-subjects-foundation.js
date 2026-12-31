@@ -149,7 +149,17 @@ for(const [subject,spec] of ranges){
     {q:u.question,a:u.answer,marks:3},
     {q:"Apply the main idea of this chapter to a new, realistic situation. Explain your reasoning.",a:"Identify the relevant principle, describe the situation accurately, apply the principle step by step and state any assumption or limitation.",marks:4},
     {q:"State one common error a learner could make in this topic and explain how to avoid it.",a:"Do not rely on memorisation alone. Check the meaning, use the taught method or source, and review the answer against the task.",marks:3},
-    {q:"Summarise the chapter using its key vocabulary.",a:u.idea+" "+u.teach,marks:4}
+    {q:"Summarise the chapter using its key vocabulary.",a:u.idea+" "+u.teach,marks:4},
+    {q:"Explain why the main idea in this chapter matters beyond the classroom.",a:"Connect the concept to a real decision, task or situation; explain the benefit of understanding it and avoid claims that are not supported by evidence.",marks:3},
+    {q:"Identify the most important piece of evidence or information in the worked example.",a:"Select the detail that directly supports the explanation, state what it shows and explain why it is relevant.",marks:3},
+    {q:"Compare the worked example with a different situation in which the same idea applies.",a:"State one similarity in the underlying principle and one difference in context, conditions or outcome.",marks:4},
+    {q:"Put the main steps of the chapter's method in the correct order.",a:"Begin by identifying the task, select the relevant information or source, apply the method carefully, check the result and communicate a conclusion.",marks:4},
+    {q:"Describe one question you would ask a teacher to deepen your understanding.",a:"Ask a focused question about a difficult term, an assumption, a step in the method or how the idea applies in another context.",marks:2},
+    {q:"Explain how the learning could be adapted for a different local community or setting.",a:"Identify which parts of the principle remain valid and which local conditions, language, resources or evidence need to be checked.",marks:4},
+    {q:"Write a short explanation of the topic for a younger learner.",a:"Use accurate simple language, define the main idea, give a suitable example and avoid removing an important condition or qualification.",marks:4},
+    {q:"Evaluate the limitation of using only one example to understand this topic.",a:"One example may not represent different conditions or experiences. Compare further examples and identify what evidence is still missing.",marks:3},
+    {q:"Create a labelled concept map showing how the chapter's main ideas connect.",a:"Place the central idea at the centre, connect the key terms with meaningful labelled links and check that each relationship is accurate.",marks:4},
+    {q:"State one way to check whether your own answer is accurate and complete.",a:"Compare the response with the task, check key facts or calculations against a trusted source or method, and confirm that each part of the question is answered.",marks:3}
    ];
    list.push({
     id,title:u.title,lessons:grade+" • "+subject+" • Afghanistan supplementary unit",
