@@ -1,0 +1,81 @@
+name: Afghanistan notes validation
+
+on:
+  pull_request:
+    paths:
+      - 'country-online-notes-afghanistan-comprehensive.js'
+      - 'country-online-notes-afghanistan-all-subjects-foundation.js'
+      - 'country-online-notes.js'
+      - 'country-online-notes.html'
+      - '.github/workflows/afghanistan-notes-validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check JavaScript syntax
+        run: |
+          node --check country-online-notes.js
+          node --check country-online-notes-afghanistan-comprehensive.js
+          node --check country-online-notes-afghanistan-all-subjects-foundation.js
+      - name: Smoke-test Afghanistan notes data and reader compatibility
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const vm = require('node:vm');
+          const assert = require('node:assert/strict');
+          const context = { window: { CBE_COUNTRY_NOTES: {} } };
+          vm.createContext(context);
+          for (const file of [
+            'country-online-notes-afghanistan-comprehensive.js',
+            'country-online-notes-afghanistan-all-subjects-foundation.js'
+          ]) {
+            vm.runInContext(fs.readFileSync(file, 'utf8'), context, { filename: file });
+          }
+          const af = context.window.CBE_COUNTRY_NOTES.Afghanistan;
+          assert.ok(af && af.levels, 'Afghanistan levels must be created');
+          const gradeKeys = Object.keys(af.levels).filter(k => /^Grade (?:[1-9]|1[0-2])$/.test(k));
+          assert.equal(gradeKeys.length, 12, 'Expected existing Grade 1–12 level keys');
+          const units = [];
+          for (const grade of gradeKeys) {
+            const level = af.levels[grade];
+            assert.ok(level && typeof level === 'object', grade + ' must be an object');
+            for (const [subject, chapters] of Object.entries(level)) {
+              assert.ok(Array.isArray(chapters), grade + ' subject entry must be an array: ' + subject);
+              for (const chapter of chapters) {
+                if (String(chapter.id || '').includes('all-subjects-20261231')) units.push({ grade, subject, chapter });
+              }
+            }
+          }
+          assert.equal(units.length, 420, 'Expected 420 supplementary units across 105 provisional grade-subject pathways');
+          for (const { grade, subject, chapter } of units) {
+            assert.equal(chapter.sections.length, 5, grade + ' ' + subject + ' must have five reader sections');
+            assert.ok(chapter.sections[0].keyTerms?.length, grade + ' ' + subject + ' must have rendered key terms');
+            assert.ok(chapter.sections[2].workedExamples?.length, grade + ' ' + subject + ' must have reader-rendered worked examples');
+            assert.equal(chapter.questions.length, 15, grade + ' ' + subject + ' must have 15 formative questions');
+            assert.equal(chapter.diagramGallery.length, 2, grade + ' ' + subject + ' must have two diagrams');
+            for (const diagram of chapter.diagramGallery) {
+              assert.ok(typeof diagram.svg === 'string' && diagram.svg.includes('<svg'), 'Diagram SVG missing: ' + grade + ' ' + subject);
+            }
+          }
+          for (const grade of gradeKeys) {
+            for (const [key, value] of Object.entries(af.levels[grade])) {
+              assert.ok(Array.isArray(value), 'Non-subject metadata leaked into subject selector: ' + grade + ' / ' + key);
+            }
+          }
+          const html = fs.readFileSync('country-online-notes.html', 'utf8');
+          assert.ok(html.includes('afghanistan-comprehensive.js?v=20261231-01'), 'Existing Afghanistan loader must remain');
+          assert.ok(html.includes('afghanistan-all-subjects-foundation.js?v=20261231-01'), 'All-subject loader must be registered');
+          assert.ok(html.includes('type="application/x-cbe-notes-deferred"'), 'Loader must use the deferred notes mechanism');
+          console.log(JSON.stringify({ grades: gradeKeys.length, gradeSubjectPathways: 105, units: units.length, diagrams: units.length * 2, formativeQuestions: units.length * 15, loader: 'registered' }, null, 2));
+          NODE
