@@ -1706,6 +1706,48 @@ async function handleApi(req,res,url){
       sendJson(res,200,{ok:true,status:"paid",resourceId:resource.id,title:resource.title,downloadUrl,expiresIn:300,currency:purchase.currency||resource.currency||"KES",amount:Number(purchase.amount||0)});return true;
     }catch(error){console.error("Resource Paystack verification error:",error);sendJson(res,500,{ok:false,error:"Paystack payment could not be verified securely."});return true;}
   }
+  if(req.method==="POST"&&url.pathname==="/api/cv/paystack/checkout"){
+    try{
+      if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Secure CV checkout requires Supabase."});return true;}
+      const secret=String(process.env.PAYSTACK_SECRET_KEY||"").trim();
+      if(!secret){sendJson(res,503,{ok:false,error:"International card checkout is not configured yet. Please contact CBE Nexus support."});return true;}
+      const p=JSON.parse((await readBody(req))||"{}"),email=String(p.email||"").trim().toLowerCase(),pkg=String(p.package||"").trim().toLowerCase();
+      const prices={basic:2,classic:4,professional:8};
+      if(!Object.prototype.hasOwnProperty.call(prices,pkg)||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){sendJson(res,400,{ok:false,error:"Choose a valid CV package and enter a valid email address."});return true;}
+      const amount=prices[pkg],reference="CBECV-"+crypto.randomBytes(18).toString("hex");
+      const origin=String(process.env.PUBLIC_SITE_URL||"https://cbenexus.com").replace(/\/$/,"");
+      const response=await fetch("https://api.paystack.co/transaction/initialize",{method:"POST",headers:{"Authorization":"Bearer "+secret,"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email,amount:amount*100,currency:"USD",reference,callback_url:origin+"/professional-cv-writing.html?cv_payment_reference="+encodeURIComponent(reference),metadata:{product:"cbe_nexus_cv_builder",cv_package:pkg,amount_usd:amount.toFixed(2)}})});
+      const result=await response.json().catch(()=>({}));
+      if(!response.ok||!result.status||!result.data?.authorization_url)throw new Error(String(result.message||"Paystack could not initialize this transaction."));
+      const purchase=await savePayment({resource_id:"cv:"+pkg,customer_phone:"paystack:"+email,customer_email:email,amount,currency:"USD",payment_provider:"paystack",status:"pending",payment_reference:reference,checkout_request_id:"PAYSTACK-"+reference,merchant_request_id:"",result_code:null,result_desc:"Paystack CV checkout initialized",mpesa_receipt:null,transaction_time:null});
+      sendJson(res,200,{ok:true,authorizationUrl:result.data.authorization_url,reference,amount,currency:"USD",purchaseId:purchase.id});return true;
+    }catch(error){console.error("CV Paystack checkout initialization error:",error);sendJson(res,502,{ok:false,error:"International CV checkout could not be started securely. Please try again."});return true;}
+  }
+  if(req.method==="GET"&&url.pathname==="/api/cv/paystack/verify"){
+    try{
+      if(!supabaseConfigured){sendJson(res,503,{ok:false,error:"Payment verification is temporarily unavailable."});return true;}
+      const secret=String(process.env.PAYSTACK_SECRET_KEY||"").trim(),reference=String(url.searchParams.get("reference")||"").trim();
+      if(!secret){sendJson(res,503,{ok:false,error:"Paystack verification is not configured."});return true;}
+      if(!/^CBECV-[a-f0-9]{36}$/i.test(reference)){sendJson(res,400,{ok:false,error:"Invalid CV payment reference."});return true;}
+      const {data:purchase,error}=await supabase.from("purchases").select("*").eq("payment_reference",reference).maybeSingle();
+      if(error)throw error;
+      if(!purchase||String(purchase.payment_provider||"").toLowerCase()!=="paystack"||!/^cv:(basic|classic|professional)$/i.test(String(purchase.resource_id||""))||String(purchase.currency||"").toUpperCase()!=="USD"){sendJson(res,404,{ok:false,error:"No matching international CV order was found."});return true;}
+      const expected={basic:2,classic:4,professional:8}[String(purchase.resource_id).split(":")[1].toLowerCase()];
+      if(Number(purchase.amount)!==expected){sendJson(res,400,{ok:false,error:"The CV order amount does not match the selected package."});return true;}
+      if(["paid","completed","success"].includes(String(purchase.status||"").toLowerCase())){sendJson(res,200,{ok:true,paid:true,package:String(purchase.resource_id).split(":")[1],amount:expected,currency:"USD"});return true;}
+      const response=await fetch("https://api.paystack.co/transaction/verify/"+encodeURIComponent(reference),{headers:{"Authorization":"Bearer "+secret,"Accept":"application/json"}});
+      const result=await response.json().catch(()=>({})),tx=result.data||{};
+      if(!response.ok||!result.status){sendJson(res,502,{ok:false,error:"Paystack could not verify this transaction yet. Please retry shortly."});return true;}
+      const email=String(purchase.customer_email||String(purchase.customer_phone||"").replace(/^paystack:/i,"")).trim().toLowerCase();
+      const packageName=String(purchase.resource_id).split(":")[1].toLowerCase();
+      if(tx.status!=="success"||Number(tx.amount)!==expected*100||String(tx.currency||"").toUpperCase()!=="USD"||String(tx.reference||"")!==reference||String(tx.customer?.email||"").toLowerCase()!==email||String(tx.metadata?.product||"")!=="cbe_nexus_cv_builder"||String(tx.metadata?.cv_package||"").toLowerCase()!==packageName){
+        sendJson(res,200,{ok:true,paid:false,status:String(tx.status||"pending"),message:"Payment is not yet verified. Your CV download remains locked."});return true;
+      }
+      const {error:updateError}=await supabase.from("purchases").update({status:"paid",verified_at:new Date().toISOString(),result_code:0,result_desc:"Paystack CV payment verified",mpesa_receipt:reference,transaction_time:String(tx.paid_at||"")}).eq("id",purchase.id).eq("payment_reference",reference);
+      if(updateError)throw updateError;
+      sendJson(res,200,{ok:true,paid:true,package:packageName,amount:expected,currency:"USD"});return true;
+    }catch(error){console.error("CV Paystack verification error:",error);sendJson(res,500,{ok:false,error:"CV payment could not be verified securely."});return true;}
+  }
   if(req.method==="POST"&&url.pathname==="/api/mpesa/stk-push"){
     const p=JSON.parse((await readBody(req))||"{}");
     const phone=normalizeMpesaPhone(p.customerPhone||p.phone||"");
