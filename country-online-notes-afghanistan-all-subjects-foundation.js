@@ -139,7 +139,7 @@ for(const [subject,spec] of ranges){
  const [first,last]=spec.range; subjects++;
  for(let g=first;g<=last;g++){
   const grade="Grade "+g;
-  const level=grade+" — Afghanistan national textbook pathway (supplementary; verify current revised scheme)";
+  const level=grade;
   const lr=af.levels[level]||(af.levels[level]={});
   const list=lr[subject]||(lr[subject]=[]);
   grades++;
@@ -180,9 +180,7 @@ for(const [subject,spec] of ranges){
    });
    added++;
   });
-  lr.curriculumSource=source;lr.curriculumSourceUrl="https://moe.gov.af/index.php/dr/%D9%83%D8%AA%D8%A8-%D9%86%D8%B5%D8%A7%D8%A8-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%89";
-  lr.curriculumVerification="Provisional supplementary grade/subject mapping. Verify the current revised 2026 syllabus, school stream, provincial implementation and language edition before describing as curriculum-complete.";
-  lr.notice=notice;
+
  }
 }
 af.allSubjectsExpansion={version:"2026-12-31-foundation-01",status:"Coordinated supplementary foundation pack added; teacher validation and chapter-by-chapter deepening required",subjects:subjects,gradeSubjectPathways:grades,unitsAdded:added,languageReviewRequired:["Dari","Pashto","English","Arabic","Uzbeki","Balochi","Pashayi"],coverageNote:"Includes language, religious studies, humanities, practical, digital and creative learning pathways listed for verification. Not every pathway is asserted to be prescribed at every grade.",qualityGate:"Do not mark a subject complete until each unit is checked against the current textbook contents, expanded with subject-specific worked examples and diagrams, and reviewed by an Afghanistan-based subject teacher."};
