@@ -15,7 +15,7 @@ af.curriculumVerification="Subject/grade coverage is cross-checked against the M
 af.languages="Dari and Pashto are principal teaching-language pathways; the textbook catalogue also lists English and third-language books including Uzbeki, Balochi and Pashayi in specified grades. This English-language supplementary pack must be localised and checked against the relevant language edition.";
 af.notice="Original CBE Nexus supplementary notes. Check the current Ministry-approved curriculum, school scheme and language edition. Do not treat these materials as official textbooks or examination marking schemes.";
 
-const courses={
+const mathCourses={
 "Grade 1":{
 "Mathematics":[
 ["Numbers and counting","Count objects one by one, match each object to one number word and understand that the final number tells how many objects are in the group. Compare groups by matching objects before using greater-than or less-than language. Write numerals clearly and keep their order stable when counting."],
