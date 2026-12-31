@@ -83,6 +83,7 @@ const profiles={
   officialLanguages:"Dari and Pashto are official state languages; several other regional languages have recognised status in areas where they are spoken.",
   instructionLanguages:"In the documented national school framework, the main language of teaching is Dari or Pashto, selected according to the predominant language of the local community. Some schools use both. Regional-language teaching is provided in relevant areas. Because education policy and access conditions have changed, families should confirm current arrangements with the local education authority.",
   officialSources:[
+   {name:"Afghanistan Ministry of Education — Official portal",url:"https://moe.gov.af/en",body:"Official ministry website for national school education, policy and ministry services."},
    {name:"Afghanistan Ministry of Education — National Education Strategic Plan III",url:"https://moe.gov.af/sites/default/files/2019-05/NESP%20III%20English%20-%20Final%20-%2027-03-2017.pdf",body:"Ministry plan describing Dari and Pashto as the principal school media of instruction and regional-language provision."},
    {name:"Ministry of Justice — Constitution of Afghanistan",url:"https://moj.gov.af/index.php/en/enforced-constitution-afghanistan",body:"Constitutional language provisions; verify current legal and administrative status."}
   ],
@@ -92,6 +93,7 @@ const profiles={
   officialLanguages:"Arabic and Tamazight are national/official languages; French and English are also taught as foreign languages.",
   instructionLanguages:"Arabic is the legally specified language of instruction in public and private education. Tamazight is introduced where there is demand and provision, particularly in relevant regions. French and English are taught as foreign languages; their use as a subject or academic language should not be confused with the general medium of instruction.",
   officialSources:[
+   {name:"Algeria Ministry of National Education — Official portal",url:"https://www.education.gov.dz/",body:"Official government portal of the Ministry of National Education."},
    {name:"Prime Minister of Algeria — National Education Orientation Law",url:"https://www.premier-ministre.gov.dz/fr/document/loi-n0-08-04-portant-loi-d-orientation-sur-l-education-nationale",body:"Articles 33–35 specify Arabic as the language of instruction and provide for Tamazight and foreign-language teaching."}
   ],
   verifiedAt:"2026-11-17"
@@ -100,6 +102,7 @@ const profiles={
   officialLanguages:"Portuguese is the principal official language of schooling; Angola's national languages are also supported.",
   instructionLanguages:"Portuguese is the statutory general language of instruction. The Basic Law of the Education and Teaching System also provides for the expansion and use of Angolan national languages and sign language in education, subject to implementing rules. Foreign-language schools may teach in their own country's official language while also teaching specified Angolan subjects.",
   officialSources:[
+   {name:"Angola Ministry of Education — Official portal",url:"https://med.gov.ao/",body:"Official Ministry of Education portal for national education policy, programmes and announcements."},
    {name:"Angola — Law 32/20, Basic Law of the Education and Teaching System",url:"https://sys.portais.gov.ao/uploads/13lei_32_20_de_12_de_agosto_lei_de_bases_de_educacao_e_ensino_alteracao_a_lei_17_137004928963237a670211f_16_compressed_28b9365abc.pdf",body:"Article 16 sets Portuguese as the teaching language and provides for national languages and sign language."}
   ],
   verifiedAt:"2026-11-17"
