@@ -889,6 +889,60 @@
   }
 }
 </style>
+
+<style id="cbe-mobile-header-button-layout">
+/* Phone header: compact blue navigation pills on the red bar, with resource pills on white below. */
+@media (max-width: 760px) {
+  .site-header.cbe-header-v2 { display:flex!important; flex-direction:column!important; width:100%!important; overflow:visible!important; }
+  .site-header.cbe-header-v2 .cbe-brandbar { display:none!important; }
+  .site-header.cbe-header-v2 .main-nav.cbe-primary-nav {
+    display:block!important; width:100%!important; min-width:0!important;
+    margin:0!important; padding:7px 5px!important; box-sizing:border-box!important;
+    background:#c82020!important; border:0!important;
+  }
+  .site-header.cbe-header-v2 .cbe-primary-nav .nav-menu {
+    display:flex!important; flex-flow:row wrap!important; justify-content:center!important;
+    align-items:center!important; gap:4px!important; width:100%!important;
+    margin:0 auto!important; padding:0!important;
+  }
+  .site-header.cbe-header-v2 .cbe-primary-nav .nav-link,
+  .site-header.cbe-header-v2 .cbe-primary-nav .nav-dropdown > summary {
+    display:inline-flex!important; align-items:center!important; justify-content:center!important;
+    min-height:25px!important; padding:4px 8px!important; margin:0!important;
+    border:1px solid rgba(255,255,255,.75)!important; border-radius:7px!important;
+    background:#0754a6!important; color:#fff!important; font-size:9px!important;
+    font-weight:800!important; line-height:1.15!important; white-space:nowrap!important;
+    box-shadow:0 1px 2px rgba(0,0,0,.2)!important;
+  }
+  .site-header.cbe-header-v2 .cbe-primary-nav .nav-dropdown { margin:0!important; }
+  .site-header.cbe-header-v2 .cbe-primary-nav .dropdown-panel,
+  .site-header.cbe-header-v2 .cbe-primary-nav .global-resources-country-panel {
+    z-index:10000!important; max-width:calc(100vw - 18px)!important;
+  }
+  .site-header.cbe-header-v2 .cbe-header-search { display:none!important; }
+  .site-header.cbe-header-v2 .top-strip.cbe-resource-strip {
+    display:flex!important; flex-flow:row wrap!important; justify-content:center!important;
+    align-items:center!important; gap:4px!important; width:100%!important;
+    min-width:0!important; box-sizing:border-box!important;
+    padding:6px 5px!important; margin:0!important; background:#fff!important;
+    border-bottom:1px solid #d7dce2!important;
+  }
+  .site-header.cbe-header-v2 .top-strip.cbe-resource-strip a {
+    display:inline-flex!important; align-items:center!important; justify-content:center!important;
+    min-height:25px!important; padding:4px 8px!important; margin:0!important;
+    border-radius:5px!important; font-size:9px!important; font-weight:800!important;
+    line-height:1.15!important; white-space:nowrap!important;
+  }
+}
+@media (max-width:380px) {
+  .site-header.cbe-header-v2 .cbe-primary-nav .nav-link,
+  .site-header.cbe-header-v2 .cbe-primary-nav .nav-dropdown > summary,
+  .site-header.cbe-header-v2 .top-strip.cbe-resource-strip a {
+    font-size:8px!important; padding:4px 6px!important; min-height:23px!important;
+  }
+}
+</style>
+
 </head>
   <body>
     <a class="cbe-skip-link" href="#main-content">Skip to main content</a>
