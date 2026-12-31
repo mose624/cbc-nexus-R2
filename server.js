@@ -3350,10 +3350,34 @@ async function serveStatic(req,res,url){
     const examSlug=globalExamRoute[2].toLowerCase();
     const country=(globalSchools.countries||[]).find(c=>c.slug===countrySlug);
     const examSlugify=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-    const profile=country&&(globalSchools.countryData&&globalSchools.countryData[countrySlug]||{});
+    // Use the same merged country profile as the country-page renderer.
+    // Otherwise the page can generate a detailed exam slug that this route handler
+    // cannot resolve because the Node bootstrap registry is intentionally empty.
+    const profile=country?{
+      ...(globalSchools.countryData&&globalSchools.countryData[countrySlug]||{}),
+      ...((await getCountrySeoProfiles())[countrySlug]||{})
+    }:{};
     const curated=Array.isArray(profile&&profile.exams)?profile.exams.map(item=>item&&item.name).filter(Boolean):[];
     const listed=[...curated,...(Array.isArray(countryExamSeoIndex[countrySlug])?countryExamSeoIndex[countrySlug]:[])];
-    const examName=listed.find(name=>examSlugify(name)===examSlug);
+    // Preserve the two legacy Namibia URLs (and short NSSCO/NSSCAS aliases)
+    // while consolidating them on the current detailed qualification slugs.
+    const legacyExamAliases=countrySlug==="namibia"?{
+      "amibia-enior-ertiicate-rdinary-evel":"NSSCO",
+      "amibia-enior-ertiicate-dvanced-bsidiary-evel":"NSSCAS",
+      "nssco":"NSSCO",
+      "nsscas":"NSSCAS"
+    }:{};
+    const aliasCode=legacyExamAliases[examSlug];
+    const aliasName=aliasCode&&listed.find(name=>new RegExp("\\("+aliasCode+"\\)$","i").test(String(name).trim()));
+    const examName=aliasName||listed.find(name=>examSlugify(name)===examSlug);
+    if(aliasCode&&examName){
+      const canonicalExamSlug=examSlugify(examName);
+      if(canonicalExamSlug!==examSlug){
+        res.writeHead(301,{"Location":"/global-exams/"+countrySlug+"/"+canonicalExamSlug,"Cache-Control":"public, max-age=86400"});
+        res.end();
+        return;
+      }
+    }
     if(!country||!examName){
       res.writeHead(404,{"Content-Type":"text/html; charset=utf-8","Cache-Control":"public, max-age=300"});
       res.end("<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,follow\"><title>Examination page not found | CBE Nexus</title></head><body><main><h1>Examination page not found</h1><p>This examination is not currently listed in the CBE Nexus country examination index.</p><a href=\"/global-schools\">Browse country education profiles</a></main></body></html>");
