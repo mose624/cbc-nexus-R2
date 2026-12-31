@@ -955,7 +955,16 @@
 }
 @media(max-width:380px){.site-header .main-nav.cbe-primary-nav .nav-menu{gap:3px!important;padding:4px!important}.site-header .main-nav.cbe-primary-nav .nav-menu>a,.site-header .main-nav.cbe-primary-nav .nav-menu>details>summary,.hero-resource-buttons a,.hero-resource-buttons button{font-size:8px!important;padding:4px 5px!important}}
 </style>
-<style id="cbe-mobile-hide-about-long-description">@media(max-width:760px){#about .info-layout>div:first-child>p:not(.eyebrow){display:none!important}}</style></head>
+<style id="cbe-mobile-hide-about-long-description">@media(max-width:760px){#about .info-layout>div:first-child>p:not(.eyebrow){display:none!important}}</style><style id="cbe-mobile-hide-about-long-description-final">
+@media screen and (max-device-width:760px),
+       screen and (pointer:coarse) and (max-width:1300px){
+  #about .info-layout > div:first-child > p:not(.eyebrow),
+  #about .info-layout > div:first-child p:not(.eyebrow){
+    display:none!important;visibility:hidden!important;max-height:0!important;
+    height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;
+  }
+}
+</style></head>
   <body>
     <a class="cbe-skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header cbe-header-v2">
