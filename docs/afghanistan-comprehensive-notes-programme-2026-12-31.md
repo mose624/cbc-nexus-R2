@@ -67,5 +67,13 @@ These subjects must not be forced into one uniform pathway: language of instruct
 ### Inventory follow-up and correction
 The first generated inventory artifact exposed a runtime issue in the new pack: the Mathematics registry was named `courses` while the generator loop referenced `mathCourses`. This was corrected in commit `5b73c6708bf663c680cdf1af052d4bd454741b6c`. A new workflow run is queued to rerun syntax validation and the inventory. The first artifact also reported pre-existing loader errors in several other country packs; these must be triaged separately and must not be mistaken for missing country notes.
 
+
+### Reader-load and repository inventory verification
+- Fixed the Afghanistan Biology source pack's nine literal escaped-newline sequences; `node --check` now passes.
+- Fixed the inventory scanner to discover deferred `data-cbe-src` notes packs as well as ordinary `src` scripts.
+- The expanded inventory exposed two Ireland packs that replaced the entire global `CBE_COUNTRY_NOTES` object. Changed both to merge their Ireland course data into the existing library instead of resetting other countries.
+- The post-fix inventory artifact reports Afghanistan with 16 levels and the following loaded chapter-entry counts: Biology 30, Chemistry 21, Physics 21 and Mathematics 51. These are reader data-entry counts, not proof that every chapter is complete or curriculum-verified.
+- The repository-wide inventory still reports 31 script load errors in other packs; those remain a separate remediation queue. Afghanistan's new pack passes its standalone runtime test and is loaded in the inventory diagnostics.
+
 ## Completion standard
 A grade/subject pathway is complete only when all planned chapters have full teaching explanations, grade-appropriate examples, diagrams or other meaningful visual explanations, practice questions and worked answers, and has been checked against the correct current textbook/syllabus edition and Dari/Pashto terminology. A course index, country landing page, generic global unit or chapter title alone does not count as completed notes.
