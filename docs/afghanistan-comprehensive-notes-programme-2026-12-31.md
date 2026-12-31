@@ -63,5 +63,9 @@ These subjects must not be forced into one uniform pathway: language of instruct
 - UNICEF/UNESCO, *Afghanistan Education Situation Report 2025*: https://www.unicef.org/afghanistan/media/12691/file/Report_AFG_Education_PRINT_final-.pdf.pdf
 - Secondary catalogue transcription with direct book file references (cross-check against official portal): https://github.com/LiaBooks/Afghan-CurriculumBooks/blob/main/README.md
 
+
+### Inventory follow-up and correction
+The first generated inventory artifact exposed a runtime issue in the new pack: the Mathematics registry was named `courses` while the generator loop referenced `mathCourses`. This was corrected in commit `5b73c6708bf663c680cdf1af052d4bd454741b6c`. A new workflow run is queued to rerun syntax validation and the inventory. The first artifact also reported pre-existing loader errors in several other country packs; these must be triaged separately and must not be mistaken for missing country notes.
+
 ## Completion standard
 A grade/subject pathway is complete only when all planned chapters have full teaching explanations, grade-appropriate examples, diagrams or other meaningful visual explanations, practice questions and worked answers, and has been checked against the correct current textbook/syllabus edition and Dari/Pashto terminology. A course index, country landing page, generic global unit or chapter title alone does not count as completed notes.
