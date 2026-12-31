@@ -122,7 +122,8 @@
   root.CBE_COUNTRY_SEO_AUDIT = result;
   if (root.console && console.table) {
     console.log("CBE Nexus country SEO audit", summary);
-    console.table(issues);
+    console.table(rows.map(row => ({ country: row.name, slug: row.slug, score: row.score, grade: row.grade, priority: row.priority, issues: row.issues.length })));
+    console.log("Detailed issues: window.CBE_COUNTRY_SEO_AUDIT.issues");
     console.log("Full result: window.CBE_COUNTRY_SEO_AUDIT");
   }
   return result;
