@@ -88,7 +88,37 @@
     checks: ["country-specific title and description", "heading and introduction depth", "curriculum and authority context", "language and assessment pathway", "official HTTPS source links", "FAQs and topic coverage", "verification date", "exact duplicate title/description/introduction"],
     limitations: "Static data audit only. It does not test HTTP status, redirects, browser rendering, canonical response headers, indexability, mobile layout, live external links, or factual accuracy of source claims."
   };
+  const scoreFor = row => Math.max(0, 100 - row.issues.reduce((total, issue) => total + (issue.severity === "high" ? 12 : issue.severity === "medium" ? 6 : 2), 0));
+  rows.forEach(row => {
+    row.score = scoreFor(row);
+    row.grade = row.score >= 90 ? "A" : row.score >= 80 ? "B" : row.score >= 70 ? "C" : row.score >= 55 ? "D" : "F";
+    row.priority = row.issues.some(issue => issue.severity === "high") ? "high" : row.issues.some(issue => issue.severity === "medium") ? "medium" : row.issues.length ? "low" : "none";
+  });
+  summary.averageScore = rows.length ? Math.round(rows.reduce((sum, row) => sum + row.score, 0) / rows.length) : 0;
+  summary.scoreBands = {
+    excellent: rows.filter(row => row.score >= 90).length,
+    good: rows.filter(row => row.score >= 80 && row.score < 90).length,
+    needsWork: rows.filter(row => row.score >= 60 && row.score < 80).length,
+    critical: rows.filter(row => row.score < 60).length
+  };
+  summary.priorityCountries = rows.filter(row => row.priority === "high").length;
+  summary.limitations += " Scores are heuristic completeness indicators, not Google ranking scores or proof of factual accuracy.";
   const result = { summary, issues, countries: rows };
+  root.CBE_COUNTRY_SEO_AUDIT_EXPORT = function (format) {
+    const csvCell = value => '"' + String(value == null ? "" : value).replace(/"/g, '""') + '"';
+    const csv = ["country,slug,url,score,grade,priority,issue_count,high,medium,low",
+      ...rows.map(row => [row.name,row.slug,row.url,row.score,row.grade,row.priority,row.issues.length,
+        row.issues.filter(x => x.severity === "high").length,
+        row.issues.filter(x => x.severity === "medium").length,
+        row.issues.filter(x => x.severity === "low").length].map(csvCell).join(","))].join("\\n");
+    const payload = format === "csv" ? csv : JSON.stringify(result, null, 2);
+    const blob = new Blob([payload], { type: format === "csv" ? "text/csv;charset=utf-8" : "application/json;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = format === "csv" ? "cbe-nexus-196-country-seo-audit.csv" : "cbe-nexus-196-country-seo-audit.json";
+    link.click();
+    URL.revokeObjectURL(link.href);
+  };
   root.CBE_COUNTRY_SEO_AUDIT = result;
   if (root.console && console.table) {
     console.log("CBE Nexus country SEO audit", summary);
