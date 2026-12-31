@@ -3098,3 +3098,68 @@
   }
 }
 </style>
+
+
+<style id="cbe-mobile-desktop-density-final">
+/* Dense desktop-inspired layout on phones: smaller cards, tighter spacing,
+   compact typography, and more content visible without horizontal scrolling. */
+@media screen and (max-device-width:760px),
+       screen and (pointer:coarse) and (max-width:1300px) {
+  html,body{max-width:100%!important;overflow-x:hidden!important}
+  body{font-size:12px!important;line-height:1.4!important}
+  main,section,.container,.content-container,.page-container,.section-container{
+    box-sizing:border-box!important;min-width:0!important;
+  }
+  main{padding-left:7px!important;padding-right:7px!important}
+  section{margin-top:7px!important;margin-bottom:7px!important}
+  h1{font-size:clamp(17px,2.2vw,22px)!important;line-height:1.2!important;margin:5px 0 7px!important}
+  h2{font-size:clamp(15px,1.9vw,19px)!important;line-height:1.25!important;margin:5px 0 7px!important}
+  h3{font-size:13px!important;line-height:1.25!important;margin:4px 0 6px!important}
+  h4,h5{font-size:12px!important;line-height:1.25!important;margin:4px 0!important}
+  p,li,label,small{line-height:1.4!important}
+  p{margin-top:4px!important;margin-bottom:5px!important}
+  .card,.info-card,.resource-card,.course-card,.feature-card,
+  [class*="-card"],[class*="-panel"]{
+    box-sizing:border-box!important;min-width:0!important;
+    padding:8px!important;margin-top:5px!important;margin-bottom:5px!important;
+    border-radius:8px!important;
+  }
+  .card-grid,.resource-grid,.course-grid,.feature-grid,
+  [class*="-grid"]{
+    column-gap:6px!important;row-gap:6px!important;
+  }
+  button,.btn,a.button,input[type="submit"],input[type="button"]{
+    box-sizing:border-box!important;min-height:28px!important;
+    padding:5px 8px!important;font-size:10.5px!important;line-height:1.2!important;
+    border-radius:6px!important;
+  }
+  input,select,textarea{max-width:100%!important;box-sizing:border-box!important}
+  .eyebrow{font-size:9px!important;letter-spacing:.04em!important}
+  .site-footer{padding:10px 8px!important}
+  /* Keep the homepage's three dashboard areas side-by-side like a compact desktop. */
+  #dashboard.portal-dashboard{
+    grid-template-columns:minmax(0,30fr) minmax(0,40fr) minmax(0,30fr)!important;
+    gap:3px!important;padding:3px!important;
+  }
+  #dashboard.portal-dashboard>.portal-main,
+  #dashboard.portal-dashboard>.portal-sidebar,
+  #dashboard.portal-dashboard>.portal-rightbar.country-resource-panel{
+    padding:5px!important;border-radius:6px!important;
+  }
+  #dashboard.portal-dashboard>.portal-main h1,
+  #dashboard.portal-dashboard>.portal-main h2{font-size:clamp(11px,1.8vw,15px)!important;line-height:1.25!important}
+  #dashboard.portal-dashboard>.portal-main p{font-size:10px!important;line-height:1.35!important}
+  #dashboard.portal-dashboard>.portal-main .portal-category-grid>a,
+  #dashboard.portal-dashboard>.portal-main .portal-category-grid>a strong,
+  #dashboard.portal-dashboard>.portal-main .portal-category-grid>a span{font-size:9px!important;line-height:1.25!important}
+  #dashboard.portal-dashboard>.portal-sidebar .grade-toggle,
+  #dashboard.portal-dashboard>.portal-sidebar .subject-dropdown,
+  #dashboard.portal-dashboard>.portal-sidebar .portal-menu-group>strong,
+  #dashboard.portal-dashboard>.portal-sidebar .subject-dropdown-label{font-size:9px!important;line-height:1.25!important}
+  #dashboard.portal-dashboard>.portal-rightbar .country-resource-button{font-size:9px!important;line-height:1.25!important;padding:4px!important}
+  .cbe-learning-guide-card,.cbe-learning-example,.cbe-learning-check,
+  .cbe-studio-planner,.university-snapshot-card{padding:6px!important}
+  .cbe-learning-guide-card h3,.university-snapshot-card h3{font-size:11px!important}
+  .cbe-learning-guide-card p,.university-snapshot-card p{font-size:10px!important}
+}
+</style>
