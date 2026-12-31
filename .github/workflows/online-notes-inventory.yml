@@ -32,6 +32,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Validate Afghanistan notes pack syntax
+        run: node --check country-online-notes-afghanistan-comprehensive.js
       - name: Run country notes inventory
         run: node scripts/audit-online-notes-inventory.js
       - name: Upload inventory reports
