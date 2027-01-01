@@ -30,7 +30,22 @@
     ["su", "Basa Sunda"], ["sv", "Svenska"], ["ta", "தமிழ்"], ["te", "తెలుగు"],
     ["th", "ไทย"], ["tr", "Türkçe"], ["uk", "Українська"], ["ur", "اردو"],
     ["uz", "Oʻzbekcha"], ["vi", "Tiếng Việt"], ["cy", "Cymraeg"],
-    ["xh", "isiXhosa"], ["yo", "Yorùbá"], ["zu", "isiZulu"]
+    ["xh", "isiXhosa"], ["yo", "Yorùbá"], ["zu", "isiZulu"],
+    ["arz", "مصرى (Egyptian Arabic)"], ["as", "অসমীয়া"], ["ast", "Asturianu"],
+    ["ay", "Aymar aru"], ["ban", "Basa Bali"], ["bcl", "Bikol Central"],
+    ["be-tarask", "Беларуская (тарашкевіца)"], ["bew", "Betawi"], ["ceb", "Cebuano"],
+    ["ckb", "کوردی (Sorani)"], ["diq", "Zazaki"], ["dv", "ދިވެހިބަސް"],
+    ["eo", "Esperanto"], ["fur", "Furlan"], ["gn", "Avañe'ẽ"],
+    ["iba", "Jaku Iban"], ["ilo", "Ilokano"], ["kaa", "Qaraqalpaqsha"],
+    ["ks", "کٲشُر"], ["ku", "Kurdî"], ["lez", "Лезги"],
+    ["lij", "Ligure"], ["mi", "Māori"], ["mni-Mtei", "ꯃꯤꯇꯩ ꯂꯣꯟ"],
+    ["nqo", "ߒߞߏ"], ["pap", "Papiamentu"], ["pnb", "پنجابی (Shahmukhi)"],
+    ["qu", "Runa Simi"], ["rmy", "Romani čhib"], ["sat", "ᱥᱟᱱᱛᱟᱲᱤ"],
+    ["sco", "Scots"], ["sd", "سنڌي"], ["sh", "Srpskohrvatski"],
+    ["shi", "Taclḥit"], ["ti", "ትግርኛ"], ["tk", "Türkmençe"],
+    ["tt", "Татарча"], ["tum", "ChiTumbuka"], ["ug", "ئۇيغۇرچە"],
+    ["vec", "Vèneto"], ["wuu", "吴语"], ["xmf", "მარგალური"],
+    ["za", "Vahcuengh"], ["zgh", "Tamazight"], ["yue", "粵語"]
   ];
   const included = languages.map(item => item[0]).filter(code => code !== "en").join(",");
   const savedKey = "cbe-nexus-language";
