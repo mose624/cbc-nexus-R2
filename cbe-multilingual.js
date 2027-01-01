@@ -57,13 +57,13 @@
     const style = document.createElement("style");
     style.id = "cbe-i18n-styles";
     style.textContent = [
-      "#cbe-language-control{position:fixed;z-index:2147483000;top:10px;right:12px;display:flex;align-items:center;gap:7px;padding:6px 9px;background:#fff;border:1px solid #cbd5e1;border-radius:999px;box-shadow:0 3px 14px rgba(15,23,42,.15);font:600 13px/1.2 system-ui,-apple-system,Segoe UI,sans-serif;color:#17324b;max-width:min(250px,calc(100vw - 24px))}",
-      "#cbe-language-control label{white-space:nowrap}#cbe-language-select{max-width:170px;min-width:0;border:0;background:transparent;color:#123b5b;font:600 13px system-ui;outline-offset:3px;cursor:pointer}",
-      "#cbe-language-control select option{font-size:14px}#cbe-language-status{position:absolute;top:calc(100% + 5px);right:0;background:#fff;border:1px solid #dbe5ef;border-radius:8px;padding:5px 8px;font-size:11px;font-weight:500;white-space:normal;width:230px;box-shadow:0 2px 8px rgba(15,23,42,.1);display:none}",
+      "#cbe-language-control{position:fixed;z-index:2147483000;top:10px;right:12px;display:flex;align-items:center;gap:4px;padding:3px 6px;background:#facc15;border:1px solid #eab308;border-radius:999px;box-shadow:0 2px 8px rgba(15,23,42,.16);font:600 11px/1.1 system-ui,-apple-system,Segoe UI,sans-serif;color:#332400;max-width:min(205px,calc(100vw - 20px))}",
+      "#cbe-language-control label{white-space:nowrap;font-size:12px}#cbe-language-select{max-width:142px;min-width:0;border:0;background:transparent;color:#332400;font:600 11px system-ui;outline-offset:2px;cursor:pointer}",
+      "#cbe-language-control select option{font-size:13px}#cbe-language-status{position:absolute;top:calc(100% + 5px);right:0;background:#fff;border:1px solid #dbe5ef;border-radius:8px;padding:5px 8px;font-size:11px;font-weight:500;white-space:normal;width:230px;box-shadow:0 2px 8px rgba(15,23,42,.1);display:none}",
       "#cbe-language-control[data-status='error'] #cbe-language-status,#cbe-language-control[data-status='loading'] #cbe-language-status{display:block}",
       "#cbe-google-translate-host{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}",
       ".goog-te-banner-frame.skiptranslate{display:none!important}body{top:0!important}.goog-te-gadget{font-size:0!important}.goog-logo-link{display:none!important}",
-      "@media(max-width:600px){#cbe-language-control{top:8px;right:8px;padding:5px 7px;gap:4px;font-size:12px}#cbe-language-select{max-width:138px;font-size:12px}}"
+      "@media(max-width:600px){#cbe-language-control{top:8px;right:8px;padding:3px 5px;gap:3px;font-size:10px;max-width:min(180px,calc(100vw - 16px))}#cbe-language-control label{font-size:11px}#cbe-language-select{max-width:120px;font-size:10px}}"
     ].join("");
     document.head.appendChild(style);
   }
