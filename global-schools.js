@@ -200,7 +200,6 @@ function renderCountry(){
  portalNav.classList.add("gs-country-portal-nav");portalNav.setAttribute("aria-label","Country education and career dashboard");portalNav.replaceChildren();
  const countryQuery=encodeURIComponent(c.name);
  const portalItems=[
-  {label:"📘 Education Profile",url:"#profile"},
   {label:"🏛️ National Examinations",url:"#exams"},
   {label:"📚 Curriculum & Syllabus",url:"#curriculum"},
   {label:"🏫 School Directory",url:"#schools"},
@@ -373,7 +372,13 @@ function renderCountry(){
    parent.insertBefore(learningHub,countryLayout);
    parent.insertBefore(marketplace,countryLayout);
    const main=countryLayout.querySelector(".gs-main-content");
-   if(main)parent.insertBefore(main,countryLayout);
+   if(main){
+    parent.insertBefore(main,countryLayout);
+    // The yellow learning dashboard is the sole country landing page. Remove the
+    // duplicate legacy Country profile panel that used to appear immediately below it.
+    const duplicateProfileSection=main.querySelector("#profile");
+    if(duplicateProfileSection)duplicateProfileSection.remove();
+   }
    countryLayout.remove();
   }
   if(legacyIntro)legacyIntro.remove();
