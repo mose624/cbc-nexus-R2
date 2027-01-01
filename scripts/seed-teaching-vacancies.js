@@ -44,7 +44,14 @@ async function main() {
     .from("teaching_vacancies")
     .delete()
     .eq("country", "New Zealand");
-  if (staleNzError) throw new Error("[vacancy-seed] Could not refresh New Zealand vacancies: " + (staleNzError.message || staleNzError));
+  if (staleNzError) {
+    const message = String(staleNzError.message || staleNzError);
+    if (/could not find the table|relation .* does not exist|schema cache/i.test(message)) {
+      console.warn("[vacancy-seed] teaching_vacancies table is not present in Supabase yet. The local seed will continue to power the public board.");
+      return;
+    }
+    throw new Error("[vacancy-seed] Could not refresh New Zealand vacancies: " + message);
+  }
 
   const { data, error } = await supabase
     .from("teaching_vacancies")
