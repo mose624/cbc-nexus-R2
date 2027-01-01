@@ -123,6 +123,7 @@ function applyCountryLocale(slug){
  const foot=document.querySelector('.gs-footer');if(foot)foot.textContent=t.footer;
 }
 function routeSlug(){const m=location.pathname.match(/^\/global-schools\/([^/]+)\/?$/);return m?decodeURIComponent(m[1]).toLowerCase():"";}
+function countryFlagSymbol(c){const existing=String(c&&c.flag||"").trim();if(existing&&existing!=="🌍")return existing;const code=String(c&&c.code||"").trim().toUpperCase();if(/^[A-Z]{2}$/.test(code))return Array.from(code,ch=>String.fromCodePoint(127397+ch.charCodeAt(0))).join("");return "🌍";}
 function renderCountry(){
  refreshCountryData();
  const slug=routeSlug();if(!slug)return;
@@ -138,7 +139,7 @@ function renderCountry(){
  const countryExamNames=(d.exams||[]).map(item=>item&&item.name).filter(Boolean);
  const countryExamPhrase=countryExamNames.length?countryExamNames.slice(0,4).join(", "):"the national assessment pathway";
  text($("gsTitle"),c.name+" Education Resources & National Examinations");text($("gsIntro"),"Explore "+c.name+" education resources and prepare for "+countryExamPhrase+". Find curriculum guidance, online notes, revision resources, school information and official education links.");
- text($("countryFlag"),c.flag);text($("countryName"),d.seoHeading||c.name);text($("countrySub"),"Country education guide · /global-schools/"+c.slug);
+ const visibleCountryFlag=countryFlagSymbol(c);text($("countryFlag"),visibleCountryFlag);text($("countryName"),d.seoHeading||c.name);text($("countrySub"),"Country education guide · /global-schools/"+c.slug);
  text($("countryIntro"),d.seoIntro||("This page brings together source links and country-specific education information for "+c.name+". Do not treat a missing record as proof that no school, exam, vacancy or scholarship exists."));
  const hasCountryData=Boolean(d.sources?.length||d.schools?.length||d.exams?.length||d.curriculum||d.authority||d.officialLanguages||d.instructionLanguages||d.seoIntro||d.system);const status=$("countryStatus");status.replaceChildren();const badge=node("span","gs-status "+(hasCountryData?"partial":"missing"));badge.textContent=hasCountryData?"Country overview available — check each field and source":"Country profile under research — official details are not yet confirmed";status.appendChild(badge);
  // Country-specific online teaching and learning marketplace.
@@ -268,10 +269,10 @@ function renderCountry(){
   }).catch(()=>{});
  }
  const heroBrand=node("div","gs-country-learning-brand");
- const flagMark=node("span","gs-country-learning-flag");flagMark.textContent=c.flag||"🌍";
+ const flagMark=node("span","gs-country-learning-flag");flagMark.textContent=visibleCountryFlag;
  const brandText=node("strong");brandText.textContent=c.name+" Education Resources";
  heroBrand.append(flagMark,brandText);
- const flagStrip=node("div","gs-country-learning-flag-strip");const flagStripMark=node("span");flagStripMark.textContent=c.flag||"🌍";flagStripMark.setAttribute("aria-label",c.name+" flag");flagStrip.appendChild(flagStripMark);
+ const flagStrip=node("div","gs-country-learning-flag-strip");const flagStripMark=node("span");flagStripMark.textContent=visibleCountryFlag;flagStripMark.setAttribute("aria-label",c.name+" flag");flagStrip.appendChild(flagStripMark);
  const dashboardTop=node("div","gs-country-learning-topbar");
  const dashboardBrand=node("div","gs-country-learning-topbrand");dashboardBrand.append(heroBrand);
  const dashboardSearch=node("form","gs-country-learning-search");dashboardSearch.setAttribute("role","search");
