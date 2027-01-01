@@ -585,5 +585,9 @@ renderCountries("");
  // Wait until all deferred country profile and SEO data scripts have executed.
  // This ensures the initial country view and metadata use the complete 196-country registry.
  window.CBE_REFRESH_COUNTRY_DASHBOARD=renderCountry;
- window.addEventListener("load",()=>renderCountry(),{once:true});
+ // Paint the country dashboard as soon as the deferred script runs; do not wait for
+ // images and every other page resource to finish loading. Refresh once after all
+ // deferred country data scripts have completed so the latest profile data is used.
+ renderCountry();
+ document.addEventListener("DOMContentLoaded",()=>renderCountry(),{once:true});
 })();
