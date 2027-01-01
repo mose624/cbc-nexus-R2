@@ -3111,6 +3111,13 @@ async function injectChapterNavigation(html,pathname){
   }
 }
 
+function injectMultilingualSwitcher(html,pathname){
+  const pathName=String(pathname||"");
+  if(/^\\/admin(?:[-/]|$)|admin-console|admin-login/i.test(pathName)) return html;
+  if(html.includes("/cbe-multilingual.js")) return html;
+  const tag='<script src="/cbe-multilingual.js?v=20270101-1" defer></script>';
+  return String(html).replace(/<\\/body>/i,tag+"</body>");
+}
 async function serveStatic(req,res,url){
   if(req.method==="GET" && url.pathname==="/health"){
     res.writeHead(200,{"Content-Type":"text/plain; charset=utf-8","Cache-Control":"no-store"});
@@ -3548,7 +3555,7 @@ async function serveStatic(req,res,url){
       const countryImageScript='<script>(function(){const countryName='+JSON.stringify(country.name).replace(/</g,"\\u003c")+';const countryFlag='+JSON.stringify(country.flag||"🌍").replace(/</g,"\\u003c")+';const img=document.querySelector("img.cbe-context-image");if(!img)return;img.alt="Country image for "+countryName;img.loading="eager";img.decoding="async";img.referrerPolicy="no-referrer";const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",\\"":"&quot;"}[c]));const svg=\'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dff4ff"/><stop offset="1" stop-color="#b8d9ef"/></linearGradient></defs><rect width="1200" height="520" fill="url(#g)"/><circle cx="600" cy="195" r="118" fill="#ffffff" opacity=".8"/><text x="600" y="245" text-anchor="middle" font-size="150">\'+esc(countryFlag)+\'</text><text x="600" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="700" fill="#123b5b">\'+esc(countryName)+\'</text><text x="600" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#245b7b">CBE Nexus · Global Schools</text></svg>\';img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);const api="https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=1600&titles="+encodeURIComponent(countryName);fetch(api).then(r=>{if(!r.ok)throw new Error("Image lookup failed");return r.json()}).then(data=>{const pages=data&&data.query&&data.query.pages?Object.values(data.query.pages):[];const page=pages.find(item=>item&&item.thumbnail&&item.thumbnail.source);if(!page)return;img.src=page.thumbnail.source;img.alt="Representative image of "+countryName;const credit=document.createElement("a");credit.href="https://en.wikipedia.org/wiki/"+encodeURIComponent(page.title.replace(/ /g,"_"));credit.target="_blank";credit.rel="noopener noreferrer";credit.textContent="Image source and country details: "+countryName;credit.style.cssText="display:block;text-align:center;font-size:11px;margin:-14px auto 18px;color:#075080;font-weight:700";img.insertAdjacentElement("afterend",credit)}).catch(()=>{});})();</script>'
       html=html.replace("</body>",countryImageScript+"</body>");
     }
-    html=injectAccessibilityEnhancements(injectAdSenseTags(injectAnalyticsTags(injectPageMetadata(injectTrustedReferenceSection(html,url.pathname),url.pathname,req)),url.pathname));
+    html=injectMultilingualSwitcher(injectAccessibilityEnhancements(injectAdSenseTags(injectAnalyticsTags(injectPageMetadata(injectTrustedReferenceSection(html,url.pathname),url.pathname,req)),url.pathname)),url.pathname);
     res.writeHead(200,{"Content-Type":"text/html; charset=utf-8","Cache-Control":"public, max-age=300, must-revalidate"});
     res.end(html);
     return;
@@ -3576,7 +3583,7 @@ async function serveStatic(req,res,url){
       if (!data.toString("utf8").includes("resource-centre-bridge.js")) data = Buffer.from(data.toString("utf8").replace("</body>", bridgeScript + "</body>"));
     }
     const ext=path.extname(target).toLowerCase();
-    if(ext===".html"){let pageHtml=await injectChapterNavigation(data.toString("utf8"),url.pathname);pageHtml=injectAccessibilityEnhancements(injectAdSenseTags(injectAnalyticsTags(injectPageMetadata(injectTrustedReferenceSection(pageHtml,url.pathname),url.pathname,req)),url.pathname));data=Buffer.from(pageHtml);}
+    if(ext===".html"){let pageHtml=await injectChapterNavigation(data.toString("utf8"),url.pathname);pageHtml=injectMultilingualSwitcher(injectAccessibilityEnhancements(injectAdSenseTags(injectAnalyticsTags(injectPageMetadata(injectTrustedReferenceSection(pageHtml,url.pathname),url.pathname,req)),url.pathname)),url.pathname);data=Buffer.from(pageHtml);}
     const isHtml=ext===".html";
     const isEducationHubPage=["/blog.html","/learning-hub.html","/grade-10-school-finder.html"].includes(url.pathname);
     const isVersionedAsset=/[?&]v=|-[0-9]{8,}/.test(url.search||"") && [".css",".js"].includes(ext);
