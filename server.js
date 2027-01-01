@@ -3246,7 +3246,9 @@ async function serveStatic(req,res,url){
     return;
   }
   if(req.method==="GET" && url.pathname==="/"){
-    const data=await getHomepageHtml(req);
+    // The homepage has a dedicated fast path; inject the language selector here too.
+    let data=await getHomepageHtml(req);
+    data=Buffer.from(injectMultilingualSwitcher(data.toString("utf8"),url.pathname));
     const acceptsGzip=/\bgzip\b/i.test(String(req.headers["accept-encoding"]||""));
     const headers={
       "Content-Type":"text/html; charset=utf-8",
