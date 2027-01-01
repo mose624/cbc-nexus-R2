@@ -1,6 +1,14 @@
 (function(){
 "use strict";
-const countries=(window.CBE_GLOBAL_COUNTRIES||[]).slice().sort((a,b)=>String(a&&a.name||"").localeCompare(String(b&&b.name||""),undefined,{sensitivity:"base"})), details=window.CBE_GLOBAL_COUNTRY_DATA||{}, officialLanguageReference=window.CBE_GLOBAL_OFFICIAL_LANGUAGES||{};
+let countries=(window.CBE_GLOBAL_COUNTRIES||[]).slice().sort((a,b)=>String(a&&a.name||"").localeCompare(String(b&&b.name||""),undefined,{sensitivity:"base"})), details=window.CBE_GLOBAL_COUNTRY_DATA||{}, officialLanguageReference=window.CBE_GLOBAL_OFFICIAL_LANGUAGES||{};
+function refreshCountryData(){
+ const registry=window.CBE_GLOBAL_COUNTRIES;
+ if(Array.isArray(registry)&&registry.length) countries=registry.slice().sort((a,b)=>String(a&&a.name||"").localeCompare(String(b&&b.name||""),undefined,{sensitivity:"base"}));
+ const profiles=window.CBE_GLOBAL_COUNTRY_DATA;
+ if(profiles&&typeof profiles==="object") details=profiles;
+ const languages=window.CBE_GLOBAL_OFFICIAL_LANGUAGES;
+ if(languages&&typeof languages==="object") officialLanguageReference=languages;
+}
 const $=id=>document.getElementById(id);
 function text(el,value){if(el)el.textContent=value==null?"":String(value);}
 function setSeoMeta(selector,key,value){let el=document.querySelector(selector);if(!el){el=document.createElement("meta");el.setAttribute(key,selector.includes("property=")?selector.match(/property="([^"]+)"/)[1]:selector.match(/name="([^"]+)"/)[1]);document.head.appendChild(el);}el.setAttribute("content",value);}
@@ -22,6 +30,7 @@ function linkList(id,items,emptyId,emptyText,flagSymbol){
  if(emptyId){const e=$(emptyId);if(e){e.classList.toggle("gs-hidden",!!(items||[]).length);text(e,emptyText||"No verified records have been added for this section yet.");}}
 }
 function renderCountries(filter){
+ refreshCountryData();
  const grid=$("countryGrid");grid.replaceChildren();
  const q=String(filter||"").trim().toLowerCase();
  const matches=countries.filter(c=>!q||c.name.toLowerCase().includes(q)||c.slug.includes(q)||c.code.toLowerCase()===q);
@@ -115,6 +124,7 @@ function applyCountryLocale(slug){
 }
 function routeSlug(){const m=location.pathname.match(/^\/global-schools\/([^/]+)\/?$/);return m?decodeURIComponent(m[1]).toLowerCase():"";}
 function renderCountry(){
+ refreshCountryData();
  const slug=routeSlug();if(!slug)return;
  const c=countries.find(x=>x.slug===slug);if(!c){text($("gsTitle"),"Country not found");text($("gsIntro"),"This country slug is not in the current country registry. Return to the directory and select a listed country.");return;}
  const d=details[slug]||{};
