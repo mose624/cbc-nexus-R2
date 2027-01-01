@@ -30,9 +30,21 @@ async function main() {
     verified_date: String(v.verified_date || "").trim(),
     why_match: String(v.why_match || "").trim(),
     documents: String(v.documents || "").trim(),
+    official_apply_url: String(v.official_apply_url || "").trim(),
+    school_website_url: String(v.school_website_url || "").trim(),
+    official_website_verified: Boolean(v.official_website_verified),
+    application_email: String(v.application_email || "").trim(),
+    application_email_verified: Boolean(v.application_email_verified),
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString()
   }));
+
+  // Replace the old generic New Zealand recruitment-target records with the current, source-checked 2027 vacancies.
+  const { error: staleNzError } = await supabase
+    .from("teaching_vacancies")
+    .delete()
+    .eq("country", "New Zealand");
+  if (staleNzError) throw new Error("[vacancy-seed] Could not refresh New Zealand vacancies: " + (staleNzError.message || staleNzError));
 
   const { data, error } = await supabase
     .from("teaching_vacancies")
