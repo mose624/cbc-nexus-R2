@@ -3113,10 +3113,12 @@ async function injectChapterNavigation(html,pathname){
 
 function injectMultilingualSwitcher(html,pathname){
   const pathName=String(pathname||"");
-  if(/^\\/admin(?:[-/]|$)|admin-console|admin-login/i.test(pathName)) return html;
-  if(html.includes("/cbe-multilingual.js")) return html;
-  const tag='<script src="/cbe-multilingual.js?v=20270101-1" defer></script>';
-  return String(html).replace(/<\\/body>/i,tag+"</body>");
+  if(pathName.startsWith("/admin")||pathName.includes("admin-console")||pathName.includes("admin-login")) return html;
+  if(String(html).includes("/cbe-multilingual.js")) return html;
+  const tag='<script src="/cbe-multilingual.js?v=20270101-2" defer></script>';
+  const source=String(html);
+  const closing=source.toLowerCase().lastIndexOf("</body>");
+  return closing<0?source:source.slice(0,closing)+tag+source.slice(closing);
 }
 async function serveStatic(req,res,url){
   if(req.method==="GET" && url.pathname==="/health"){
