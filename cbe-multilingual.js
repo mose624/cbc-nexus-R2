@@ -57,13 +57,13 @@
     const style = document.createElement("style");
     style.id = "cbe-i18n-styles";
     style.textContent = [
-      "#cbe-language-control{position:fixed;z-index:2147483000;top:10px;right:12px;display:flex;align-items:center;gap:4px;padding:3px 6px;background:#facc15;border:1px solid #eab308;border-radius:999px;box-shadow:0 2px 8px rgba(15,23,42,.16);font:600 11px/1.1 system-ui,-apple-system,Segoe UI,sans-serif;color:#332400;max-width:min(205px,calc(100vw - 20px))}",
-      "#cbe-language-control label{white-space:nowrap;font-size:12px}#cbe-language-select{max-width:142px;min-width:0;border:0;background:transparent;color:#332400;font:600 11px system-ui;outline-offset:2px;cursor:pointer}",
+      "#cbe-language-control{position:fixed;z-index:2147483000;top:10px;right:12px;display:flex;align-items:center;gap:2px;padding:2px 4px;background:#facc15;border:1px solid #eab308;border-radius:999px;box-shadow:0 1px 5px rgba(15,23,42,.14);font:600 9px/1 system-ui,-apple-system,Segoe UI,sans-serif;color:#332400;max-width:min(160px,calc(100vw - 20px))}",
+      "#cbe-language-control label{white-space:nowrap;font-size:10px}#cbe-language-select{max-width:112px;min-width:0;border:0;background:transparent;color:#332400;font:600 9px system-ui;outline-offset:1px;cursor:pointer}",
       "#cbe-language-control select option{font-size:13px}#cbe-language-status{position:absolute;top:calc(100% + 5px);right:0;background:#fff;border:1px solid #dbe5ef;border-radius:8px;padding:5px 8px;font-size:11px;font-weight:500;white-space:normal;width:230px;box-shadow:0 2px 8px rgba(15,23,42,.1);display:none}",
       "#cbe-language-control[data-status='error'] #cbe-language-status,#cbe-language-control[data-status='loading'] #cbe-language-status{display:block}",
       "#cbe-google-translate-host{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}",
       ".goog-te-banner-frame.skiptranslate{display:none!important}body{top:0!important}.goog-te-gadget{font-size:0!important}.goog-logo-link{display:none!important}",
-      "@media(max-width:600px){#cbe-language-control{top:8px;right:8px;padding:3px 5px;gap:3px;font-size:10px;max-width:min(180px,calc(100vw - 16px))}#cbe-language-control label{font-size:11px}#cbe-language-select{max-width:120px;font-size:10px}}"
+      "@media(max-width:600px){#cbe-language-control{top:8px;right:8px;padding:2px 4px;gap:2px;font-size:9px;max-width:min(150px,calc(100vw - 16px))}#cbe-language-control label{font-size:10px}#cbe-language-select{max-width:105px;font-size:9px}}"
     ].join("");
     document.head.appendChild(style);
   }
