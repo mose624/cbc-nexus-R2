@@ -1405,7 +1405,7 @@ async function handleApi(req,res,url){
         if(!question||options.length!==4||options.some(x=>!x)||![0,1,2,3].includes(correctIndex)||!String(q.explanation||"").trim())continue;
         const norm=question.toLowerCase().replace(/\\s+/g," ");
         if(rows.some(x=>x&&String(x.country||"").toLowerCase()===country.toLowerCase()&&String(x.curriculum||"").toLowerCase()===curriculum.toLowerCase()&&x.grade===grade&&String(x.subject||"").toLowerCase()===subject.toLowerCase()&&String(x.question||"").toLowerCase().replace(/\\s+/g," ")===norm))continue;
-        const item={id:"iq-"+Date.now()+"-"+Math.random().toString(36).slice(2,8),country,curriculum,grade,subject,strand:String(q.topic||topic).slice(0,140),question,options,correctIndex,explanation:String(q.explanation).slice(0,2000),imageUrl:"",imageData:"",imageAlt:question,published:true,createdAt:new Date().toISOString(),updatedAt:new Date().toISOString(),difficulty:String(q.difficulty||"Challenging")};
+        const item={id:"iq-"+Date.now()+"-"+Math.random().toString(36).slice(2,8),country,curriculum,grade,subject,strand:("AI REVIEW REQUIRED — "+String(q.topic||topic)).slice(0,140),question,options,correctIndex,explanation:String(q.explanation).slice(0,2000),imageUrl:"",imageData:"",imageAlt:question,published:false,createdAt:new Date().toISOString(),updatedAt:new Date().toISOString(),difficulty:String(q.difficulty||"Challenging")};
         if(supabaseConfigured){const {error}=await supabase.from("interactive_questions").insert(interactiveQuestionToDb(item));if(error)throw error;}
         rows.unshift(item);saved.push(item);
       }
@@ -1464,6 +1464,34 @@ async function handleApi(req,res,url){
       interactiveQuestionLastKnownGood=[item,...known.filter(q=>q&&String(q.id)!==String(item.id))].slice(0,5000);
       sendJson(res,201,{ok:true,question:item,message:"Question published and verified in the shared question bank."});
     }catch(error){console.error("Interactive question publish error:",error);sendJson(res,500,{ok:false,error:"Question could not be saved. Please try again."});}
+    return true;
+  }
+  if(req.method==="POST"&&url.pathname.startsWith("/api/admin/interactive-questions/")&&url.pathname.endsWith("/approve")){
+    if(!verifyAdminSession(req)){sendJson(res,401,{ok:false,error:"Admin login required."});return true;}
+    try{
+      const id=decodeURIComponent(url.pathname.slice("/api/admin/interactive-questions/".length,-"/approve".length));
+      const rows=await readJsonStore("interactive-questions.json");
+      const item=rows.find(q=>q&&String(q.id)===id);
+      let dbItem=null;
+      if(supabaseConfigured){
+        const {data,error}=await supabase.from("interactive_questions").select("*").eq("id",id).maybeSingle();
+        if(error)throw error;
+        dbItem=data;
+      }
+      if(!item&&!dbItem){sendJson(res,404,{ok:false,error:"Question not found."});return true;}
+      if(dbItem){
+        const {error}=await supabase.from("interactive_questions").update({published:true}).eq("id",id);
+        if(error)throw error;
+      }
+      if(item){item.published=true;item.strand=String(item.strand||"").replace(/^AI REVIEW REQUIRED — /,"");item.updatedAt=new Date().toISOString();}
+      await ensureDataDir();
+      await fs.writeFile(path.join(DATA_DIR,"interactive-questions.json"),JSON.stringify(rows,null,2));
+      interactiveQuestionsCache=null;interactiveQuestionsCacheAt=0;
+      const approved=item||interactiveQuestionFromDb({...dbItem,published:true});
+      const known=Array.isArray(interactiveQuestionLastKnownGood)?interactiveQuestionLastKnownGood:[];
+      interactiveQuestionLastKnownGood=[approved,...known.filter(q=>q&&String(q.id)!==id)].slice(0,5000);
+      sendJson(res,200,{ok:true,message:"Question approved and published.",question:approved});
+    }catch(error){console.error("Interactive question approval error:",error);sendJson(res,500,{ok:false,error:"Question could not be approved. Please retry."});}
     return true;
   }
   if(req.method==="DELETE"&&url.pathname.startsWith("/api/admin/interactive-questions/")){
