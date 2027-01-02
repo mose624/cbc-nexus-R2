@@ -3391,7 +3391,8 @@ async function serveStatic(req,res,url){
     const curated=Array.isArray(profile&&profile.exams)?profile.exams.map(item=>item&&item.name).filter(Boolean):[];
     const listed=[...curated,...(Array.isArray(countryExamSeoIndex[countrySlug])?countryExamSeoIndex[countrySlug]:[])];
     const canonicalExam=listed.find(name=>examSlugify(name)===examSlug);
-    const legacyExam=listed.find(name=>examSlugify(name).split("-").map(part=>part.slice(1)).filter(Boolean).join("-")===examSlug);
+    const legacyExamSlug=value=>String(value||"").replace(/[A-Z]/g,"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+    const legacyExam=listed.find(name=>legacyExamSlug(name)===examSlug);
     const examName=canonicalExam||legacyExam;
     if(country&&examName&&examSlugify(examName)!==examSlug){
       res.writeHead(301,{"Location":"/global-exams/"+countrySlug+"/"+examSlugify(examName),"Cache-Control":"public, max-age=86400"});
