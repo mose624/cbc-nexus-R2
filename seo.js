@@ -247,8 +247,34 @@ async function resourcePage(req,id){
  }catch(e){console.warn("SEO resource page lookup failed:",e.message||e);return null;}
 }
 
-function countryOpportunityPage(req,countrySlug,kind){
- const country=(globalSchools.countries||[]).find(c=>c.slug===countrySlug);
+let countryRegistryPromise=null;
+async function getCountryRegistry(){
+ if(!countryRegistryPromise){
+  countryRegistryPromise=(async()=>{
+   const registry=new Map((Array.isArray(globalSchools.countries)?globalSchools.countries:[])
+    .filter(country=>country&&country.slug)
+    .map(country=>[String(country.slug).toLowerCase(),country]));
+   try{
+    const source=await fs.readFile(path.join(__dirname,"global-schools-registry-fallback.js"),"utf8");
+    const match=source.match(/const rows="([\\s\\S]*?)";\\s*const entries=/);
+    if(match){
+     for(const line of match[1].split("\\n")){
+      const [name,code,countrySlug]=line.split("|");
+      if(name&&code&&countrySlug&&!registry.has(countrySlug)){
+       registry.set(countrySlug,{name,code,slug:countrySlug,url:"/global-schools/"+countrySlug});
+      }
+     }
+    }
+    if(!registry.has("kosovo"))registry.set("kosovo",{name:"Kosovo",code:"XK",slug:"kosovo",url:"/global-schools/kosovo"});
+   }catch(error){console.warn("SEO country registry fallback failed:",error.message||error);}
+   return [...registry.values()];
+  })();
+ }
+ return countryRegistryPromise;
+}
+
+async function countryOpportunityPage(req,countrySlug,kind){
+ const countries=await getCountryRegistry();\n const country=countries.find(c=>String(c.slug||\"\").toLowerCase()===countrySlug);
  if(!country)return null;
  const name=country.name, jobs=kind==="jobs";
  const canonical=(jobs?"/global-teaching-jobs/":"/online-teaching/")+countrySlug;
@@ -281,9 +307,9 @@ async function match(req){
  const p=new URL(req.url,"http://localhost").pathname.replace(/\/$/,"")||"/";
  if(p==="/resource-category.html"){const categoryPage=await resourceCategoryPage(req);if(categoryPage)return categoryPage;}
  const countryJobs=p.match(/^\/global-teaching-jobs\/([a-z0-9-]+)$/);
- if(countryJobs)return countryOpportunityPage(req,countryJobs[1],"jobs");
+ if(countryJobs)return await countryOpportunityPage(req,countryJobs[1],"jobs");
  const countryOnline=p.match(/^\/online-teaching\/([a-z0-9-]+)$/);
- if(countryOnline)return countryOpportunityPage(req,countryOnline[1],"online");
+ if(countryOnline)return await countryOpportunityPage(req,countryOnline[1],"online");
  if(p==="/daily-quiz"){
   const b=base(req), title="Free Daily CBC & CBE Quiz | CBE Nexus", description="Try the free daily CBC/CBE practice question on CBE Nexus. Get instant feedback, review the explanation and share the challenge with classmates.";
   const json=JSON.stringify({"@context":"https://schema.org","@type":"WebPage","name":title,"description":description,"url":b+"/daily-quiz","isPartOf":{"@type":"WebSite","name":"CBE Nexus","url":b}});
