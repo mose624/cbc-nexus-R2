@@ -3396,12 +3396,12 @@ async function serveStatic(req,res,url){
     const examSlug=globalExamRoute[2].toLowerCase();
     const countryRegistry=await getGlobalCountryRegistry();
     const country=countryRegistry.find(c=>String(c.slug||"").toLowerCase()===countrySlug);
-    const examSlugify=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+    const examSlugify=value=>String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
     const profile=country&&(globalSchools.countryData&&globalSchools.countryData[countrySlug]||{});
     const curated=Array.isArray(profile&&profile.exams)?profile.exams.map(item=>item&&item.name).filter(Boolean):[];
     const listed=[...curated,...(Array.isArray(countryExamSeoIndex[countrySlug])?countryExamSeoIndex[countrySlug]:[])];
     const canonicalExam=listed.find(name=>examSlugify(name)===examSlug);
-    const legacyExamSlug=value=>String(value||"").replace(/[A-Z]/g,"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+    const legacyExamSlug=value=>String(value||"").replace(/[A-Z]/g,"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
     const legacyExam=listed.find(name=>legacyExamSlug(name)===examSlug);
     const examName=canonicalExam||legacyExam;
     if(country&&examName&&examSlugify(examName)!==examSlug){
@@ -3513,7 +3513,7 @@ async function serveStatic(req,res,url){
       const examItems=examNames.map(name=>{
         const detail=examDetails.find(item=>normalizeExamName(item.name)===normalizeExamName(name))||{};
         const sub=[detail.level,detail.body].filter(Boolean).join(" — ");
-        const examPath="/global-exams/"+country.slug+"/"+String(name).normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+        const examPath="/global-exams/"+country.slug+"/"+String(name).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
                 return '<li><a href="'+examPath+'"><strong>'+escapeHtml(name)+'</strong></a>'+(sub?"<p>"+escapeHtml(sub)+"</p>":"")+"</li>";
       }).join("");
       const context=[
