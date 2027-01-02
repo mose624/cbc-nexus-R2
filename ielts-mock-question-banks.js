@@ -223,7 +223,7 @@ function buildPaper(p){
  const pack=datasets[p];
  function buildGroup(group,kind,idx){
    const [title,body]=group;
-   const sentences=body.split(/(?<=[.!?])\\s+/).filter(Boolean);
+   const sentences=body.split(/(?<=[.!?])\s+/).filter(Boolean);
    const qs=Array.from({length:10},(_,j)=>{
      const answer=sentences[j%sentences.length];
      const distractors=[sentences[(j+2)%sentences.length],sentences[(j+4)%sentences.length],sentences[(j+6)%sentences.length]];
