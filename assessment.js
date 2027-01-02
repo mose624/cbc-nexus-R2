@@ -627,13 +627,13 @@ function setCurriculumOptions(countryEl, curriculumEl, preferred){
   const initialParams = new URLSearchParams(window.location.search);
   if (country && initialParams.get("country")) country.value = initialParams.get("country");
   if (country && curriculum) setCurriculumOptions(country,curriculum,initialParams.get("curriculum") || (country.value==="Kenya" ? "Kenya CBC/CBE" : ""));
-  if (country && curriculum) country.addEventListener("change",function(){setCurriculumOptions(country,curriculum,"");refreshLevelOptions(country.value,curriculum.value,grade,gradeList);if(typeof refreshSubjectOptions==="function")refreshSubjectOptions();if(window.CBENexusEnsureCountryQuestionPack){window.CBENexusEnsureCountryQuestionPack(country.value).catch(function(error){console.warn("Country question pack load failed:",error);});}});
+  if (country && curriculum) country.addEventListener("change",function(){setCurriculumOptions(country,curriculum,"");refreshLevelOptions(country.value,curriculum.value,grade,gradeList);if(typeof refreshSubjectOptions==="function")refreshSubjectOptions();if(window.CBENexusEnsureCountryQuestionPack){const selectedCountry=country.value;window.CBENexusEnsureCountryQuestionPack(selectedCountry).then(function(){if(country.value!==selectedCountry)return;refreshSubjectOptions();refreshStrandOptions();updateQuestionBankCoverage();renderSetQuestions();if(instructions)instructions.textContent=selectedCountry+" · "+curriculum.value+" question bank loaded. Choose a level and subject.";}).catch(function(error){console.warn("Country question pack load failed:",error);const coverage=document.getElementById("quizBankCoverage");if(coverage)coverage.textContent="The "+selectedCountry+" question pack could not be loaded. Retry after checking your connection.";});}});
 
   const learnerId = document.getElementById("quizLearnerIdInput");
   const grade = document.getElementById("quizGradeInput");
   const gradeList=document.getElementById("quizGradeOptions");
   if(country && curriculum && grade) refreshLevelOptions(country.value,curriculum.value,grade,gradeList);
-  if(country && curriculum) curriculum.addEventListener("change",function(){refreshLevelOptions(country.value,curriculum.value,grade,gradeList);if(typeof refreshSubjectOptions==="function")refreshSubjectOptions();});
+  if(country && curriculum) curriculum.addEventListener("change",function(){refreshLevelOptions(country.value,curriculum.value,grade,gradeList);if(typeof refreshSubjectOptions==="function")refreshSubjectOptions();refreshStrandOptions();updateQuestionBankCoverage();renderSetQuestions();});
   const subject = document.getElementById("quizSubjectInput");
   const strand = document.getElementById("quizStrandInput");
   const subStrand = document.getElementById("quizSubStrandInput");
@@ -693,6 +693,7 @@ function setCurriculumOptions(countryEl, curriculumEl, preferred){
   grade.addEventListener("change", () => {
     refreshSubjectOptions();
     refreshStrandOptions();
+    updateQuestionBankCoverage();
     renderSetQuestions();
     if (instructions) {
       instructions.textContent = grade.value + " " + subject.value + " selected. Choose a strand/topic or All Topics, then click Start / Restart Quiz.";
@@ -1032,9 +1033,10 @@ function setCurriculumOptions(countryEl, curriculumEl, preferred){
       const gradeBank = window.CBENexusNigeriaBanks && window.CBENexusNigeriaBanks.banks && window.CBENexusNigeriaBanks.banks[selectedGrade] && window.CBENexusNigeriaBanks.banks[selectedGrade][selectedSubject];
       if (Array.isArray(gradeBank) && gradeBank.length) return gradeBank.slice();
     }
-    // Shared starter questions keep the practice portal usable in every country.
-    // They are supplementary general practice, not a claim of exact national-syllabus alignment.
-    return Array.isArray(bank[selectedSubject]) ? bank[selectedSubject].slice() : [];
+    // Do not advertise generic starter questions as a published country/grade bank.
+    // A learner must only receive an exact country/curriculum/grade/subject pack,
+    // the matching national assessment bank, or questions published for that exact selection.
+    return [];
   }
 
   function getCurriculumItems(selectedGrade, selectedSubject) {
@@ -1298,10 +1300,18 @@ function setCurriculumOptions(countryEl, curriculumEl, preferred){
     ).length;
     const pack = getSelectedCountryPack(country.value, curriculum.value);
     const exact = pack && pack.grades && pack.grades[grade.value] && pack.grades[grade.value][subject.value];
-    const nationalCount = getAvailableQuestions(grade.value, subject.value).length;
-    const count = publishedCount || (Array.isArray(exact) ? exact.length : 0) + nationalCount;
+    const selectedCountry = String(country.value || "").trim().toLowerCase();
+    const selectedCurriculum = String(curriculum.value || "").trim().toLowerCase();
+    const isKenyaCbc = selectedCountry === "kenya" && selectedCurriculum === "kenya cbc/cbe";
+    const isNigeriaNerdc = selectedCountry === "nigeria" && selectedCurriculum === "nigeria nerdc curriculum / waec / neco";
+    const nationalBank = isKenyaCbc
+      ? window.CBENexusCBCBanks?.banks?.[grade.value]?.[subject.value]
+      : isNigeriaNerdc ? window.CBENexusNigeriaBanks?.banks?.[grade.value]?.[subject.value] : null;
+    const nationalCount = Array.isArray(nationalBank) ? nationalBank.length : 0;
+    const exactCount = Array.isArray(exact) ? exact.length : 0;
+    const count = publishedCount ? publishedCount : exactCount + nationalCount;
     coverage.textContent = count
-      ? count + " questions available for " + country.value + " · " + curriculum.value + " · " + grade.value + " · " + subject.value + (Array.isArray(exact) ? ". Includes a curriculum-mapped question set." : ". Shared starter questions are supplementary, not country-syllabus verified.")
+      ? count + " questions available for " + country.value + " · " + curriculum.value + " · " + grade.value + " · " + subject.value + (exactCount ? ". Includes a country/curriculum-tagged question pack." : nationalCount ? ". Includes the matching national assessment bank." : ". Published for this exact selection by a teacher or administrator.")
       : "No verified question set is available for this exact selection yet. Please choose another available class/subject or use teacher-published questions.";
     const languageNotice = document.getElementById("quizLanguageNotice");
     if (languageNotice) {
