@@ -3359,7 +3359,8 @@ async function serveStatic(req,res,url){
   if(req.method==="GET"&&globalExamRoute){
     const countrySlug=globalExamRoute[1].toLowerCase();
     const examSlug=globalExamRoute[2].toLowerCase();
-    const countryRegistry=await getGlobalCountryRegistry();\n    const country=countryRegistry.find(c=>String(c.slug||"").toLowerCase()===countrySlug);
+    const countryRegistry=await getGlobalCountryRegistry();
+    const country=countryRegistry.find(c=>String(c.slug||"").toLowerCase()===countrySlug);
     const examSlugify=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
     const profile=country&&(globalSchools.countryData&&globalSchools.countryData[countrySlug]||{});
     const curated=Array.isArray(profile&&profile.exams)?profile.exams.map(item=>item&&item.name).filter(Boolean):[];
