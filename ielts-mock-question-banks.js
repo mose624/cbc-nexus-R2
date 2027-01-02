@@ -51,6 +51,11 @@ const passages=[
 ];
 window.IELTS_PAPER_BANKS=window.IELTS_PAPER_BANKS||{};
 window.IELTS_PAPER_BANKS[2]={readingPassages:passages,reading:rq.map((x)=>make(x[0],x[1],x[2],x[3]))};
+window.IELTS_PAPER_BANKS[2].readingPassages=[
+ window.IELTS_PAPER_BANKS[2].readingPassages[0],
+ window.IELTS_PAPER_BANKS[2].readingPassages[1],
+ [window.IELTS_PAPER_BANKS[2].readingPassages[2][0]+" and "+window.IELTS_PAPER_BANKS[2].readingPassages[3][0],window.IELTS_PAPER_BANKS[2].readingPassages[2][1]+" "+window.IELTS_PAPER_BANKS[2].readingPassages[3][1]]
+];
 const lq=[
 ["What is the name of the centre?",["Harbour Point","Meadow Centre","Riverside Hall","Northgate House"],0,"The receptionist identifies the venue as Harbour Point."],
 ["Which room is booked?",["Room 12","Room 14","Room 20","Room 24"],1,"The caller confirms Room 14."],
@@ -271,7 +276,10 @@ function buildPaper(p){
  }
  const rp=pack.r.map((g,i)=>buildGroup(g,"reading",i));
  const lp=pack.l.map((g,i)=>buildGroup(g,"listening",i));
- return {readingPassages:rp.map(x=>[x.title,x.body]),reading:rp.flatMap(x=>x.qs),listeningScripts:lp.map(x=>({title:x.title,script:x.body,qs:x.qs}))};
+ const readingDisplay=rp.length===4
+  ? [rp[0],rp[1],{title:rp[2].title+" and "+rp[3].title,body:rp[2].body+" "+rp[3].body}]
+  : rp;
+ return {readingPassages:readingDisplay.map(x=>[x.title,x.body]),reading:rp.flatMap(x=>x.qs),listeningScripts:lp.map(x=>({title:x.title,script:x.body,qs:x.qs}))};
 }
 for(let p=3;p<=10;p++)window.IELTS_PAPER_BANKS[p]=buildPaper(p);
 })();
