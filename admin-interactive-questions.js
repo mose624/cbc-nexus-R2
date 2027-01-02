@@ -88,6 +88,28 @@
         meta.className = "iq-admin-meta";
         meta.textContent = [q.country || "Kenya", q.curriculum || "Kenya CBC/CBE", q.grade, q.subject, q.strand || "General topic", "Correct: " + ["A","B","C","D"][Number(q.correctIndex)]].join(" · ");
         info.append(title, meta);
+        if(q.published===false){
+          const pending=document.createElement("span");
+          pending.className="iq-admin-meta";
+          pending.textContent=" · PENDING REVIEW — not visible to learners";
+          pending.style.color="#b45309";
+          meta.appendChild(pending);
+          const approve=document.createElement("button");
+          approve.type="button";
+          approve.textContent="Approve & publish";
+          approve.style.cssText="margin:8px 8px 0 0;background:#15803d;color:#fff;border:0;border-radius:6px;padding:8px 12px";
+          approve.addEventListener("click",async()=>{
+            if(!window.confirm("Confirm that you have checked the answer, explanation, grade level and curriculum alignment before publishing?"))return;
+            approve.disabled=true;
+            try{
+              await request(api+"/"+encodeURIComponent(q.id)+"/approve",{method:"POST"});
+              setStatus("Question approved and published.");
+              await loadQuestions();
+              window.dispatchEvent(new Event("cbe:interactive-questions-updated"));
+            }catch(error){setStatus(error.message||"Could not approve question.",true);approve.disabled=false;}
+          });
+          card.appendChild(approve);
+        }
         const del = document.createElement("button");
         del.type = "button";
         del.className = "iq-admin-delete";
