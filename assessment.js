@@ -1298,11 +1298,24 @@ function setCurriculumOptions(countryEl, curriculumEl, preferred){
     ).length;
     const pack = getSelectedCountryPack(country.value, curriculum.value);
     const exact = pack && pack.grades && pack.grades[grade.value] && pack.grades[grade.value][subject.value];
-    const nationalCount = getAvailableQuestions(grade.value, subject.value).length;
-    const count = publishedCount || (Array.isArray(exact) ? exact.length : 0) + nationalCount;
+    const isKenyaCbc = String(country.value || "").toLowerCase() === "kenya" &&
+      String(curriculum.value || "").toLowerCase() === "kenya cbc/cbe";
+    const isNigeriaNerdc = String(country.value || "").toLowerCase() === "nigeria" &&
+      String(curriculum.value || "").toLowerCase() === "nigeria nerdc curriculum / waec / neco";
+    const nationalBank = isKenyaCbc && window.CBENexusCBCBanks?.banks?.[grade.value]?.[subject.value] ||
+      isNigeriaNerdc && window.CBENexusNigeriaBanks?.banks?.[grade.value]?.[subject.value];
+    const nationalCount = Array.isArray(nationalBank) ? nationalBank.length : 0;
+    const packCount = Array.isArray(exact) ? exact.length : 0;
+    const count = publishedCount + packCount + nationalCount;
+    const sources = [];
+    if (publishedCount) sources.push("admin-published");
+    if (packCount) sources.push("country supplementary pack");
+    if (nationalCount) sources.push("national curriculum bank");
     coverage.textContent = count
-      ? count + " questions available for " + country.value + " · " + curriculum.value + " · " + grade.value + " · " + subject.value + (Array.isArray(exact) ? ". Includes a curriculum-mapped question set." : ". Shared starter questions are supplementary, not country-syllabus verified.")
-      : "No verified question set is available for this exact selection yet. Please choose another available class/subject or use teacher-published questions.";
+      ? count + " questions available for " + country.value + " · " + curriculum.value + " · " + grade.value + " · " + subject.value +
+        (sources.length ? ". Sources: " + sources.join(", ") + "." : "") +
+        (packCount ? " Country-pack content may require syllabus verification." : "")
+      : "No published questions are available for this exact country, curriculum, grade and subject. Generic starter questions are not counted as coverage.";
     const languageNotice = document.getElementById("quizLanguageNotice");
     if (languageNotice) {
       const expectedInstructionLanguages = {
