@@ -274,8 +274,8 @@ async function getCountryRegistry(){
 }
 
 async function countryOpportunityPage(req,countrySlug,kind){
- const countries=await getCountryRegistry();\n const country=countries.find(c=>String(c.slug||\"\").toLowerCase()===countrySlug);
- if(!country)return null;
+ const countries=await getCountryRegistry();
+ const country=countries.find(c=>String(c.slug||"").toLowerCase()===countrySlug);
  const name=country.name, jobs=kind==="jobs";
  const canonical=(jobs?"/global-teaching-jobs/":"/online-teaching/")+countrySlug;
  const title=jobs
