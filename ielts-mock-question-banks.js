@@ -221,17 +221,51 @@ l:[
 };
 function buildPaper(p){
  const pack=datasets[p];
+ const readingStems=[
+  "According to the passage, which statement is correct?",
+  "What was the main reason for this decision?",
+  "Which conclusion can be drawn from the information?",
+  "What does the passage identify as a limitation?",
+  "Which action is described as the next step?",
+  "What contrast does the writer make?",
+  "Which factor contributes most directly to the outcome described?",
+  "What is the purpose of the example in this passage?",
+  "Which statement best summarises this point?",
+  "What does the writer suggest about the wider significance?"
+ ];
+ const listeningStems=[
+  "What information does the speaker give?",
+  "Why does the caller choose this arrangement?",
+  "What should the listener do next?",
+  "Which detail is emphasised in the announcement?",
+  "What problem or restriction is mentioned?",
+  "What is the stated reason for this change?",
+  "Which option does the speaker recommend?",
+  "What can be inferred about the arrangement?",
+  "What detail would the listener need to remember?",
+  "Which statement accurately reflects the speaker's explanation?"
+ ];
  function buildGroup(group,kind,idx){
    const [title,body]=group;
    const sentences=body.split(/(?<=[.!?])\s+/).filter(Boolean);
    const qs=Array.from({length:10},(_,j)=>{
-     const answer=sentences[j%sentences.length];
-     const distractors=[sentences[(j+2)%sentences.length],sentences[(j+4)%sentences.length],sentences[(j+6)%sentences.length]];
+     const answerIndex=j%sentences.length;
+     const answer=sentences[answerIndex];
+     const candidateOffsets=[1,2,3,4,5,6,7].filter(n=>(answerIndex+n)%sentences.length!==answerIndex);
+     const distractors=[];
+     for(const offset of candidateOffsets){
+       const candidate=sentences[(answerIndex+offset)%sentences.length];
+       if(candidate!==answer&&!distractors.includes(candidate))distractors.push(candidate);
+       if(distractors.length===3)break;
+     }
+     while(distractors.length<3)distractors.push("The passage does not provide this information.");
      const opts=[answer,...distractors];
-     const shift=(p*7+idx*3+j)%4;
+     const shift=(p*3+idx*2+j)%4;
      const shuffled=opts.map((v,k)=>({v,k})).sort((a,b)=>((a.k+shift)%4)-((b.k+shift)%4));
      const a=shuffled.findIndex(x=>x.k===0);
-     return make(kind==="reading"?"Which statement is supported by "+title+"?":"What detail does the speaker give in "+title+"?",shuffled.map(x=>x.v),a,"The passage/script states: "+answer);
+     const stem=(kind==="reading"?readingStems:listeningStems)[(j+p+idx)%10];
+     const why=(kind==="reading"?"The passage":"The recording script")+" supports this answer: "+answer;
+     return {...make(stem,shuffled.map(x=>x.v),a,why),type:(kind==="reading"?"Reading":"Listening")+" "+["detail","purpose","inference","limitation","sequence","contrast","cause","example","summary","significance"][(j+p+idx)%10]};
    });
    return {title,body,qs};
  }
