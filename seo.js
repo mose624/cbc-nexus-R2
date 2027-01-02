@@ -425,7 +425,7 @@ async function sitemap(req){
  const sitemapCountries=[...countryMap.values()];
  const urls=[
   "/","/resources.html","/free-resources.html","/quizzes.html","/projects.html","/tuition.html",
-  "/blog.html","/learning-hub.html","/answer-hub.html","/grade-10-school-finder.html","/contact.html",
+  "/blog.html","/learning-hub.html","/answer-hub.html","/grade-10-school-finder.html","/career-guidance.html","/contact.html",
   "/privacy-policy.html","/terms-and-conditions.html","/copyright.html",
   "/kenya-universities-colleges.html","/public-universities.html","/private-universities.html",
   "/specialized-universities.html","/university-constituent-colleges.html","/interim-universities.html",
