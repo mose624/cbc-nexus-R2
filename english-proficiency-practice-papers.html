@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>40 Free English Proficiency Practice Papers: IELTS, PTE, TOEFL & OET | CBE Nexus</title>
-<meta name="description" content="Practise with 40 free original English proficiency practice papers: 10 each for IELTS, PTE Academic, TOEFL iBT and OET. Online questions, instant answers, explanations, writing and speaking tasks.">
-<meta name="keywords" content="free IELTS practice papers, IELTS mock papers online, PTE Academic practice papers free, PTE mock test with answers, TOEFL iBT practice papers, TOEFL online test free, OET practice papers, OET mock test, English proficiency test practice, English exam questions and answers, IELTS preparation, PTE preparation, TOEFL preparation, OET preparation">
+<title>Free IELTS Practice Tests and Papers Online | CBE Nexus</title>
+<meta name="description" content="Practise IELTS online with 10 original short practice examinations, five scored questions per set, writing and speaking activities, answers and explanations. Also explore a full IELTS mock test.">
+<meta name="keywords" content="IELTS, IELTS exam, IELTS test, IELTS practice test, IELTS practise test, IELTS Academic, IELTS General Training, IELTS questions and answers, IELTS mock test, IELTS Kenya, IELTS Nairobi, IELTS IDP, IELTS full form">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://cbenexus.com/english-proficiency-practice-papers.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="CBE Nexus"><meta property="og:title" content="40 Free English Proficiency Practice Papers | CBE Nexus"><meta property="og:description" content="Ten original online practice papers each for IELTS, PTE Academic, TOEFL iBT and OET. Free questions, explanations and skills practice."><meta property="og:url" content="https://cbenexus.com/english-proficiency-practice-papers.html">
@@ -15,7 +15,7 @@
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap"><p>CBE NEXUS · UNIVERSITY RESOURCES · FREE ONLINE EXAM PRACTICE</p><h1>40 Free English Proficiency Practice Papers</h1><p>Ten original practice papers each for IELTS, PTE Academic, TOEFL iBT and OET. Practise online, mark objective questions instantly, review explanations and develop your writing and speaking skills—without leaving CBE Nexus.</p></div></header>
+<header class="hero"><div class="wrap"><p>CBE NEXUS · UNIVERSITY RESOURCES · FREE ONLINE EXAM PRACTICE</p><h1>40 Free English Proficiency Practice Papers</h1><p><a href="ielts-examinations.html" style="color:#fff;font-weight:bold">Open the IELTS Examination Centre: 10 IELTS practice examinations →</a></p><p>Ten original practice papers each for IELTS, PTE Academic, TOEFL iBT and OET. Practise online, mark objective questions instantly, review explanations and develop your writing and speaking skills—without leaving CBE Nexus.</p></div></header>
 <main class="wrap">
 <p><a href="university-resources.html">← University Resources dashboard</a></p>
 <section class="panel"><h2>Choose your examination and practice paper</h2><p>Each short practice paper includes five scored objective questions plus writing and speaking activities. The sets are designed for focused revision and are not full-length official mock examinations.</p><p class="notice"><strong>Important exam integrity notice:</strong> These are original CBE Nexus exam-style practice papers, not official past papers, leaked questions or recalled secure examination content. Your objective score is a practice score only. Writing and speaking need human assessment; no official IELTS band, Pearson PTE score, ETS TOEFL score or OET grade is issued here.</p>
@@ -106,6 +106,6 @@ function loadPaper(exam,paper){
 }
 $("mark").addEventListener("click",()=>{const bank=banks[active.exam];const selected=Array.from({length:5},(_,j)=>bank[(active.paper+j)%bank.length]);let score=0,answered=0;const report=[];selected.forEach((q,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');if(chosen){answered++;if(Number(chosen.value)===q[2])score++;}report.push("<p><strong>Question "+(i+1)+": "+(chosen&&Number(chosen.value)===q[2]?"Correct":"Review")+"</strong> — "+q[3]+"<br><span class='muted'>Correct answer: "+q[1][q[2]]+"</span></p>");});$("score").textContent="Practice score: "+score+"/5 ("+Math.round(score/5*100)+"%). Answered: "+answered+"/5. This is not an official exam score.";$("progress").style.width=(score/5*100)+"%";$("feedback").innerHTML="<h3>Answers and explanations</h3>"+report.join("")+"<p class='notice'>Writing and speaking tasks are not automatically scored. Review them against the relevant examination's published assessment criteria or ask a qualified teacher for feedback.</p>";});
 $("reset").addEventListener("click",()=>{if(active.exam!==null)loadPaper(active.exam,active.paper);});
-drawPaperButtons();
+drawPaperButtons();\nconst params=new URLSearchParams(location.search);if(params.get("exam")==="ielts"){const n=Math.max(1,Math.min(10,Number(params.get("paper"))||1));loadPaper("ielts",n-1);}
 </script>
 </body></html>
