@@ -106,6 +106,7 @@ function loadPaper(exam,paper){
 }
 $("mark").addEventListener("click",()=>{const bank=banks[active.exam];const selected=Array.from({length:5},(_,j)=>bank[(active.paper+j)%bank.length]);let score=0,answered=0;const report=[];selected.forEach((q,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');if(chosen){answered++;if(Number(chosen.value)===q[2])score++;}report.push("<p><strong>Question "+(i+1)+": "+(chosen&&Number(chosen.value)===q[2]?"Correct":"Review")+"</strong> — "+q[3]+"<br><span class='muted'>Correct answer: "+q[1][q[2]]+"</span></p>");});$("score").textContent="Practice score: "+score+"/5 ("+Math.round(score/5*100)+"%). Answered: "+answered+"/5. This is not an official exam score.";$("progress").style.width=(score/5*100)+"%";$("feedback").innerHTML="<h3>Answers and explanations</h3>"+report.join("")+"<p class='notice'>Writing and speaking tasks are not automatically scored. Review them against the relevant examination's published assessment criteria or ask a qualified teacher for feedback.</p>";});
 $("reset").addEventListener("click",()=>{if(active.exam!==null)loadPaper(active.exam,active.paper);});
-drawPaperButtons();\nconst params=new URLSearchParams(location.search);if(params.get("exam")==="ielts"){const n=Math.max(1,Math.min(10,Number(params.get("paper"))||1));loadPaper("ielts",n-1);}
+drawPaperButtons();
+const params=new URLSearchParams(location.search);if(params.get("exam")==="ielts"){const n=Math.max(1,Math.min(10,Number(params.get("paper"))||1));loadPaper("ielts",n-1);}
 </script>
 </body></html>
