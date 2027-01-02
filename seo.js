@@ -256,9 +256,9 @@ async function getCountryRegistry(){
     .map(country=>[String(country.slug).toLowerCase(),country]));
    try{
     const source=await fs.readFile(path.join(__dirname,"global-schools-registry-fallback.js"),"utf8");
-    const match=source.match(/const rows="([\\s\\S]*?)";\\s*const entries=/);
+    const match=source.match(/const rows="([\s\S]*?)";\s*const entries=/);
     if(match){
-     for(const line of match[1].split("\\n")){
+     for(const line of match[1].split("\n")){
       const [name,code,countrySlug]=line.split("|");
       if(name&&code&&countrySlug&&!registry.has(countrySlug)){
        registry.set(countrySlug,{name,code,slug:countrySlug,url:"/global-schools/"+countrySlug});
