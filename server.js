@@ -3314,6 +3314,16 @@ async function serveStatic(req,res,url){
     const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
     const canonical=seo.base(req)+"/teaching-vacancy/"+encodeURIComponent(vacancyId);
     if(!vacancy){
+      const legacyCountryFallback=/^nz/i.test(vacancyId)?"/teaching-jobs-new-zealand.html":
+        /^ca/i.test(vacancyId)?"/teaching-jobs-canada.html":
+        /^uae/i.test(vacancyId)?"/teaching-jobs-uae.html":
+        /^uk/i.test(vacancyId)?"/teaching-jobs-uk.html":
+        /^us/i.test(vacancyId)?"/teaching-jobs-usa.html":
+        /^qa/i.test(vacancyId)?"/teaching-jobs-qatar.html":"";
+      if(legacyCountryFallback){
+        res.writeHead(301,{"Location":legacyCountryFallback,"Cache-Control":"public, max-age=86400"});
+        res.end();return;
+      }
       res.writeHead(404,{"Content-Type":"text/html; charset=utf-8","X-Robots-Tag":"noindex,follow","Cache-Control":"no-store"});
       res.end('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><title>Vacancy unavailable | CBE Nexus</title></head><body><main><h1>Vacancy unavailable</h1><p>This teaching vacancy may have closed or been removed.</p><p><a href="/international-teaching-jobs.html">Browse international teaching jobs</a></p></main></body></html>');
       return;
