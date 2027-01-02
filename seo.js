@@ -447,7 +447,7 @@ async function sitemap(req){
  ];
  try{sitemapCountries.forEach(c=>{urls.push(c.url||("/global-schools/"+c.slug));urls.push("/global-teaching-jobs/"+c.slug);urls.push("/online-teaching/"+c.slug);});}catch(e){console.warn("Global schools sitemap lookup failed:",e.message||e);}
  try{
-  const examSlug=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+  const examSlug=value=>String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   sitemapCountries.forEach(country=>{
    const names=Array.isArray(countryExamSeoIndex[country.slug])?countryExamSeoIndex[country.slug]:[];
    names.forEach(name=>{const slug=examSlug(name);if(slug)urls.push("/global-exams/"+country.slug+"/"+slug);});
