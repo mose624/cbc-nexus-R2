@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">CBE Nexus classroom</title>
+  <desc id="desc">A bright modern classroom with a teaching board, books, desks and learners studying together.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf6ff"/><stop offset="1" stop-color="#c8e5f2"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b98b"/><stop offset="1" stop-color="#a97c55"/></linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#174c56"/><stop offset="1" stop-color="#0c3445"/></linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4ad68"/><stop offset="1" stop-color="#b8753f"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <rect y="670" width="1600" height="230" fill="url(#floor)"/>
+  <path d="M0 670H1600" stroke="#9c744f" stroke-width="8"/>
+  <rect x="80" y="85" width="330" height="365" rx="18" fill="#fff" stroke="#7aa9bd" stroke-width="18"/>
+  <path d="M245 94V440M90 265H400" stroke="#7aa9bd" stroke-width="12"/>
+  <rect x="110" y="115" width="135" height="135" fill="#bfe7f4"/>
+  <rect x="260" y="115" width="125" height="135" fill="#d8f2fb"/>
+  <rect x="110" y="280" width="135" height="150" fill="#d8f2fb"/>
+  <rect x="260" y="280" width="125" height="150" fill="#bfe7f4"/>
+  <circle cx="320" cy="170" r="44" fill="#f4ca70" opacity=".9"/>
+  <path d="M0 530Q220 500 440 550T900 540T1600 530V680H0Z" fill="#b5d8e5" opacity=".28"/>
+  <rect x="515" y="100" width="880" height="440" rx="26" fill="#f9fbfc" opacity=".75"/>
+  <rect x="555" y="135" width="800" height="370" rx="18" fill="url(#board)" stroke="#b17a4b" stroke-width="18"/>
+  <path d="M640 220H1040M640 275H900M640 330H1120" stroke="#e7f6f1" stroke-width="12" stroke-linecap="round" opacity=".88"/>
+  <path d="M1150 220l44 42 82-100" fill="none" stroke="#f5d47d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1150 340h130" stroke="#8dd6d0" stroke-width="13" stroke-linecap="round"/>
+  <rect x="595" y="515" width="720" height="24" rx="12" fill="#8c5937"/>
+  <ellipse cx="820" cy="750" rx="620" ry="65" fill="#5b4638" opacity=".18" filter="url(#shadow)"/>
+  <g transform="translate(1190 365)">
+    <circle cx="0" cy="0" r="66" fill="#9b5d42"/>
+    <path d="M-67 -12Q-72 -95 2 -88Q77 -82 69 -15Q36 -54 -9 -52Q-45 -51 -67 -12Z" fill="#27364b"/>
+    <path d="M-84 72Q0 30 83 72L126 270H-120Z" fill="#e5a34f"/>
+    <path d="M-54 90L-130 220M55 90L120 210" stroke="#9b5d42" stroke-width="25" stroke-linecap="round"/>
+    <path d="M-34 8h12M24 8h12" stroke="#2c2830" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-14 34Q0 45 15 34" fill="none" stroke="#663b32" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(240 650)">
+    <rect x="0" y="120" width="410" height="30" rx="12" fill="#714c36"/>
+    <path d="M35 145L15 245M365 145L390 245" stroke="#714c36" stroke-width="24" stroke-linecap="round"/>
+    <path d="M0 90L55 0H365L410 90Z" fill="url(#desk)" stroke="#9a6239" stroke-width="8"/>
+    <rect x="95" y="32" width="120" height="26" rx="6" fill="#2b7c9c" transform="rotate(-7 95 32)"/>
+    <rect x="220" y="26" width="110" height="28" rx="6" fill="#e7c36c" transform="rotate(5 220 26)"/>
+  </g>
+  <g transform="translate(760 690)">
+    <rect x="0" y="100" width="460" height="28" rx="12" fill="#714c36"/>
+    <path d="M45 125L25 220M415 125L435 220" stroke="#714c36" stroke-width="24" stroke-linecap="round"/>
+    <path d="M0 75L55 0H405L460 75Z" fill="url(#desk)" stroke="#9a6239" stroke-width="8"/>
+    <rect x="115" y="18" width="145" height="30" rx="6" fill="#f4e6b4" transform="rotate(-4 115 18)"/>
+    <rect x="270" y="22" width="105" height="28" rx="6" fill="#438ba4" transform="rotate(4 270 22)"/>
+  </g>
+  <g transform="translate(100 760)" opacity=".95">
+    <rect x="0" y="0" width="130" height="20" rx="5" fill="#f5d47d"/>
+    <rect x="12" y="-24" width="120" height="20" rx="5" fill="#2b7c9c"/>
+    <rect x="24" y="-48" width="108" height="20" rx="5" fill="#e98e61"/>
+  </g>
+  <g fill="#fff" opacity=".5"><circle cx="1470" cy="125" r="8"/><circle cx="1510" cy="170" r="5"/><circle cx="1435" cy="205" r="6"/></g>
+</svg>
